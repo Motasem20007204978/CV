@@ -1,0 +1,234 @@
+cv:
+  name: "Motasem Al-Mobayyed"
+  headline: "Senior Backend Engineer | AI Systems Architect | Python & Django Expert"
+  photo: "assets/profile.png"
+
+  location: "Gaza-Palestine"
+  email: "motasemalmobayyed@gmail.com"
+  phone: "+972 597204978"
+
+  social_networks:
+    - network: LinkedIn
+      username: motasem-mbyd
+    - network: GitHub
+      username: Motasem20007204978
+    - network: X
+      username: MotasemMobayyed
+    - network: Telegram
+      username: Motasem_Anwar
+    - network: WhatsApp
+      username: "+972597204978"
+
+  sections:
+
+    summary:
+      - |
+          **Senior Backend Engineer & AI Systems Architect** specializing in **Python** and **Django**.
+          Expert in transforming complex business requirements into scalable technical architectures
+          using **SOLID principles** and **Clean Code**. Experienced in delivering **scalable RESTful APIs**,
+          **real-time systems**, and **AI Agentic workflows** across multiple production platforms.
+          Strong expertise in **database design**, **performance optimization**, and **Observability** (Prometheus, Grafana), with hands-on experience in **SaaS development**, **production deployments**,
+          and automated **CI/CD pipelines**. Committed to delivering **world-class quality** and
+          maintaining high professional standards within dynamic, remote-first environments.
+
+    experience:
+      - company: "Freelance / Contract Work"
+        position: "Lead Backend & Platform Engineer"
+        start_date: "2023-03"
+        end_date: "present"
+        highlights:
+          - "Led **end-to-end system design** for global-scale backend platforms, transforming complex business requirements into scalable, maintainable **Clean Architectures**."
+          - "Demonstrated exceptional **self-management and resilience** by delivering world-class technical quality and meeting rigorous deadlines in dynamic, remote-first environments."
+          - "Conducted deep **Domain-Driven Design (DDD)** and data flow modeling, ensuring strict API contracts and decoupled service evolution."
+          # - "Engineered **AI-Agentic workflows** using **PydanticAI and CrewAI**, integrating LLM-driven reasoning into core backend logic for automated decision-making."
+          - "Established automated development standards using **Makefiles and Pre-commit hooks**, ensuring **global-tier code quality** and environment consistency."
+          - "Architected high-availability **RESTful APIs** using **Python, Django, and DRF**, implementing advanced security layers (JWT, OAuth, RBAC, and PII encryption)."
+          - "Designed **asynchronous and event-driven workflows** using **Celery, Redis, and message queues** to handle high-concurrency production workloads."
+          - "Built **real-time systems** (order orchestration and notifications) using **WebSockets (Django Channels)** and integrated **WhatsApp Flows** via Meta Cloud API."
+          - "Optimized mission-critical **PostgreSQL** schemas and query execution plans, reducing database latency and supporting scalable data growth."
+          - "Integrated advanced **observability pipelines** (OpenTelemetry, Prometheus, Grafana, Loki) for distributed tracing and proactive production diagnostics."
+          - "Applied production-hardened patterns including **Circuit Breakers (Redis-backed)** and idempotent state transitions to ensure 99.9% system reliability."
+          - "Deployed production systems using **Docker, Gunicorn, and Nginx** with a focus on Infrastructure-as-Code and fault-tolerant deployments."
+          - "Collaborated with global clients to analyze requirements, estimate scope, and deliver high-impact technical roadmaps aligned with business goals."
+
+      - company: "MAF Palestinian Consultative Center"
+        position: "Backend Development Training"
+        start_date: "2022-07"
+        end_date: "2023-01"
+        highlights:
+          - Completed an intensive **6-month backend development training program** focused on Python and Django.
+          - Gained hands-on experience in building **RESTful APIs**, implementing **authentication mechanisms**, and managing **databases**.
+          - Developed practical skills in **asynchronous task processing** using **Celery** and **Redis**.
+          - Worked on real-world projects, applying best practices in **code organization**, **testing**, and **deployment**.
+
+    projects:
+      - name: "Dawak Platform"
+        role: "Backend Engineer"
+        tech_stack: "Python, Django, Celery, Redis, PostgreSQL, WebSockets, Twilio, Docker, AWS S3, n8n"
+        summary: |
+          Lead Backend Engineer architecting a real-time pharmacy discovery SaaS serving production workloads,
+          transforming complex pharmaceutical search requirements into a scalable, AI-driven architecture.
+        highlights:
+          - "Architected a real-time pharmacy discovery SaaS using **Django 6.0** and **PostgreSQL**, owning end-to-end multi-tenant design and production deployment."
+          - "Engineered an AI-powered medicine recognition pipeline using **OpenAI & Anthropic SDKs**, driving an automated ranked dispatch orchestrator."
+          - "Designed a multi-channel dispatch system via **WhatsApp Flows (Meta Cloud API)**, enforcing atomic claiming and idempotent transitions using **Redis**."
+          - "Developed a high-precision ranking engine with **GPS-based filtering** and timezone-aware resets (**timezonefinder**) via atomic **PostgreSQL** counters."
+          - "Established full-stack observability and resilience using **OpenTelemetry (Jaeger)**, **Prometheus**, and **Circuit Breakers** to ensure 99.9% system reliability."
+
+      - name: "Social Media Platform API"
+        role: "Lead Backend Developer"
+        tech_stack: "Django, Django REST Framework, Redis, Celery, Docker, Gunicorn, Nginx, Prometheus"
+        summary: |
+          Designed and led the development of a secure, scalable social media backend supporting real-time interactions and high user concurrency.
+        highlights:
+          - Architected a **scalable RESTful API** supporting posts, real-time chat, and notifications.
+          - Implemented **JWT and OAuth authentication** for secure user access.
+          - Designed optimized data models and serializers for high-concurrency workloads.
+          - Improved performance using **Redis caching** and **Celery background tasks**.
+          - Deployed production services with **Docker, Gunicorn, and Nginx**.
+
+      - name: "Drug Store Management System"
+        role: "Lead Backend Developer"
+        tech_stack: "Django, Django REST Framework, Redis, Celery, Docker, HTML, CSS, JavaScript, PyScript"
+        highlights:
+          - Designed a full-featured **RESTful API** for drug inventory, orders, users, and notifications.
+          - Implemented **token-based authentication and RBAC** for Admin and Pharmacy roles.
+          - Built scalable data models and background workflows using **Celery** and **Redis**.
+          - Developed an **API-integrated frontend** using **HTML, CSS, JavaScript, and PyScript** for real-time interactions.
+          - Enabled **real-time notifications** via **WebSockets**.
+          - Deployed and documented services using **Docker**, **Gunicorn**, **Nginx**, and **Swagger UI**.
+
+
+      - name: "Manga Scraping Automation"
+        role: "Python Scraping Developer"
+        tech_stack: "Python, Selenium, PIL, Regex"
+        highlights:
+          - Built an automated scraping system for dynamic websites using **Selenium**.
+          - Extracted, processed, and converted large volumes of images into **PDF files**.
+          - Designed structured storage and naming systems with **regex sanitization**.
+          - Implemented robust error handling and logging for scraping reliability.
+
+      - name: "Maroof Business Data Scraping & Automation"
+        role: "Python Scraping Developer"
+        tech_stack: "Python, SQLite, Multiprocessing"
+        highlights:
+          - Engineered a large-scale data extraction pipeline using public APIs.
+          - Implemented **multiprocessing**, reducing extraction time by over **60%**.
+          - Extracted and stored **100,000+ business records** in a normalized database.
+          - Optimized database inserts and ensured fault-tolerant execution.
+
+      - name: "Atyab Tabkha Recipe Scraper"
+        role: "Python Developer"
+        tech_stack: "Python, Selenium, BeautifulSoup, Multiprocessing"
+        highlights:
+          - Built a scalable scraping pipeline for dynamically rendered recipe content.
+          - Implemented parallel extraction using **multiprocessing** to improve throughput.
+          - Extracted and normalized recipe data into structured **JSON datasets**.
+          - Designed reusable architecture for extension to additional culinary platforms.
+
+      - name: "TechCare System"
+        role: "Web Developer"
+        tech_stack: "Django, Wagtail CMS, Gunicorn, Nginx"
+        highlights:
+          - Improved **SEO performance** through content structure and metadata optimization.
+          - Enhanced frontend usability with responsive UI improvements.
+          - Refactored Django architecture for scalability and maintainability.
+          - Deployed and optimized production services using **Gunicorn** and **Nginx**.
+
+      - name: "Leads Management System"
+        role: "Backend Developer"
+        tech_stack: "Django, Django REST Framework, PostgreSQL, Redis, Celery"
+        highlights:
+          - Built a scalable **B2B REST API** with authentication, payments, and lead workflows.
+          - Implemented **OTP authentication**, RBAC, and automated lead lifecycle management.
+          - Designed real-time lead allocation and notification systems.
+          - Optimized performance with **Redis caching** and background processing.
+
+      - name: "Food Delivery Management System"
+        role: "Backend Developer"
+        tech_stack: "Django, Django REST Framework, PostgreSQL, Redis, Celery"
+        highlights:
+          - Architected high-performance APIs for orders, payments, and restaurant management.
+          - Implemented multi-role **RBAC** and **OTP-based authentication**.
+          - Integrated online payments and geo-based targeting features.
+          - Designed asynchronous workflows and notification systems.
+          - Optimized PostgreSQL schemas and Redis caching for scalability.
+
+    education:
+      - institution: "Al-Azhar University – Gaza"
+        area: "Software Engineering"
+        start_date: 2018-09
+        end_date: 2023-05
+        highlights:
+          - Bachelor's Degree in Software Engineering with **GPA 85%+**.
+          - Strong foundation in **computer science**, **algorithms**, and **data structures**.
+          - Applied **software engineering principles**, including system design, testing, and documentation.
+          - Hands-on experience with **databases**, **DevOps fundamentals**, and **security best practices**.
+          - Developed collaboration and communication skills through **team-based and Agile projects**.
+
+    courses:
+      - name: "Python for Everybody"
+        location: "Coursera"
+        highlights:
+          - Built strong foundations in **Python programming**, data handling, and file processing.
+          - Applied Python to **web scraping**, **API consumption**, and **SQLite-based data workflows**.
+
+      - name: "Google IT Automation with Python"
+        location: "Coursera"
+        highlights:
+          - Developed **Python automation scripts** for system tasks and workflow optimization.
+          - Gained practical experience with **Git**, **regular expressions**, and **API-based automation**.
+
+      - name: "Meta Back-End Developer"
+        location: "Coursera"
+        highlights:
+          - Designed and built **RESTful APIs** using **Django** and **Django REST Framework**.
+          - Implemented **authentication**, **database modeling**, and **background processing**.
+          - Deployed production-ready services using **Docker**, **Gunicorn**, and **Nginx**.
+
+      - name: "Data Structures & Algorithms"
+        location: "Coursera"
+        highlights:
+          - Solid understanding of core **data structures** and **algorithms**.
+          - Strengthened problem-solving skills through complexity analysis and algorithmic thinking.
+
+
+    skills:
+      - label: "Backend & AI Architecture"
+        details: "Python, Django 6.0, Django REST Framework (DRF), AI Agents (PydanticAI, CrewAI), LLM Integration (OpenAI/Anthropic), Celery, Redis, WebSockets"
+
+      - label: "Databases & Data Management"
+        details: "PostgreSQL, SQLite, Database Modeling, Query Optimization, Indexing, Atomic Counters, PII Encryption, Timezone-aware Logic"
+
+      - label: "API Design & Security"
+        details: "RESTful APIs, JWT Authentication, OAuth, CORS, CSRF, API Versioning, RBAC, Idempotency, Circuit Breakers"
+
+      - label: "Asynchronous & Background Processing"
+        details: "Celery, Celery Beat, Flower, Task Scheduling, Message Queues, Event-driven Workflows"
+
+      - label: "DevOps & Deployment"
+        details: "Docker, Docker Compose, Gunicorn, Nginx, Linux, Environment Configuration, Makefiles, Pre-commit Hooks"
+
+      - label: "Monitoring & Observability"
+        details: "OpenTelemetry, Prometheus, Grafana, Loki, Jaeger, Swagger UI, DRF-Spectacular, Logging, Diagnostics"
+
+      - label: "Automation & Web Scraping"
+        details: "Selenium, BeautifulSoup, Multiprocessing, Regex, PDF Generation, Meta Cloud API (WhatsApp Flows)"
+
+      - label: "Frontend Fundamentals"
+        details: "HTML, CSS, JavaScript, Bootstrap, Wagtail CMS, PyScript"
+
+      - label: "Development Practices"
+        details: "Clean Architecture, SOLID Principles, Domain-Driven Design (DDD), Git, Unit & Integration Testing (pytest), Agile Collaboration"
+
+
+    languages:
+      - label: "Arabic"
+        details: "Native"
+
+      - label: "English"
+        details: "Good Working Language"
+
+settings:
+  render_command:
+    design: ./design.yml
