@@ -1,154 +1,116 @@
-# CV/Resume Generator with RenderCV
+# Motasem Al-Mobayyed — CV
 
-A professional CV/Resume generator powered by [RenderCV](https://github.com/sinaatalay/rendercv), converting YAML-based CV data into beautifully formatted PDF, Markdown, and Typst documents.
+A professional CV powered by [RenderCV](https://github.com/sinaatalay/rendercv), maintaining resume data in YAML and rendering it to PDF, Markdown, HTML, and Typst.
 
-## 📋 About
+## About
 
-This project uses RenderCV to generate professional CVs from structured YAML files. It provides a clean, version-controlled approach to maintaining and updating your CV with automatic rendering to multiple formats.
+**Motasem Al-Mobayyed** — Senior Backend Engineer & AI Systems Architect based in Gaza, Palestine.  
+Specializing in Python, Django, scalable RESTful APIs, real-time systems, and AI Agentic workflows.
 
-## ✨ Features
+- **Email**: motasemalmobayyed@gmail.com
+- **LinkedIn**: [motasem-mbyd](https://linkedin.com/in/motasem-mbyd)
+- **GitHub**: [Motasem20007204978](https://github.com/Motasem20007204978)
 
-- **YAML-based CV data**: Easy to edit and version control
-- **Multiple output formats**: PDF, Markdown, HTML, and Typst
-- **Professional themes**: Classic and modern design options
-- **Live preview**: Watch mode for real-time updates
-- **Customizable design**: Full control over colors, typography, and layout
-
-## 📁 Project Structure
+## Project Structure
 
 ```
 .
-├── Motasem_Mobayyed_CV.yaml    # Main CV configuration
-├── AST_Based_CV.yml            # Alternative CV format
-├── design.yml                  # Design configuration
-├── assets/                     # Images and resources
-├── rendercv_output/            # Generated CV files (gitignored)
-├── requirements.txt            # Python dependencies
-└── README.md                   # This file
+├── Motasem_Mobayyed_CV.yaml    # Main CV content (experience, projects, skills, etc.)
+├── ATS-tested.yaml             # ATS-optimized variant
+├── design.yml                  # Design/layout configuration (theme, fonts, colors)
+├── assets/
+│   └── profile.png             # Profile photo
+├── rendercv_output/            # Generated output files (gitignored — run render to produce)
+├── requirements.txt            # Python dependencies (rendercv==2.6)
+└── README.md
 ```
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
-- Python 3.10 or higher
-- pip (Python package installer)
+- Python 3.10+
 
 ### Installation
 
-1. **Clone the repository**
+```bash
+# Clone the repository
+git clone https://github.com/Motasem20007204978/cv.git
+cd cv
 
-   ```bash
-   git clone https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
-   cd YOUR_REPO_NAME
-   ```
+# Create and activate a virtual environment
+python -m venv env
 
-2. **Create a virtual environment** (recommended)
+# Windows
+env\Scripts\activate
 
-   ```bash
-   python -m venv env
+# macOS/Linux
+source env/bin/activate
 
-   # On Windows
-   env\Scripts\activate
+# Install dependencies
+pip install -r requirements.txt
+```
 
-   # On macOS/Linux
-   source env/bin/activate
-   ```
+### Generate Output Files
 
-3. **Install dependencies**
-   ```bash
-   pip install -r requirements.txt
-   ```
-
-### Usage
-
-#### Generate CV
-
-To render your CV once:
+The `rendercv_output/` directory is gitignored and not included in the repository.  
+Run this command to generate all output files locally:
 
 ```bash
 rendercv render Motasem_Mobayyed_CV.yaml
 ```
 
-#### Watch Mode
+This produces the following files in `rendercv_output/`:
 
-For live updates while editing:
+| File | Format |
+|---|---|
+| `Motasem_Al-Mobayyed_CV.pdf` | PDF (print-ready) |
+| `Motasem_Al-Mobayyed_CV.md` | Markdown |
+| `Motasem_Al-Mobayyed_CV.html` | HTML |
+| `Motasem_Al-Mobayyed_CV.typ` | Typst source |
+
+### Watch Mode (live reload while editing)
 
 ```bash
 rendercv render Motasem_Mobayyed_CV.yaml --watch
 ```
 
-The generated files will be available in the `rendercv_output/` directory.
+## Customization
 
-#### Available Formats
+### CV Content
 
-- **PDF**: `rendercv_output/Motasem_Al-Mobayyed_CV.pdf`
-- **Markdown**: `rendercv_output/Motasem_Al-Mobayyed_CV.md`
-- **HTML**: `rendercv_output/Motasem_Al-Mobayyed_CV.html`
-- **Typst**: `rendercv_output/Motasem_Al-Mobayyed_CV.typ`
+Edit `Motasem_Mobayyed_CV.yaml`. Sections include:
 
-## 📝 Customization
-
-### Editing Your CV
-
-Edit the `Motasem_Mobayyed_CV.yaml` file to update your CV content. The file includes sections for:
-
-- Personal information (name, contact details, social networks)
-- Professional summary
-- Work experience
+- Personal info (name, headline, photo, location, contact, social networks)
+- Summary
+- Experience
 - Projects
 - Education
-- Courses and certifications
-- Technical skills
+- Courses & certifications
+- Skills
 - Languages
 
-### Customizing Design
+### Design
 
-Modify the `design` section in the YAML file to customize:
+Edit `design.yml` to control:
 
-- **Colors**: Name, headings, links, body text
-- **Typography**: Font family, sizes, line spacing
-- **Layout**: Margins, spacing, alignment
-- **Header**: Photo positioning and styling
-- **Section titles**: Style and formatting
+- **Theme**: `classic` (currently active), `moderncv`, `engineeringresumes`, `sb2nov`
+- **Colors**: name, headline, links, section titles, body, footer
+- **Typography**: font family (`Source Sans 3`), sizes, line spacing, alignment
+- **Layout**: page margins (0.7in), header alignment, photo position/size
+- **Templates**: footer, date formats, entry layouts
 
-## 🎨 Available Themes
+## Tech Stack
 
-RenderCV supports multiple built-in themes:
+| Skill Area | Technologies |
+|---|---|
+| Backend & AI | Python, Django 6.0, DRF, PydanticAI, CrewAI, OpenAI/Anthropic SDKs, Celery, Redis, WebSockets |
+| Databases | PostgreSQL, SQLite, query optimization, PII encryption |
+| API & Security | RESTful APIs, JWT, OAuth, RBAC, Circuit Breakers, Idempotency |
+| DevOps | Docker, Gunicorn, Nginx, Linux, Makefiles, Pre-commit hooks |
+| Observability | OpenTelemetry, Prometheus, Grafana, Loki, Jaeger |
+| Automation | Selenium, BeautifulSoup, Multiprocessing, Meta Cloud API |
 
-- `classic` (default)
-- `moderncv`
-- `engineeringresumes`
-- `sb2nov`
+## License
 
-Change the theme in your YAML file:
-
-```yaml
-design:
-  theme: classic
-```
-
-## 📚 Documentation
-
-For more information about RenderCV features and configuration options:
-
-- [RenderCV Documentation](https://docs.rendercv.com/)
-- [RenderCV GitHub Repository](https://github.com/sinaatalay/rendercv)
-
-## 🤝 Contributing
-
-Feel free to fork this repository and customize it for your own CV needs!
-
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
-
-## 🔗 Connect
-
-- **LinkedIn**: [motasem-mbyd](https://linkedin.com/in/motasem-mbyd)
-- **GitHub**: [Motasem20007204978](https://github.com/Motasem20007204978)
-- **Email**: motasemalmobayyed@gmail.com
-
----
-
-**Note**: Remember to update the repository URL, username, and personal information in this README after forking or cloning.
+[MIT](LICENSE)
