@@ -1,7 +1,6 @@
 cv:
   name: "Motasem Al-Mobayyed"
-  headline: "Senior Backend Engineer | AI Systems Architect | Python & Django Expert"
-  photo: "assets/profile.png"
+  headline: "Senior Backend Engineer | AI Systems Architect | Python, Django & Flet Mobile Expert"
 
   location: "Gaza-Palestine"
   email: "motasemalmobayyed@gmail.com"
@@ -25,22 +24,25 @@ cv:
       - |
           **Senior Backend Engineer & AI Systems Architect** specializing in **Python** and **Django**.
           Expert in transforming complex business requirements into scalable technical architectures
-          using **SOLID principles** and **Clean Code**. Experienced in delivering **scalable RESTful APIs**,
-          **real-time systems**, and **AI Agentic workflows** across multiple production platforms.
-          Strong expertise in **database design**, **performance optimization**, and **Observability** (Prometheus, Grafana), with hands-on experience in **SaaS development**, **production deployments**,
-          and automated **CI/CD pipelines**. Committed to delivering **world-class quality** and
+          using **SOLID principles**, **Clean Architecture**, and **Domain-Driven Design**. Experienced in delivering **scalable RESTful APIs**,
+          **real-time systems**, and **AI Agentic workflows** (including an **MCP server** for AI agents) across multiple production platforms.
+          Strong expertise in **database design**, **PostgreSQL and Redis performance optimization**, and **Observability** (OpenTelemetry, Prometheus, Grafana), with hands-on experience in **SaaS development**,
+          **production deployments** (Docker, Nginx, Cloudflare, Coolify, S3-compatible object storage), and automated **CI/CD pipelines**.
+          Recently delivered a fully tested Django platform with resumable direct-to-S3 uploads and regression-tested query performance,
+          and builds cross-platform **mobile applications** with **Flet (Flutter-backed Python)**, including offline-first apps with
+          **SQLite-to-PostgreSQL sync**, Android APK build/auto-update pipelines, and framework migrations (Kivy to Flet) to resolve
+          RTL/Arabic rendering and platform-concurrency constraints. Committed to delivering **world-class quality** and
           maintaining high professional standards within dynamic, remote-first environments.
 
     experience:
       - company: "Freelance / Contract Work"
         position: "Lead Backend & Platform Engineer"
         start_date: "2023-03"
-        end_date: "present"
+        end_date: "2026-06"
         highlights:
           - "Led **end-to-end system design** for global-scale backend platforms, transforming complex business requirements into scalable, maintainable **Clean Architectures**."
           - "Demonstrated exceptional **self-management and resilience** by delivering world-class technical quality and meeting rigorous deadlines in dynamic, remote-first environments."
           - "Conducted deep **Domain-Driven Design (DDD)** and data flow modeling, ensuring strict API contracts and decoupled service evolution."
-          # - "Engineered **AI-Agentic workflows** using **PydanticAI and CrewAI**, integrating LLM-driven reasoning into core backend logic for automated decision-making."
           - "Established automated development standards using **Makefiles and Pre-commit hooks**, ensuring **global-tier code quality** and environment consistency."
           - "Architected high-availability **RESTful APIs** using **Python, Django, and DRF**, implementing advanced security layers (JWT, OAuth, RBAC, and PII encryption)."
           - "Designed **asynchronous and event-driven workflows** using **Celery, Redis, and message queues** to handle high-concurrency production workloads."
@@ -50,6 +52,18 @@ cv:
           - "Applied production-hardened patterns including **Circuit Breakers (Redis-backed)** and idempotent state transitions to ensure 99.9% system reliability."
           - "Deployed production systems using **Docker, Gunicorn, and Nginx** with a focus on Infrastructure-as-Code and fault-tolerant deployments."
           - "Collaborated with global clients to analyze requirements, estimate scope, and deliver high-impact technical roadmaps aligned with business goals."
+
+      - company: "Algommaryya School to Revive Science (Volunteer)"
+        position: "Backend & Mobile App Developer — Science Education Revival Initiative"
+        start_date: "2026-07"
+        end_date: "present"
+        highlights:
+          - "Volunteering as sole developer of an Arabic (RTL) school platform built with **Django, DRF, HTMX, and PostgreSQL**, taking it from prototype to a live **Docker / Nginx / Cloudflare / Coolify** deployment with a documented runbook."
+          - "Built the content platform end to end: video, audio, and text lessons organized by series, a book library, news and activities, photo albums, scholars, Arabic-normalized site search, and a contact form, plus a **JWT-secured REST API** and an **MCP server** that lets AI agents propose content fixes through a human approval queue."
+          - "Improved performance and reliability with a fail-safe **Redis** cache (homepage down from 11 queries to none), **resumable direct-to-S3 multipart uploads** for files up to 2 GB, and **optimistic concurrency** in the admin CMS."
+          - "Independently designed and shipped an offline-first **Flet** mobile app for Quran memorization centers with a **DDD**-structured backend, bidirectional **SQLite-to-PostgreSQL** sync, and a full Android APK build/auto-update pipeline."
+          - "Independently designed and shipped a **Flet**-based Islamic devotional mobile app, including a from-scratch framework migration off Kivy/KivyMD and a JSON content pipeline served from object storage that decouples content updates from app releases."
+          - "Applied consistent engineering practices across all three efforts — clean architecture, profiling-driven optimization, and platform-constraint-driven design decisions — while working independently end-to-end from architecture to deployment."
 
       - company: "MAF Palestinian Consultative Center"
         position: "Backend Development Training"
@@ -98,6 +112,42 @@ cv:
           - Enabled **real-time notifications** via **WebSockets**.
           - Deployed and documented services using **Docker**, **Gunicorn**, **Nginx**, and **Swagger UI**.
 
+
+      - name: "Algommaryya School Platform (Volunteer)"
+        role: "Backend Developer"
+        tech_stack: "Python, Django, DRF, HTMX, Tailwind CSS, PostgreSQL, Redis, S3, Docker, Nginx, Cloudflare, MCP"
+        summary: |
+          Arabic/RTL school website built to support a science-education revival initiative, with a public site,
+          admin CMS, REST API, and an MCP interface for AI agents.
+        highlights:
+          - "Structured the site as 10 Django apps on one layered pattern (models, services, HTMX-aware views, DRF layer, admin), covering lessons, a book library, news, photo albums, scholars, and search."
+          - "Optimized the read path with a **Redis** cache that degrades gracefully, **trigram GIN** search indexes, N+1 elimination, and tests that pin the query count of every page and API list."
+          - "Implemented **resumable S3 multipart uploads** from the browser (retry with backoff, resume after reload, signed tokens, media validation) plus bulk upload and a YouTube playlist importer."
+          - "Built a **REST API** with JWT and OpenAPI docs and an **MCP server** whose agent suggestions need admin approval, and added production **SEO** (sitemaps, JSON-LD), rate limiting, and an **MkDocs** documentation site."
+
+      - name: "Quran Center Attendance & Evaluation System"
+        role: "Full-Stack Developer"
+        tech_stack: "Python, Flet (Flutter-backed), SQLAlchemy, SQLite, PostgreSQL, Domain-Driven Design, Android"
+        summary: |
+          Offline-first Quran memorization center app for teachers, admins, and parents, with bidirectional
+          SQLite-to-PostgreSQL sync and a distributed Android APK build/auto-update pipeline.
+        highlights:
+          - "Architected the backend with a clean **Domain-Driven Design** split (domain / infrastructure / application) from day one, a boundary that held through the whole project without ever being re-flattened."
+          - "Designed conflict-safe offline sync (on-device UUID keys, propagating soft deletes, remote schema-version checks) and fixed Android concurrency defects — blocking SQLite calls on the event loop, UI updates from background threads, connection-pool contention — using `StaticPool`/`NullPool`/`QueuePool` strategies."
+          - "Eliminated an N+1 query pattern (~7 queries per student per render) found through profiling, and added a **version-stamped cache** so both UI writes and the background sync thread keep reads fresh."
+          - "Shipped a full Android distribution pipeline: bytecode precompilation, asset resizing, a remote-config credential flow, and an in-app auto-updater that stages APKs to Downloads and invokes the Android installer directly."
+
+      - name: "Azkar Devotional App"
+        role: "Mobile Developer"
+        tech_stack: "Python, Flet (Flutter-backed), Android, Hetzner Object Storage (S3), Google Drive, Kivy/KivyMD (legacy)"
+        summary: |
+          Islamic devotional-text mobile app delivering daily azkar, awrad, and hikam with tap-to-count
+          dhikr tracking, prayer-time calculation, and remotely-synced content.
+        highlights:
+          - "Rewrote the app from a Kivy/KivyMD prototype to **Flet** in a single day after hand-rolled Arabic RTL text-shaping and Android packaging workarounds proved too costly to maintain, deleting the legacy framework outright rather than patching it further."
+          - "Moved devotional content from hardcoded Python into versioned JSON served from **S3-compatible object storage**, checked without blocking startup, decoupling content updates from app releases."
+          - "Implemented adhan-based **prayer-time calculation** with bundled tzdata so `Asia/Gaza` resolves on Android, and day-boundary-aware progress persistence for daily counters."
+          - "Configured and shipped the Android build pipeline (`flet build apk/aab`) with lazy-imported routes to cut cold-start time, plus a Google Drive-based in-app update checker."
 
       - name: "Manga Scraping Automation"
         role: "Python Scraping Developer"
@@ -195,31 +245,34 @@ cv:
 
     skills:
       - label: "Backend & AI Architecture"
-        details: "Python, Django 6.0, Django REST Framework (DRF), AI Agents (PydanticAI, CrewAI), LLM Integration (OpenAI/Anthropic), Celery, Redis, WebSockets"
+        details: "Python, Django 6.0, Django REST Framework (DRF), HTMX, SQLAlchemy, AI Agents (PydanticAI, CrewAI), LLM Integration (OpenAI/Anthropic), Model Context Protocol (MCP) servers, Human-in-the-loop Approval Workflows, Celery, Redis, WebSockets"
 
       - label: "Databases & Data Management"
-        details: "PostgreSQL, SQLite, Database Modeling, Query Optimization, Indexing, Atomic Counters, PII Encryption, Timezone-aware Logic"
+        details: "PostgreSQL, SQLite, Database Modeling, Query Optimization, Indexing (GIN/Trigram), N+1 Elimination, select_for_update, Redis Caching & Invalidation, Offline-first Data Sync, Atomic Counters, PII Encryption, Timezone-aware Logic"
 
       - label: "API Design & Security"
-        details: "RESTful APIs, JWT Authentication, OAuth, CORS, CSRF, API Versioning, RBAC, Idempotency, Circuit Breakers"
+        details: "RESTful APIs, JWT Authentication, OAuth, CORS, CSRF, API Versioning, OpenAPI, RBAC, Rate Limiting, Idempotency, Circuit Breakers, Optimistic Concurrency"
 
       - label: "Asynchronous & Background Processing"
         details: "Celery, Celery Beat, Flower, Task Scheduling, Message Queues, Event-driven Workflows"
 
       - label: "DevOps & Deployment"
-        details: "Docker, Docker Compose, Gunicorn, Nginx, Linux, Environment Configuration, Makefiles, Pre-commit Hooks"
+        details: "Docker, Docker Compose, Gunicorn, Nginx, Cloudflare, Coolify, S3-compatible Object Storage (Multipart/Presigned Uploads), GitHub Actions CI/CD, Linux, Environment Configuration, Makefiles, Pre-commit Hooks"
 
       - label: "Monitoring & Observability"
-        details: "OpenTelemetry, Prometheus, Grafana, Loki, Jaeger, Swagger UI, DRF-Spectacular, Logging, Diagnostics"
+        details: "OpenTelemetry, Prometheus, Grafana, Loki, Jaeger, Swagger UI, DRF-Spectacular, Logging, Profiling, Diagnostics"
+
+      - label: "Mobile Development"
+        details: "Flet (Flutter-backed Python), Android APK/AAB Builds, Offline-first Architecture, In-app Auto-update Pipelines, Arabic/RTL UI"
 
       - label: "Automation & Web Scraping"
         details: "Selenium, BeautifulSoup, Multiprocessing, Regex, PDF Generation, Meta Cloud API (WhatsApp Flows)"
 
       - label: "Frontend Fundamentals"
-        details: "HTML, CSS, JavaScript, Bootstrap, Wagtail CMS, PyScript"
+        details: "HTML, CSS, JavaScript, Tailwind CSS, HTMX, Bootstrap, Wagtail CMS, PyScript, SEO (Sitemaps, JSON-LD), MkDocs"
 
       - label: "Development Practices"
-        details: "Clean Architecture, SOLID Principles, Domain-Driven Design (DDD), Git, Unit & Integration Testing (pytest), Agile Collaboration"
+        details: "Clean Architecture, SOLID Principles, Domain-Driven Design (DDD), Git, Unit & Integration Testing (pytest, Django tests, query-count regression tests), ruff, mypy, Agile Collaboration"
 
 
     languages:
