@@ -22,19 +22,9 @@ cv:
 
     summary:
       - |
-          **Senior Backend Engineer & AI Systems Architect** specializing in **Python** and **Django**.
-          Expert in transforming complex business requirements into scalable technical architectures
-          using **SOLID principles**, **Clean Architecture**, and **Domain-Driven Design**. Experienced in delivering **scalable RESTful APIs**,
-          **real-time systems**, and **AI Agentic workflows** (including an **MCP server** for AI agents) across multiple production platforms.
-          Hands-on **front-end** experience building responsive, Arabic/RTL web interfaces with **HTML, CSS, JavaScript, HTMX, and Tailwind CSS**,
-          including a customized **Django Unfold** admin panel, browser-side resumable uploads, an audio player, and a photo gallery lightbox.
-          Strong expertise in **database design**, **PostgreSQL and Redis performance optimization**, and **Observability** (OpenTelemetry, Prometheus, Grafana), with hands-on experience in **SaaS development**,
-          **production deployments** (Docker, Nginx, Cloudflare, Coolify, S3-compatible object storage), and automated **CI/CD pipelines**.
-          Recently delivered a fully tested Django platform with resumable direct-to-S3 uploads and regression-tested query performance,
-          and builds cross-platform **mobile applications** with **Flet (Flutter-backed Python)**, including offline-first apps with
-          **SQLite-to-PostgreSQL sync**, Android APK build/auto-update pipelines, and framework migrations (Kivy to Flet) to resolve
-          RTL/Arabic rendering and platform-concurrency constraints. Committed to delivering **world-class quality** and
-          maintaining high professional standards within dynamic, remote-first environments.
+          **Senior Backend Engineer & AI Systems Architect** focused on **system design** with **Python** and **Django**:
+          explicit trade-offs across caching, concurrency, search, and security. Delivers **RESTful APIs** and 
+          **AI agentic workflows** to production with **PostgreSQL**, **Redis**, **Docker**, **Nginx**, and **CI/CD**.
 
     experience:
       - company: "Freelance / Contract Work"
@@ -59,13 +49,13 @@ cv:
         position: "Backend & Mobile App Developer — Science Education Revival Initiative"
         start_date: "2026-07"
         end_date: "present"
+        summary: "Sole developer of an Arabic/RTL school platform, taken from prototype to a live Docker/Nginx/Cloudflare/Coolify deployment."
         highlights:
-          - "Volunteering as sole developer of an Arabic (RTL) school platform built with **Django, DRF, HTMX, and PostgreSQL**, taking it from prototype to a live **Docker / Nginx / Cloudflare / Coolify** deployment with a documented runbook."
-          - "Built the content platform end to end: video, audio, and text lessons organized by series, a book library, news and activities, photo albums, scholars, downloadable Android apps, Arabic-normalized site search, and a contact form, plus a **JWT-secured REST API** and an **MCP server** that lets AI agents propose content fixes through a human approval queue."
-          - "Improved performance and reliability with a fail-safe **Redis** cache (homepage down from 11 queries to none), **resumable direct-to-S3 multipart uploads** for files up to 2 GB, and **optimistic concurrency** in the admin CMS."
-          - "Independently designed and shipped an offline-first **Flet** mobile app for Quran memorization centers with a **DDD**-structured backend, bidirectional **SQLite-to-PostgreSQL** sync, and a full Android APK build/auto-update pipeline."
-          - "Independently designed and built a **Flet**-based Islamic devotional mobile app, migrated from Kivy/KivyMD, with server-published content, offline location-based prayer times, and remotely controlled optional or required updates."
-          - "Applied consistent engineering practices across all three efforts — clean architecture, profiling-driven optimization, and platform-constraint-driven design decisions — while working independently end-to-end from architecture to deployment."
+          - "Chose a **propose-then-approve** queue over direct writes with logging for AI agents' content suggestions through the **MCP server**, so no suggestion goes live without an admin's approval."
+          - "Specified a private **Redis** cache with database fallback and chose homepage caching with write-triggered invalidation, cutting homepage queries from **11 to 0** and response time from **127 ms to 37 ms** (measured on generated data)."
+          - "Bound direct-upload tokens to the uploading user and shortened lifetimes to **10-minute** part URLs and a **1-hour** save token, limiting misuse of a shared or leaked token."
+          - "Chose **optimistic concurrency** for the admin CMS so editors cannot silently overwrite each other: a stale save is refused by re-checking a **SHA-256** row fingerprint under a row lock, with no migration."
+          - "Built two **Flet** Android apps: a Quran-center app that works offline and syncs **SQLite to PostgreSQL**, and a devotional app moved off Kivy/KivyMD to fix Arabic RTL, with server-published content."
 
       - company: "MAF Palestinian Consultative Center"
         position: "Backend Development Training"
@@ -117,15 +107,16 @@ cv:
 
       - name: "Algommaryya School Platform (Volunteer)"
         role: "Backend Developer"
-        tech_stack: "Python, Django, DRF, HTMX, Tailwind CSS, PostgreSQL, Redis, S3, Docker, Nginx, Cloudflare, MCP"
+        tech_stack: "Python, Django, DRF, HTMX, Tailwind CSS, PostgreSQL, Redis, S3, Gunicorn, Docker, Nginx, Cloudflare, Coolify, MCP"
         summary: |
-          Arabic/RTL school website built to support a science-education revival initiative, with a public site,
-          admin CMS, REST API, and an MCP interface for AI agents.
+          Arabic/RTL school website with a public site, admin CMS, JWT-secured REST API, and an MCP interface
+          for AI agents.
         highlights:
-          - "Structured the site as 10 Django apps on one layered pattern (models, services, HTMX-aware views, DRF layer, admin), covering lessons, a book library, news, photo albums, scholars, and search."
-          - "Optimized the read path with a **Redis** cache that degrades gracefully, **trigram GIN** search indexes, N+1 elimination, and tests that pin the query count of every page and API list."
-          - "Implemented **resumable S3 multipart uploads** (retry with backoff, resume after reload, signed tokens, media validation), a read-only storage dashboard that flags orphaned and missing files, and **Nginx** download fixes that restore file size and progress bars."
-          - "Built a **REST API** with JWT and OpenAPI docs, an **MCP server** whose agent suggestions need admin approval, Android APK distribution with SHA-256 checksums, production **SEO** (sitemaps, JSON-LD), rate limiting, and an **MkDocs** site."
+          - "Specified **row locks** only on read-then-write paths, taken in primary-key order, instead of locking every view or enabling ATOMIC_REQUESTS, so public reads stay lock-free."
+          - "Chose two-tier **Arabic search** over normalized text: the header panel matches titles and names to stay light, while the full results page also searches body text."
+          - "Specified indexes only for real filter-then-sort queries, reviewed before migration; added **partial indexes** for published lists and **trigram GIN** indexes for search."
+          - "Delivered resumable **direct-to-S3 multipart uploads** for files up to 2 GB and widened direct upload to every file field, so large media bypasses the application server."
+          - "Specified a fix for a slow YouTube import through **Gunicorn** settings and an HTTP timeout rather than ASGI or Celery, avoiding new infrastructure."
 
       - name: "Quran Center Attendance & Evaluation System"
         role: "Full-Stack Developer"
@@ -246,14 +237,17 @@ cv:
 
 
     skills:
+      - label: "System Design"
+        details: "Caching & Invalidation Strategy, Graceful Degradation, Concurrency Control (Row Locking, Optimistic Concurrency), Indexing Strategy, Search Design, Upload Security, Human-in-the-loop Approval Workflows, Trade-off Analysis"
+
       - label: "Backend & AI Architecture"
-        details: "Python, Django 6.0, Django REST Framework (DRF), HTMX, SQLAlchemy, AI Agents (PydanticAI, CrewAI), LLM Integration (OpenAI/Anthropic), Model Context Protocol (MCP) servers, Human-in-the-loop Approval Workflows, Celery, Redis, WebSockets"
+        details: "Python, Django 6.0, Django REST Framework (DRF), HTMX, SQLAlchemy, AI Agents (PydanticAI, CrewAI), LLM Integration (OpenAI/Anthropic), Model Context Protocol (MCP) servers, Celery, Redis, WebSockets"
 
       - label: "Databases & Data Management"
-        details: "PostgreSQL, SQLite, Database Modeling, Query Optimization, Indexing (GIN/Trigram), N+1 Elimination, select_for_update, Redis Caching & Invalidation, Offline-first Data Sync, Atomic Counters, PII Encryption, Timezone-aware Logic"
+        details: "PostgreSQL, SQLite, Database Modeling, Query Optimization, Indexing (GIN/Trigram), N+1 Elimination, select_for_update, Redis Caching, Offline-first Data Sync, Atomic Counters, PII Encryption, Timezone-aware Logic"
 
       - label: "API Design & Security"
-        details: "RESTful APIs, JWT Authentication, OAuth, CORS, CSRF, API Versioning, OpenAPI, RBAC, Rate Limiting, Idempotency, Circuit Breakers, Optimistic Concurrency"
+        details: "RESTful APIs, JWT Authentication, OAuth, CORS, CSRF, API Versioning, OpenAPI, RBAC, Rate Limiting, Idempotency, Circuit Breakers"
 
       - label: "Asynchronous & Background Processing"
         details: "Celery, Celery Beat, Flower, Task Scheduling, Message Queues, Event-driven Workflows"
