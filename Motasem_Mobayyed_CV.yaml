@@ -26,6 +26,8 @@ cv:
           Expert in transforming complex business requirements into scalable technical architectures
           using **SOLID principles**, **Clean Architecture**, and **Domain-Driven Design**. Experienced in delivering **scalable RESTful APIs**,
           **real-time systems**, and **AI Agentic workflows** (including an **MCP server** for AI agents) across multiple production platforms.
+          Hands-on **front-end** experience building responsive, Arabic/RTL web interfaces with **HTML, CSS, JavaScript, HTMX, and Tailwind CSS**,
+          including a customized **Django Unfold** admin panel, browser-side resumable uploads, an audio player, and a photo gallery lightbox.
           Strong expertise in **database design**, **PostgreSQL and Redis performance optimization**, and **Observability** (OpenTelemetry, Prometheus, Grafana), with hands-on experience in **SaaS development**,
           **production deployments** (Docker, Nginx, Cloudflare, Coolify, S3-compatible object storage), and automated **CI/CD pipelines**.
           Recently delivered a fully tested Django platform with resumable direct-to-S3 uploads and regression-tested query performance,
@@ -59,10 +61,10 @@ cv:
         end_date: "present"
         highlights:
           - "Volunteering as sole developer of an Arabic (RTL) school platform built with **Django, DRF, HTMX, and PostgreSQL**, taking it from prototype to a live **Docker / Nginx / Cloudflare / Coolify** deployment with a documented runbook."
-          - "Built the content platform end to end: video, audio, and text lessons organized by series, a book library, news and activities, photo albums, scholars, Arabic-normalized site search, and a contact form, plus a **JWT-secured REST API** and an **MCP server** that lets AI agents propose content fixes through a human approval queue."
+          - "Built the content platform end to end: video, audio, and text lessons organized by series, a book library, news and activities, photo albums, scholars, downloadable Android apps, Arabic-normalized site search, and a contact form, plus a **JWT-secured REST API** and an **MCP server** that lets AI agents propose content fixes through a human approval queue."
           - "Improved performance and reliability with a fail-safe **Redis** cache (homepage down from 11 queries to none), **resumable direct-to-S3 multipart uploads** for files up to 2 GB, and **optimistic concurrency** in the admin CMS."
           - "Independently designed and shipped an offline-first **Flet** mobile app for Quran memorization centers with a **DDD**-structured backend, bidirectional **SQLite-to-PostgreSQL** sync, and a full Android APK build/auto-update pipeline."
-          - "Independently designed and shipped a **Flet**-based Islamic devotional mobile app, including a from-scratch framework migration off Kivy/KivyMD and a JSON content pipeline served from object storage that decouples content updates from app releases."
+          - "Independently designed and built a **Flet**-based Islamic devotional mobile app, migrated from Kivy/KivyMD, with server-published content, offline location-based prayer times, and remotely controlled optional or required updates."
           - "Applied consistent engineering practices across all three efforts — clean architecture, profiling-driven optimization, and platform-constraint-driven design decisions — while working independently end-to-end from architecture to deployment."
 
       - company: "MAF Palestinian Consultative Center"
@@ -122,8 +124,8 @@ cv:
         highlights:
           - "Structured the site as 10 Django apps on one layered pattern (models, services, HTMX-aware views, DRF layer, admin), covering lessons, a book library, news, photo albums, scholars, and search."
           - "Optimized the read path with a **Redis** cache that degrades gracefully, **trigram GIN** search indexes, N+1 elimination, and tests that pin the query count of every page and API list."
-          - "Implemented **resumable S3 multipart uploads** from the browser (retry with backoff, resume after reload, signed tokens, media validation) plus bulk upload and a YouTube playlist importer."
-          - "Built a **REST API** with JWT and OpenAPI docs and an **MCP server** whose agent suggestions need admin approval, and added production **SEO** (sitemaps, JSON-LD), rate limiting, and an **MkDocs** documentation site."
+          - "Implemented **resumable S3 multipart uploads** (retry with backoff, resume after reload, signed tokens, media validation), a read-only storage dashboard that flags orphaned and missing files, and **Nginx** download fixes that restore file size and progress bars."
+          - "Built a **REST API** with JWT and OpenAPI docs, an **MCP server** whose agent suggestions need admin approval, Android APK distribution with SHA-256 checksums, production **SEO** (sitemaps, JSON-LD), rate limiting, and an **MkDocs** site."
 
       - name: "Quran Center Attendance & Evaluation System"
         role: "Full-Stack Developer"
@@ -139,15 +141,15 @@ cv:
 
       - name: "Azkar Devotional App"
         role: "Mobile Developer"
-        tech_stack: "Python, Flet (Flutter-backed), Android, Hetzner Object Storage (S3), Google Drive, Kivy/KivyMD (legacy)"
+        tech_stack: "Python, Flet (Flutter-backed), Android, Hetzner Object Storage (S3), flet-geolocator, adhanpy, pytest, Kivy/KivyMD (legacy)"
         summary: |
           Islamic devotional-text mobile app delivering daily azkar, awrad, and hikam with tap-to-count
-          dhikr tracking, prayer-time calculation, and remotely-synced content.
+          dhikr tracking, offline location-based prayer times, and remotely-published content.
         highlights:
-          - "Rewrote the app from a Kivy/KivyMD prototype to **Flet** in a single day after hand-rolled Arabic RTL text-shaping and Android packaging workarounds proved too costly to maintain, deleting the legacy framework outright rather than patching it further."
-          - "Moved devotional content from hardcoded Python into versioned JSON served from **S3-compatible object storage**, checked without blocking startup, decoupling content updates from app releases."
-          - "Implemented adhan-based **prayer-time calculation** with bundled tzdata so `Asia/Gaza` resolves on Android, and day-boundary-aware progress persistence for daily counters."
-          - "Configured and shipped the Android build pipeline (`flet build apk/aab`) with lazy-imported routes to cut cold-start time, plus a Google Drive-based in-app update checker."
+          - "Rewrote a Kivy/KivyMD prototype in **Flet** to fix Arabic RTL and packaging problems, then made menus and sections **content-driven** from versioned JSON on **S3-compatible storage**, so new content needs no app release."
+          - "Built offline **prayer times** from GPS or a searchable city list, with typo-tolerant Arabic/English search, Android location-permission handling, and a city list that updates without a new APK."
+          - "Designed a two-stage update system (optional, then required with a blocking screen) and protected upgrades by migrating saved favorites, using atomic writes, and recovering from damaged data files."
+          - "Hardened releases with a content publish script that validates versions before upload, APK checks that reject leaked files and debug signatures, **pytest** tests, and a written release checklist."
 
       - name: "Manga Scraping Automation"
         role: "Python Scraping Developer"
@@ -263,13 +265,13 @@ cv:
         details: "OpenTelemetry, Prometheus, Grafana, Loki, Jaeger, Swagger UI, DRF-Spectacular, Logging, Profiling, Diagnostics"
 
       - label: "Mobile Development"
-        details: "Flet (Flutter-backed Python), Android APK/AAB Builds, Offline-first Architecture, In-app Auto-update Pipelines, Arabic/RTL UI"
+        details: "Flet (Flutter-backed Python), Android APK/AAB Builds, Offline-first Architecture, In-app Auto-update Pipelines, Geolocation & Permissions, Arabic/RTL UI"
 
       - label: "Automation & Web Scraping"
         details: "Selenium, BeautifulSoup, Multiprocessing, Regex, PDF Generation, Meta Cloud API (WhatsApp Flows)"
 
       - label: "Frontend Fundamentals"
-        details: "HTML, CSS, JavaScript, Tailwind CSS, HTMX, Bootstrap, Wagtail CMS, PyScript, SEO (Sitemaps, JSON-LD), MkDocs"
+        details: "HTML, CSS, JavaScript, Tailwind CSS, HTMX, Bootstrap, Django Unfold, Wagtail CMS, PyScript, SEO (Sitemaps, JSON-LD), MkDocs"
 
       - label: "Development Practices"
         details: "Clean Architecture, SOLID Principles, Domain-Driven Design (DDD), Git, Unit & Integration Testing (pytest, Django tests, query-count regression tests), ruff, mypy, Agile Collaboration"

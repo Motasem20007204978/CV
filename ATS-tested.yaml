@@ -21,7 +21,7 @@ cv:
           **Senior Backend Engineer & AI Systems Architect** specialized in **Python** and **Django**.
           Expert in transforming complex business requirements into scalable architectures using
           **SOLID principles** and **Clean Code**. Proven track record in delivering **RESTful APIs**,
-          **real-time systems**, and **AI Agentic workflows** (including an **MCP server**). Expert in **database design**,
+          **real-time systems**, and **AI Agentic workflows** (including an **MCP server**). Hands-on **front-end** work in **HTML, CSS, JavaScript, HTMX, and Tailwind CSS** (Arabic/RTL interfaces, a customized **Django Unfold** admin panel, resumable uploads, an audio player, a photo lightbox). Expert in **database design**,
           **PostgreSQL and Redis performance optimization**, **Observability** (Prometheus, Grafana), and **Flet mobile apps**. Committed
           to delivering **world-class quality** in dynamic, remote-first environments.
 
@@ -51,7 +51,7 @@ cv:
         highlights:
           - "Sole developer of an Arabic (RTL) school platform using **Django, DRF, HTMX, and PostgreSQL**, deployed with **Docker, Nginx, Cloudflare, and Coolify**."
           - "Built a **JWT-secured REST API** and an **MCP server** for AI agents with a human approval queue; improved performance with a **Redis** cache and **resumable direct-to-S3 uploads**."
-          - "Shipped two offline-first **Flet** Android apps with **SQLite-to-PostgreSQL** sync, **DDD** architecture, and APK auto-update pipelines."
+          - "Built two **Flet** Android apps: an offline-first one with **SQLite-to-PostgreSQL** sync, **DDD** architecture, and APK auto-update, and a devotional one with server-published content, location-based prayer times, and optional or required updates."
 
       - company: "MAF Palestinian Consultative Center"
         position: "Backend Development Training"
@@ -77,8 +77,8 @@ cv:
         role: "Backend Developer"
         tech_stack: "Django, DRF, HTMX, PostgreSQL, Redis, S3, Docker, Nginx, Cloudflare, MCP"
         highlights:
-          - "Built a layered Django platform (lessons, library, news, albums, search) with a **JWT REST API** and an **MCP server** whose AI suggestions need admin approval."
-          - "Optimized reads with **Redis caching**, **trigram GIN indexes**, and query-count regression tests; implemented **resumable S3 multipart uploads**."
+          - "Built a layered Django platform (lessons, library, news, albums, search) with a **JWT REST API**, Android APK distribution, and an **MCP server** whose AI suggestions need admin approval."
+          - "Optimized reads with **Redis caching**, **trigram GIN indexes**, and query-count tests; added **resumable S3 multipart uploads**, a storage dashboard for orphaned and missing files, and **Nginx** download fixes."
 
       - name: "Quran Center Attendance & Evaluation System"
         role: "Full-Stack Developer"
@@ -89,10 +89,10 @@ cv:
 
       - name: "Azkar Devotional App"
         role: "Mobile Developer"
-        tech_stack: "Python, Flet, Android, S3-compatible Object Storage, Google Drive"
+        tech_stack: "Python, Flet, Android, S3-compatible Object Storage, flet-geolocator, adhanpy, pytest"
         highlights:
-          - "Migrated the app from Kivy/KivyMD to **Flet** in one day to solve Arabic RTL rendering and Android packaging problems."
-          - "Decoupled content from releases with versioned JSON on **object storage**; built prayer-time calculation and the Android build/update pipeline."
+          - "Migrated from Kivy/KivyMD to **Flet** and made sections **content-driven** from versioned JSON on **object storage**; built offline prayer times from GPS or a searchable city list."
+          - "Designed optional and required in-app updates and hardened releases with content validation, APK signature checks, and **pytest** tests."
 
       - name: "Leads Management System"
         role: "Backend Developer"
@@ -139,10 +139,10 @@ cv:
         details: "Unit & Integration Testing (pytest), Query-count Regression Tests, factory-boy, ruff, mypy, TDD, Git, Agile Collaboration, System Analysis, Documentation"
 
       - label: "Mobile Development"
-        details: "Flet (Flutter-backed Python), Android APK/AAB Builds, Offline-first Architecture, In-app Auto-update Pipelines, Arabic/RTL UI"
+        details: "Flet (Flutter-backed Python), Android APK/AAB Builds, Offline-first Architecture, In-app Auto-update Pipelines, Geolocation & Permissions, Arabic/RTL UI"
 
       - label: "Frontend & Web Fundamentals"
-        details: "HTML, CSS, JavaScript, Bootstrap, Tailwind CSS, Wagtail CMS, PyScript, SEO Optimization, MkDocs"
+        details: "HTML, CSS, JavaScript, HTMX, Bootstrap, Tailwind CSS, Django Unfold, Wagtail CMS, PyScript, SEO Optimization, MkDocs"
 
     languages:
       - label: "Arabic"
