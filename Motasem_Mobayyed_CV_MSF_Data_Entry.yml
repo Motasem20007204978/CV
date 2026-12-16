@@ -1,61 +1,82 @@
 cv:
   name: "Motasem Al-Mobayyed"
-  headline: "Data Entry Operator Applicant (MT04900) | Software Engineering Graduate"
+  headline: "Data Entry Operator (MT04900) Applicant | Software Engineering Graduate"
 
   location: "Gaza-Palestine"
   email: "motasemalmobayyed@gmail.com"
   phone: "+972 597204978"
 
+  social_networks:
+    - network: LinkedIn
+      username: motasem-mbyd
+    - network: GitHub
+      username: Motasem20007204978
+
   sections:
 
-    profile:
-      - "Software Engineering graduate applying for the Data Entry Operator position (MT04900). Experienced in structuring, storing and checking data in databases, and in protecting personal information. Native Arabic speaker with a good working level of English."
+    summary:
+      - |
+          **Software Engineering graduate** with hands-on experience in **databases**, **data integrity**,
+          **backups** and **protecting sensitive records**. Applying for the **Data Entry Operator** position.
+          Native Arabic speaker with a good working level of English.
 
-    data_related_experience:
-      - company: "Algommaryya School (Volunteer)"
-        position: "Backend & Mobile App Developer"
-        start_date: "2026-07"
-        end_date: "present"
-        highlights:
-          - "Built an offline-first attendance and evaluation app for a Quran center, syncing records from the device to a central database."
-          - "Designed safeguards so that editors cannot silently overwrite each other's changes."
-
+    experience:
       - company: "Freelance / Contract Work"
         position: "Lead Backend & Platform Engineer"
         start_date: "2023-03"
         end_date: "2026-06"
         highlights:
-          - "Designed and optimized PostgreSQL databases."
-          - "Protected personal data with encryption and role-based access control."
+          - "Designed and maintained **PostgreSQL** databases for user records, transactions and case tracking."
+          - "Built **custom reports** and filtered data exports so non-technical staff could retrieve data on demand."
+          - "Set up **automated backups** to protect against data loss."
+          - "Protected sensitive personal records with **access control** and **encryption**."
 
-    selected_project:
-      - name: "Business Data Extraction"
+      - company: "Algommaryya School to Revive Science (Volunteer)"
+        position: "Backend & Mobile App Developer"
+        start_date: "2026-07"
+        end_date: "present"
         highlights:
-          - "Extracted and stored more than 100,000 business records in a normalized database."
+          - "Built an **offline-first** Quran-center attendance and evaluation app that syncs records to a central database."
+          - "Designed safeguards so that editors cannot silently **overwrite** each other's changes."
+
+      - company: "MAF Palestinian Consultative Center"
+        position: "Backend Development Training"
+        start_date: "2022-07"
+        end_date: "2023-01"
+        highlights:
+          - "Completed an intensive **6-month training program**, including **database management**."
+
+    projects:
+      - name: "Maroof Business Data Automation"
+        highlights:
+          - "Collected and stored **100,000+ business records** in a normalized database, cutting extraction time by over **60%**."
 
     education:
       - institution: "Al-Azhar University – Gaza"
         area: "Software Engineering"
-        start_date: "2018-09"
-        end_date: "2023-05"
+        start_date: 2018-09
+        end_date: 2023-05
         highlights:
-          - "Bachelor's Degree in Software Engineering with GPA 85%+."
+          - "Bachelor's Degree in Software Engineering with **GPA 85%+**."
 
     courses:
-      - bullet: "Google IT Automation with Python (Coursera)"
-      - bullet: "Python for Everybody (Coursera)"
+      - name: "Google IT Automation with Python"
+        location: "Coursera"
+
+      - name: "Python for Everybody"
+        location: "Coursera"
 
     skills:
-      - label: "Data"
-        details: "Database modeling, data storage and querying (PostgreSQL, SQLite), data synchronization"
-      - label: "Confidentiality"
-        details: "Access control, encryption of personal data"
+      - label: "Data Management"
+        details: "PostgreSQL, SQL, SQLite, Data Integrity, Backups, Data Extraction & Reporting"
+      - label: "Data Protection"
+        details: "Role-based Access Control, PII Encryption, Confidential Record Handling"
 
     languages:
       - label: "Arabic"
         details: "Native"
       - label: "English"
-        details: "Good working level"
+        details: "Good Working Language"
 
 settings:
   render_command:
