@@ -17,6 +17,7 @@ Specializing in Python, Django, scalable RESTful APIs, real-time systems, and AI
 .
 ├── Motasem_Mobayyed_CV.yaml    # Main CV content (experience, projects, skills, etc.)
 ├── ATS-tested.yaml             # ATS-optimized variant
+├── system-developer-cv.yml     # System-developer-focused variant
 ├── design.yml                  # Design/layout configuration (theme, fonts, colors)
 ├── assets/
 │   └── profile.png             # Profile photo
