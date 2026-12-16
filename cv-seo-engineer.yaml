@@ -1,0 +1,98 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/rendercv/rendercv/refs/tags/v2.8/schema.json
+cv:
+  name: Motasem Al-Mobayyed
+  headline: Technical SEO Engineer | Django, Structured Data & Site Performance
+  location: Gaza-Palestine
+  email: motasemalmobayyed@gmail.com
+  phone: +972 597204978
+  social_networks:
+  - network: LinkedIn
+    username: motasem-mbyd
+  - network: GitHub
+    username: Motasem20007204978
+  - network: X
+    username: m3tsm_anwr
+  - network: Telegram
+    username: Motasem_Anwar
+  - network: WhatsApp
+    username: '+972597204978'
+  sections:
+    summary:
+    - '**Technical SEO** developer on **Django** sites: canonical URLs, **JSON-LD** structured data, sitemaps, robots rules, **Open Graph** previews, and **Lighthouse** fixes, built in code instead of plugins. Handles Arabic/RTL sites and **Wagtail CMS** content structure. Pairs SEO with backend performance (**Redis** caching, query optimization, **Nginx**) so pages are both indexable and fast.'
+    experience:
+    - company: Freelance / Contract Work
+      position: Lead Backend & Platform Engineer
+      start_date: 2023-03
+      end_date: 2026-06
+      highlights:
+      - Architected high-availability **RESTful APIs** using **Python, Django, and DRF**, implementing advanced security layers (JWT, OAuth, RBAC, and PII encryption).
+      - Deployed production systems using **Docker, Gunicorn, and Nginx** with a focus on Infrastructure-as-Code and fault-tolerant deployments.
+      - Collaborated with global clients to analyze requirements, estimate scope, and deliver high-impact technical roadmaps aligned with business goals.
+    - company: Algommaryya School to Revive Science (Volunteer)
+      position: Backend Developer (SEO & Performance)
+      start_date: 2026-07
+      end_date: present
+      summary: Sole developer of an Arabic/RTL school platform, taken from prototype to a live Docker/Nginx/Cloudflare/Coolify deployment.
+      highlights:
+      - Improved indexing and link previews on an Arabic site with canonical URLs, structured data, a sectioned sitemap and noindex rules for thin pages.
+      - Used a Redis cache for the homepage and sitemaps, cutting homepage queries from **11 to 0** and response time from **127 ms to 37 ms** (measured on generated data).
+    - company: MAF Palestinian Consultative Center
+      position: Backend Development Training
+      start_date: 2022-07
+      end_date: 2023-01
+      highlights:
+      - Completed an intensive **6-month backend development training program** focused on Python and Django.
+      - Gained hands-on experience in building **RESTful APIs**, implementing **authentication mechanisms**, and managing **databases**.
+      - Developed practical skills in **asynchronous task processing** using **Celery** and **Redis**.
+      - Worked on real-world projects, applying best practices in **code organization**, **testing**, and **deployment**.
+    projects:
+    - name: Algommaryya School Platform (Volunteer)
+      role: Backend Developer
+      tech_stack: Python, Django, DRF, HTMX, Tailwind CSS, PostgreSQL, Redis, S3, Gunicorn, Docker, Nginx, Cloudflare, Coolify, MCP, Telegram Bot API (aiogram)
+      summary: Arabic/RTL school website for lessons, library and news, built with Claude Code, set up for Google and Bing and for WhatsApp and Facebook link previews.
+      highlights:
+      - 'Built the head of every public page from one function: title, 160-character description cut at a word boundary, **canonical URL**, robots directive, **Open Graph** and Twitter tags, always with a **BreadcrumbList**.'
+      - 'Defined the **canonical** rules for query parameters: series and category pages are indexable landing pages, filters and tracking parameters (`utm_*`, `fbclid`, `gclid`) are dropped, and search, empty or unknown filters are **noindex**, so thin pages are not indexed.'
+      - Generated **JSON-LD** structured data in Python for each content type (organization and website search, video, audio, article, book, news, event, image gallery) and escaped it so a title cannot break out of the script tag.
+      - Built a sitemap index split by section with `lastmod`, and a cache-warming command that rebuilds sitemaps before they expire; returned **410** for removed sections and fixed logo alt text, image sizes and title format.
+      - Kept `robots.txt` from blocking query URLs, so crawlers can still read each page's canonical and noindex tags, while blocking heavy media files and bandwidth-heavy bots.
+      - 'Improved page quality for **Lighthouse**: self-hosted fonts and htmx, text contrast, and a **Content-Security-Policy** rolled out in report-only mode.'
+      - Wrote a SEO guide covering page tags, parameter rules, structured data, sitemaps and the steps after launch, including a warning about fake indexing-service emails.
+    - name: TechCare System
+      role: Web Developer
+      tech_stack: Django, Wagtail CMS, Gunicorn, Nginx
+      highlights:
+      - Improved **SEO performance** through content structure and metadata optimization.
+      - Enhanced frontend usability with responsive UI improvements.
+      - Refactored Django architecture for scalability and maintainability.
+      - Deployed and optimized production services using **Gunicorn** and **Nginx**.
+    education:
+    - institution: Al-Azhar University – Gaza
+      area: Software Engineering
+      start_date: 2018-09
+      end_date: 2023-05
+      highlights:
+      - Bachelor's Degree in Software Engineering with **GPA 85%+**.
+      - Strong foundation in **computer science**, **algorithms**, and **data structures**.
+      - Applied **software engineering principles**, including system design, testing, and documentation.
+      - Hands-on experience with **databases**, **DevOps fundamentals**, and **security best practices**.
+      - Developed collaboration and communication skills through **team-based and Agile projects**.
+    skills:
+    - label: Technical SEO
+      details: Canonical URLs, Meta Tags, Open Graph & Twitter Cards, JSON-LD / schema.org, Sitemaps (index, lastmod, cache warming), robots.txt, noindex Rules, Breadcrumbs, HTTP 410/404 Handling, Pagination SEO, Arabic/RTL SEO, Lighthouse Fixes
+    - label: Frontend Fundamentals
+      details: HTML, CSS, JavaScript, Tailwind CSS, HTMX, Bootstrap, Django Unfold, Wagtail CMS, PyScript, SEO (Sitemaps, JSON-LD), MkDocs
+    - label: Performance & Delivery
+      details: Redis Caching, Nginx Media Caching, Cloudflare, Query Optimization, Self-hosted Fonts, Content-Security-Policy, Docker, Coolify
+    - label: Backend & AI Architecture
+      details: Python, Django 6.0, Django REST Framework (DRF), HTMX, SQLAlchemy, AI Agents (PydanticAI, CrewAI), LLM Integration (OpenAI/Anthropic), Model Context Protocol (MCP) servers, Celery, Redis, WebSockets
+    - label: Development Practices
+      details: Clean Architecture, SOLID Principles, Domain-Driven Design (DDD), Git, Unit & Integration Testing (pytest, Django tests, query-count regression tests), ruff, mypy, Agile Collaboration
+    languages:
+    - label: Arabic
+      details: Native
+    - label: English
+      details: Good Working Language
+settings:
+  render_command:
+    design: ./design.yml

@@ -1,6 +1,6 @@
 cv:
   name: "Motasem Al-Mobayyed"
-  headline: "Senior Backend Engineer | AI Systems Architect | Python & Django Expert"
+  headline: "System Design Architect | Backend Engineer | Python, Django & AI-Assisted Delivery"
   photo: "assets/profile.png"
 
   location: "Gaza, Palestine"
@@ -18,12 +18,12 @@ cv:
   sections:
     summary:
       - |
-          **Senior Backend Engineer & AI Systems Architect** specialized in **Python** and **Django**.
-          Expert in transforming complex business requirements into scalable architectures using
-          **SOLID principles** and **Clean Code**. Proven track record in delivering **RESTful APIs**,
-          **real-time systems**, and **AI Agentic workflows** (including an **MCP server**). Hands-on **front-end** work in **HTML, CSS, JavaScript, HTMX, and Tailwind CSS** (Arabic/RTL interfaces, a customized **Django Unfold** admin panel, resumable uploads, an audio player, a photo lightbox). Expert in **database design**,
-          **PostgreSQL and Redis performance optimization**, **Observability** (Prometheus, Grafana), and **Flet mobile apps**. Committed
-          to delivering **world-class quality** in dynamic, remote-first environments.
+          **System Design Architect** who turns business requirements into scalable, secure systems. Chooses the architecture,
+          defines the rules and data model, and directs **AI coding tools** to implement them, then reviews the results for logic errors,
+          security gaps, and business-rule mistakes. Stack-flexible, with production work in **Python**, **Django**, **PostgreSQL**,
+          **Redis**, **Flet**, and **aiogram**. Delivers **RESTful APIs**, **real-time systems**, and **AI agentic workflows**
+          (including an **MCP server**), plus **front-end** work in **HTML, CSS, JavaScript, HTMX, and Tailwind CSS**.
+          Skilled in **database design**, **performance optimization**, and **Observability** (Prometheus, Grafana).
 
     experience:
       - company: "Freelance / Contract Work"
@@ -51,6 +51,7 @@ cv:
         highlights:
           - "Sole developer of an Arabic (RTL) school platform using **Django, DRF, HTMX, and PostgreSQL**, deployed with **Docker, Nginx, Cloudflare, and Coolify**."
           - "Built a **JWT-secured REST API** and an **MCP server** for AI agents with a human approval queue; improved performance with a **Redis** cache and **resumable direct-to-S3 uploads**."
+          - "Built a **Telegram bot** (aiogram) for uploading photo albums, with account linking by emailed code or admin approval and draft albums reviewed by an administrator before publishing."
           - "Built two **Flet** Android apps: an offline-first one with **SQLite-to-PostgreSQL** sync, **DDD** architecture, and APK auto-update, and a devotional one with server-published content, location-based prayer times, and optional or required updates."
 
       - company: "MAF Palestinian Consultative Center"

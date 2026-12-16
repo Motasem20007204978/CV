@@ -1,0 +1,123 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/rendercv/rendercv/refs/tags/v2.8/schema.json
+cv:
+  name: Motasem Al-Mobayyed
+  headline: Backend Engineer | Observability, Performance & Reliability
+  location: Gaza-Palestine
+  email: motasemalmobayyed@gmail.com
+  phone: +972 597204978
+  social_networks:
+  - network: LinkedIn
+    username: motasem-mbyd
+  - network: GitHub
+    username: Motasem20007204978
+  - network: X
+    username: m3tsm_anwr
+  - network: Telegram
+    username: Motasem_Anwar
+  - network: WhatsApp
+    username: '+972597204978'
+  sections:
+    summary:
+    - '**Backend engineer** who makes Django systems visible and diagnosable: **OpenTelemetry** tracing (**Jaeger**), **Prometheus**, **Grafana**, **Loki**, **circuit breakers**, and query-count tests. Finds the real cause by measuring and tracing across layers (application, **PostgreSQL**, **Nginx**, proxy, **Cloudflare**) and keeps an issue log with verified causes and fixes.'
+    experience:
+    - company: Freelance / Contract Work
+      position: Lead Backend & Platform Engineer
+      start_date: 2023-03
+      end_date: 2026-06
+      highlights:
+      - Integrated advanced **observability pipelines** (OpenTelemetry, Prometheus, Grafana, Loki) for distributed tracing and proactive production diagnostics.
+      - Applied production-hardened patterns including **Circuit Breakers (Redis-backed)** and idempotent state transitions.
+      - Architected high-availability **RESTful APIs** using **Python, Django, and DRF**, implementing advanced security layers (JWT, OAuth, RBAC, and PII encryption).
+      - Deployed production systems using **Docker, Gunicorn, and Nginx** with a focus on Infrastructure-as-Code and fault-tolerant deployments.
+    - company: Algommaryya School to Revive Science (Volunteer)
+      position: Backend & Platform Developer
+      start_date: 2026-07
+      end_date: present
+      summary: Sole developer of an Arabic/RTL school platform, taken from prototype to a live Docker/Nginx/Cloudflare/Coolify deployment.
+      highlights:
+      - Found slow queries and a lost download progress bar by measuring and tracing, then fixed each at its source.
+      - Specified a private Redis cache with database fallback, cutting homepage queries from **11 to 0** (measured on generated data).
+    - company: MAF Palestinian Consultative Center
+      position: Backend Development Training
+      start_date: 2022-07
+      end_date: 2023-01
+      highlights:
+      - Completed an intensive **6-month backend development training program** focused on Python and Django.
+      - Gained hands-on experience in building **RESTful APIs**, implementing **authentication mechanisms**, and managing **databases**.
+      - Developed practical skills in **asynchronous task processing** using **Celery** and **Redis**.
+      - Worked on real-world projects, applying best practices in **code organization**, **testing**, and **deployment**.
+    projects:
+    - name: Algommaryya School Platform (Volunteer)
+      role: Backend Developer
+      tech_stack: Python, Django, DRF, HTMX, Tailwind CSS, PostgreSQL, Redis, S3, Gunicorn, Docker, Nginx, Cloudflare, Coolify, MCP, Telegram Bot API (aiogram)
+      summary: Sole developer of an Arabic/RTL school platform, deployed on Docker, Nginx, Cloudflare and Coolify, with measurement-first performance work.
+      highlights:
+      - Pinned **query counts** for public pages and the API with regression tests, so a slow query is caught as a test failure before release.
+      - 'Measured before fixing: a read-only database audit ranked findings by impact, stated its method and caveats, and listed what needed no change; the homepage dropped from **11 queries to 0** and **127 ms to 37 ms** after caching (measured on generated data).'
+      - Traced a download that lost its size and progress bar through two layers, **Nginx** slice caching and then the **Traefik** proxy's Gzip, instead of guessing, and fixed each at its source.
+      - Added media-request logging in **Nginx** and per-visitor rate limits, and set a 5-second **PostgreSQL** statement timeout, so slow or abusive requests show up and cannot hold workers.
+      - Rolled out a **Content-Security-Policy** in report-only mode to collect violations before enforcing it.
+      - Kept an issue log with status, severity, verified cause and fixing commit for each problem, and wrote a runbook and troubleshooting guide for the production server.
+    - name: Dawak Platform
+      role: Backend Engineer
+      tech_stack: Python, Django, Celery, Redis, PostgreSQL, WebSockets, Twilio, Docker, AWS S3, n8n
+      summary: 'Lead Backend Engineer architecting a real-time pharmacy discovery SaaS serving production workloads,
+
+        transforming complex pharmaceutical search requirements into a scalable, AI-driven architecture.
+
+        '
+      highlights:
+      - Engineered an AI-powered medicine recognition pipeline using **OpenAI & Anthropic SDKs**, driving an automated ranked dispatch orchestrator.
+      - Designed a multi-channel dispatch system via **WhatsApp Flows (Meta Cloud API)**, enforcing atomic claiming and idempotent transitions using **Redis**.
+    - name: Quran Center Attendance & Evaluation System
+      role: Full-Stack Developer
+      tech_stack: Python, Flet (Flutter-backed), SQLAlchemy, SQLite, PostgreSQL, Domain-Driven Design, Android
+      summary: 'Offline-first Quran memorization center app for teachers, admins, and parents, with bidirectional
+
+        SQLite-to-PostgreSQL sync and a distributed Android APK build/auto-update pipeline.
+
+        '
+      highlights:
+      - Eliminated an N+1 query pattern (~7 queries per student per render) found through profiling, and added a **version-stamped cache** so both UI writes and the background sync thread keep reads fresh.
+    - name: Social Media Platform API
+      role: Lead Backend Developer
+      tech_stack: Django, Django REST Framework, Redis, Celery, Docker, Gunicorn, Nginx, Prometheus
+      summary: 'Designed and led the development of a secure, scalable social media backend supporting real-time interactions and high user concurrency.
+
+        '
+      highlights:
+      - Architected a **scalable RESTful API** supporting posts, real-time chat, and notifications.
+      - Implemented **JWT and OAuth authentication** for secure user access.
+      - Designed optimized data models and serializers for high-concurrency workloads.
+      - Improved performance using **Redis caching** and **Celery background tasks**.
+      - Deployed production services with **Docker, Gunicorn, and Nginx**.
+    education:
+    - institution: Al-Azhar University – Gaza
+      area: Software Engineering
+      start_date: 2018-09
+      end_date: 2023-05
+      highlights:
+      - Bachelor's Degree in Software Engineering with **GPA 85%+**.
+      - Strong foundation in **computer science**, **algorithms**, and **data structures**.
+      - Applied **software engineering principles**, including system design, testing, and documentation.
+      - Hands-on experience with **databases**, **DevOps fundamentals**, and **security best practices**.
+      - Developed collaboration and communication skills through **team-based and Agile projects**.
+    skills:
+    - label: Monitoring & Observability
+      details: OpenTelemetry, Prometheus, Grafana, Loki, Jaeger, Swagger UI, DRF-Spectacular, Logging, Profiling, Diagnostics
+    - label: Databases & Data Management
+      details: PostgreSQL, SQLite, Database Modeling, Query Optimization, Indexing (GIN/Trigram), N+1 Elimination, select_for_update, Redis Caching, Offline-first Data Sync, Atomic Counters, PII Encryption, Timezone-aware Logic
+    - label: DevOps & Deployment
+      details: Docker, Docker Compose, Gunicorn, Nginx, Cloudflare, Coolify, S3-compatible Object Storage (Multipart/Presigned Uploads), GitHub Actions CI/CD, Linux, Environment Configuration, Makefiles, Pre-commit Hooks
+    - label: Asynchronous & Background Processing
+      details: Celery, Celery Beat, Flower, Task Scheduling, Message Queues, Event-driven Workflows
+    - label: Development Practices
+      details: Clean Architecture, SOLID Principles, Domain-Driven Design (DDD), Git, Unit & Integration Testing (pytest, Django tests, query-count regression tests), ruff, mypy, Agile Collaboration
+    languages:
+    - label: Arabic
+      details: Native
+    - label: English
+      details: Good Working Language
+settings:
+  render_command:
+    design: ./design.yml

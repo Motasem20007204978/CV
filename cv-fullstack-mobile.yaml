@@ -1,0 +1,204 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/rendercv/rendercv/refs/tags/v2.8/schema.json
+cv:
+  name: Motasem Al-Mobayyed
+  headline: Full-Stack Developer | Django, HTMX, Tailwind & Flet Android Apps
+  location: Gaza-Palestine
+  email: motasemalmobayyed@gmail.com
+  phone: +972 597204978
+  social_networks:
+  - network: LinkedIn
+    username: motasem-mbyd
+  - network: GitHub
+    username: Motasem20007204978
+  - network: X
+    username: m3tsm_anwr
+  - network: Telegram
+    username: Motasem_Anwar
+  - network: WhatsApp
+    username: '+972597204978'
+  sections:
+    summary:
+    - '**Full-Stack Developer** who ships web and Android products end to end with **Python**. Builds responsive **Arabic/RTL** web interfaces with **Django**, **HTMX**, **Tailwind CSS**, and **JavaScript**, and cross-platform **Android** apps with **Flet**, including offline-first apps with **SQLite-to-PostgreSQL** sync and in-app update pipelines. Backed by solid **REST API** and **PostgreSQL** skills, so the front end and the data layer are designed together.'
+    experience:
+    - company: Freelance / Contract Work
+      position: Lead Backend & Platform Engineer
+      start_date: 2023-03
+      end_date: 2026-06
+      highlights:
+      - Architected high-availability **RESTful APIs** using **Python, Django, and DRF**, implementing advanced security layers (JWT, OAuth, RBAC, and PII encryption).
+      - Designed **asynchronous and event-driven workflows** using **Celery, Redis, and message queues** to handle high-concurrency production workloads.
+      - Optimized mission-critical **PostgreSQL** schemas and query execution plans, reducing database latency and supporting scalable data growth.
+      - Conducted deep **Domain-Driven Design (DDD)** and data flow modeling, ensuring strict API contracts and decoupled service evolution.
+      - Established automated development standards using **Makefiles and Pre-commit hooks**, ensuring **global-tier code quality** and environment consistency.
+      - Deployed production systems using **Docker, Gunicorn, and Nginx** with a focus on Infrastructure-as-Code and fault-tolerant deployments.
+      - Collaborated with global clients to analyze requirements, estimate scope, and deliver high-impact technical roadmaps aligned with business goals.
+    - company: Algommaryya School to Revive Science (Volunteer)
+      position: Full-Stack & Mobile Developer
+      start_date: 2026-07
+      end_date: present
+      summary: Sole developer of an Arabic/RTL school platform, taken from prototype to a live Docker/Nginx/Cloudflare/Coolify deployment.
+      highlights:
+      - 'Built two **Flet** Android apps: a Quran-center app that works offline and syncs **SQLite to PostgreSQL**, and a devotional app moved off Kivy/KivyMD to fix Arabic RTL, with server-published content.'
+      - Chose a **propose-then-approve** queue over direct writes with logging for AI agents' content suggestions through the **MCP server**, so no suggestion goes live without an admin's approval.
+      - Built a **Telegram bot** (aiogram) that lets moderators upload photo albums from their phones, linking accounts by emailed code or admin approval and saving every album as a draft until an administrator publishes it.
+      - Bound direct-upload tokens to the uploading user and shortened lifetimes to **10-minute** part URLs and a **1-hour** save token, limiting misuse of a shared or leaked token.
+    - company: MAF Palestinian Consultative Center
+      position: Backend Development Training
+      start_date: 2022-07
+      end_date: 2023-01
+      highlights:
+      - Completed an intensive **6-month backend development training program** focused on Python and Django.
+      - Gained hands-on experience in building **RESTful APIs**, implementing **authentication mechanisms**, and managing **databases**.
+      - Developed practical skills in **asynchronous task processing** using **Celery** and **Redis**.
+      - Worked on real-world projects, applying best practices in **code organization**, **testing**, and **deployment**.
+    projects:
+    - name: Algommaryya School Platform (Volunteer)
+      role: Backend Developer
+      tech_stack: Python, Django, DRF, HTMX, Tailwind CSS, PostgreSQL, Redis, S3, Gunicorn, Docker, Nginx, Cloudflare, Coolify, MCP, Telegram Bot API (aiogram)
+      summary: 'Arabic/RTL school website with a public site, admin CMS, JWT-secured REST API, an MCP interface
+
+        for AI agents, and a Telegram bot for photo-album uploads.
+
+        '
+      highlights:
+      - Built Arabic/RTL interfaces with **Django templates, HTMX, and Tailwind CSS** using shared components and design tokens, with a custom **JavaScript** audio player, an RTL-aware photo lightbox (arrows, keys, swipe), and a drag-and-drop resumable upload widget.
+      - 'Improved page quality for Lighthouse: self-hosted fonts and htmx, WCAG AA text contrast, and a **Content-Security-Policy** rolled out in report-only mode with script nonces before enforcing.'
+      - Delivered resumable **direct-to-S3 multipart uploads** for files up to 2 GB and widened direct upload to every file field, so large media bypasses the application server.
+      - Built a **Telegram** album-upload bot (**aiogram 3**, long polling) with account linking by emailed code or admin-group approval, a fresh permission check on every message, and limits on linking attempts and uploads.
+      - 'Designed bot uploads to record photos first and store them only when the moderator finishes: images are validated, **EXIF and GPS metadata is stripped**, and the album is saved as a **draft** for admin review.'
+    - name: Quran Center Attendance & Evaluation System
+      role: Full-Stack Developer
+      tech_stack: Python, Flet (Flutter-backed), SQLAlchemy, SQLite, PostgreSQL, Domain-Driven Design, Android
+      summary: 'Offline-first Quran memorization center app for teachers, admins, and parents, with bidirectional
+
+        SQLite-to-PostgreSQL sync and a distributed Android APK build/auto-update pipeline.
+
+        '
+      highlights:
+      - Architected the backend with a clean **Domain-Driven Design** split (domain / infrastructure / application) from day one, a boundary that held through the whole project without ever being re-flattened.
+      - Designed conflict-safe offline sync (on-device UUID keys, propagating soft deletes, remote schema-version checks) and fixed Android concurrency defects — blocking SQLite calls on the event loop, UI updates from background threads, connection-pool contention — using `StaticPool`/`NullPool`/`QueuePool` strategies.
+      - Eliminated an N+1 query pattern (~7 queries per student per render) found through profiling, and added a **version-stamped cache** so both UI writes and the background sync thread keep reads fresh.
+      - 'Shipped a full Android distribution pipeline: bytecode precompilation, asset resizing, a remote-config credential flow, and an in-app auto-updater that stages APKs to Downloads and invokes the Android installer directly.'
+    - name: Azkar Devotional App
+      role: Mobile Developer
+      tech_stack: Python, Flet (Flutter-backed), Android, Hetzner Object Storage (S3), flet-geolocator, adhanpy, pytest, Kivy/KivyMD (legacy)
+      summary: 'Islamic devotional-text mobile app delivering daily azkar, awrad, and hikam with tap-to-count
+
+        dhikr tracking, offline location-based prayer times, and remotely-published content.
+
+        '
+      highlights:
+      - Rewrote a Kivy/KivyMD prototype in **Flet** to fix Arabic RTL and packaging problems, then made menus and sections **content-driven** from versioned JSON on **S3-compatible storage**, so new content needs no app release.
+      - Built offline **prayer times** from GPS or a searchable city list, with typo-tolerant Arabic/English search, Android location-permission handling, and a city list that updates without a new APK.
+      - Designed a two-stage update system (optional, then required with a blocking screen) and protected upgrades by migrating saved favorites, using atomic writes, and recovering from damaged data files.
+      - Hardened releases with a content publish script that validates versions before upload, APK checks that reject leaked files and debug signatures, **pytest** tests, and a written release checklist.
+    - name: Rawdat Al-Mutoon (In Development)
+      role: System Designer & Mobile Developer (AI-directed)
+      tech_stack: Flutter, Dart, Android, Django REST API (existing), Ed25519, GitHub Actions, AWS S3, MkDocs
+      summary: 'Offline-first Android app for reading Islamic texts and listening to audio lessons, built by directing
+
+        AI coding tools and reviewing their output. In development, not yet released.
+
+        '
+      highlights:
+      - 'Designed an **offline-first** architecture: texts and fonts ship inside the APK, while audio downloads and text updates live in app storage, using an existing **Django REST** API with no server changes.'
+      - 'Specified **signed content updates**: an **Ed25519**-signed manifest with per-file size and **SHA-256** checks, written to a temporary file then renamed, so altered or forged files are rejected (implemented and unit-tested, not yet enabled).'
+      - Chose manual publishing of texts so scholars approve changes before release, over publish-on-merge, and kept a risk register ranking open failure points by impact.
+      - Set up **GitHub Actions** workflows for checks, release APK builds with optional signing, and an emulator demo against a mock server; **AWS S3** publishing is prepared but not yet in use.
+    - name: Drug Store Management System
+      role: Lead Backend Developer
+      tech_stack: Django, Django REST Framework, Redis, Celery, Docker, HTML, CSS, JavaScript, PyScript
+      highlights:
+      - Designed a full-featured **RESTful API** for drug inventory, orders, users, and notifications.
+      - Implemented **token-based authentication and RBAC** for Admin and Pharmacy roles.
+      - Built scalable data models and background workflows using **Celery** and **Redis**.
+      - Developed an **API-integrated frontend** using **HTML, CSS, JavaScript, and PyScript** for real-time interactions.
+      - Enabled **real-time notifications** via **WebSockets**.
+      - Deployed and documented services using **Docker**, **Gunicorn**, **Nginx**, and **Swagger UI**.
+    - name: TechCare System
+      role: Web Developer
+      tech_stack: Django, Wagtail CMS, Gunicorn, Nginx
+      highlights:
+      - Improved **SEO performance** through content structure and metadata optimization.
+      - Enhanced frontend usability with responsive UI improvements.
+      - Refactored Django architecture for scalability and maintainability.
+      - Deployed and optimized production services using **Gunicorn** and **Nginx**.
+    - name: Dawak Platform
+      role: Backend Engineer
+      tech_stack: Python, Django, Celery, Redis, PostgreSQL, WebSockets, Twilio, Docker, AWS S3, n8n
+      summary: 'Lead Backend Engineer architecting a real-time pharmacy discovery SaaS serving production workloads,
+
+        transforming complex pharmaceutical search requirements into a scalable, AI-driven architecture.
+
+        '
+      highlights:
+      - Architected a real-time pharmacy discovery SaaS using **Django 6.0** and **PostgreSQL**, owning end-to-end multi-tenant design and production deployment.
+      - Engineered an AI-powered medicine recognition pipeline using **OpenAI & Anthropic SDKs**, driving an automated ranked dispatch orchestrator.
+      - Designed a multi-channel dispatch system via **WhatsApp Flows (Meta Cloud API)**, enforcing atomic claiming and idempotent transitions using **Redis**.
+      - Developed a high-precision ranking engine with **GPS-based filtering** and timezone-aware resets (**timezonefinder**) via atomic **PostgreSQL** counters.
+      - Established full-stack observability and resilience using **OpenTelemetry (Jaeger)**, **Prometheus**, and **Circuit Breakers** to ensure 99.9% system reliability.
+    - name: Food Delivery Management System
+      role: Backend Developer
+      tech_stack: Django, Django REST Framework, PostgreSQL, Redis, Celery
+      highlights:
+      - Architected high-performance APIs for orders, payments, and restaurant management.
+      - Implemented multi-role **RBAC** and **OTP-based authentication**.
+      - Integrated online payments and geo-based targeting features.
+      - Designed asynchronous workflows and notification systems.
+      - Optimized PostgreSQL schemas and Redis caching for scalability.
+    education:
+    - institution: Al-Azhar University – Gaza
+      area: Software Engineering
+      start_date: 2018-09
+      end_date: 2023-05
+      highlights:
+      - Bachelor's Degree in Software Engineering with **GPA 85%+**.
+      - Strong foundation in **computer science**, **algorithms**, and **data structures**.
+      - Applied **software engineering principles**, including system design, testing, and documentation.
+      - Hands-on experience with **databases**, **DevOps fundamentals**, and **security best practices**.
+      - Developed collaboration and communication skills through **team-based and Agile projects**.
+    courses:
+    - name: Python for Everybody
+      location: Coursera
+      highlights:
+      - Built strong foundations in **Python programming**, data handling, and file processing.
+      - Applied Python to **web scraping**, **API consumption**, and **SQLite-based data workflows**.
+    - name: Google IT Automation with Python
+      location: Coursera
+      highlights:
+      - Developed **Python automation scripts** for system tasks and workflow optimization.
+      - Gained practical experience with **Git**, **regular expressions**, and **API-based automation**.
+    - name: Meta Back-End Developer
+      location: Coursera
+      highlights:
+      - Designed and built **RESTful APIs** using **Django** and **Django REST Framework**.
+      - Implemented **authentication**, **database modeling**, and **background processing**.
+      - Deployed production-ready services using **Docker**, **Gunicorn**, and **Nginx**.
+    - name: Data Structures & Algorithms
+      location: Coursera
+      highlights:
+      - Solid understanding of core **data structures** and **algorithms**.
+      - Strengthened problem-solving skills through complexity analysis and algorithmic thinking.
+    skills:
+    - label: Frontend
+      details: HTML, CSS, JavaScript, HTMX, Tailwind CSS, Bootstrap, Django Templates, Django Unfold, Responsive & RTL Design, Accessibility (WCAG AA contrast), Content-Security-Policy, SEO (Sitemaps, JSON-LD)
+    - label: Mobile Development
+      details: Flet (Flutter-backed Python), Flutter (Dart, AI-assisted), Android APK/AAB Builds, Offline-first Architecture, In-app Auto-update Pipelines, Geolocation & Permissions, Arabic/RTL UI
+    - label: Backend & AI Architecture
+      details: Python, Django 6.0, Django REST Framework (DRF), HTMX, SQLAlchemy, AI Agents (PydanticAI, CrewAI), LLM Integration (OpenAI/Anthropic), Model Context Protocol (MCP) servers, Celery, Redis, WebSockets
+    - label: API Design & Security
+      details: RESTful APIs, JWT Authentication, OAuth, CORS, CSRF, API Versioning, OpenAPI, RBAC, Rate Limiting, Idempotency, Circuit Breakers
+    - label: Databases & Data Management
+      details: PostgreSQL, SQLite, Database Modeling, Query Optimization, Indexing (GIN/Trigram), N+1 Elimination, select_for_update, Redis Caching, Offline-first Data Sync, Atomic Counters, PII Encryption, Timezone-aware Logic
+    - label: DevOps & Deployment
+      details: Docker, Docker Compose, Gunicorn, Nginx, Cloudflare, Coolify, S3-compatible Object Storage (Multipart/Presigned Uploads), GitHub Actions CI/CD, Linux, Environment Configuration, Makefiles, Pre-commit Hooks
+    - label: Development Practices
+      details: Clean Architecture, SOLID Principles, Domain-Driven Design (DDD), Git, Unit & Integration Testing (pytest, Django tests, query-count regression tests), ruff, mypy, Agile Collaboration
+    languages:
+    - label: Arabic
+      details: Native
+    - label: English
+      details: Good Working Language
+settings:
+  render_command:
+    design: ./design.yml

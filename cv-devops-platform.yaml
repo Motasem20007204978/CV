@@ -1,0 +1,158 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/rendercv/rendercv/refs/tags/v2.8/schema.json
+cv:
+  name: Motasem Al-Mobayyed
+  headline: Platform & DevOps Engineer | Docker, Nginx, Cloudflare, Coolify & Observability
+  location: Gaza-Palestine
+  email: motasemalmobayyed@gmail.com
+  phone: +972 597204978
+  social_networks:
+  - network: LinkedIn
+    username: motasem-mbyd
+  - network: GitHub
+    username: Motasem20007204978
+  - network: X
+    username: m3tsm_anwr
+  - network: Telegram
+    username: Motasem_Anwar
+  - network: WhatsApp
+    username: '+972597204978'
+  sections:
+    summary:
+    - '**Platform Engineer** who designs, deploys, and operates Django-based systems with **Docker**, **Nginx**, **Cloudflare**, and **Coolify**. Experienced with edge and caching behavior, **S3-compatible object storage**, rate limiting, database timeouts, and **observability** (**OpenTelemetry**, **Prometheus**, **Grafana**, **Loki**). Writes runbooks, backup procedures, and scaling plans, and traces production faults across layers to the real cause.'
+    experience:
+    - company: Freelance / Contract Work
+      position: Lead Backend & Platform Engineer
+      start_date: 2023-03
+      end_date: 2026-06
+      highlights:
+      - Deployed production systems using **Docker, Gunicorn, and Nginx** with a focus on Infrastructure-as-Code and fault-tolerant deployments.
+      - Integrated advanced **observability pipelines** (OpenTelemetry, Prometheus, Grafana, Loki) for distributed tracing and proactive production diagnostics.
+      - Applied production-hardened patterns including **Circuit Breakers (Redis-backed)** and idempotent state transitions to ensure 99.9% system reliability.
+      - Established automated development standards using **Makefiles and Pre-commit hooks**, ensuring **global-tier code quality** and environment consistency.
+      - Designed **asynchronous and event-driven workflows** using **Celery, Redis, and message queues** to handle high-concurrency production workloads.
+      - Collaborated with global clients to analyze requirements, estimate scope, and deliver high-impact technical roadmaps aligned with business goals.
+    - company: Algommaryya School to Revive Science (Volunteer)
+      position: Backend & Platform Developer
+      start_date: 2026-07
+      end_date: present
+      summary: Sole developer of an Arabic/RTL school platform, taken from prototype to a live Docker/Nginx/Cloudflare/Coolify deployment.
+      highlights:
+      - Bound direct-upload tokens to the uploading user and shortened lifetimes to **10-minute** part URLs and a **1-hour** save token, limiting misuse of a shared or leaked token.
+      - Specified a private **Redis** cache with database fallback and chose homepage caching with write-triggered invalidation, cutting homepage queries from **11 to 0** and response time from **127 ms to 37 ms** (measured on generated data).
+    - company: MAF Palestinian Consultative Center
+      position: Backend Development Training
+      start_date: 2022-07
+      end_date: 2023-01
+      highlights:
+      - Completed an intensive **6-month backend development training program** focused on Python and Django.
+      - Gained hands-on experience in building **RESTful APIs**, implementing **authentication mechanisms**, and managing **databases**.
+      - Developed practical skills in **asynchronous task processing** using **Celery** and **Redis**.
+      - Worked on real-world projects, applying best practices in **code organization**, **testing**, and **deployment**.
+    projects:
+    - name: Algommaryya School Platform (Volunteer)
+      role: Backend Developer
+      tech_stack: Python, Django, DRF, HTMX, Tailwind CSS, PostgreSQL, Redis, S3, Gunicorn, Docker, Nginx, Cloudflare, Coolify, MCP, Telegram Bot API (aiogram)
+      summary: 'Arabic/RTL school website with a public site, admin CMS, JWT-secured REST API, an MCP interface
+
+        for AI agents, and a Telegram bot for photo-album uploads.
+
+        '
+      highlights:
+      - Deployed the platform on a **Docker** stack (multi-stage build, non-root runtime, health checks) behind **Nginx**, **Cloudflare**, and **Coolify**, with separate base, dev, and production settings.
+      - 'Defined the edge trust boundary: Nginx believes `CF-Connecting-IP` only when the peer is in Cloudflare''s published ranges, then applies per-visitor rate limits and a 5-second PostgreSQL statement timeout.'
+      - 'Traced downloads that lost size and progress bars through two layers: Nginx slice caching, then Coolify''s Traefik gzip; fixed the first in config and the second by turning gzip off.'
+      - Moved uploads to a versioned S3-compatible bucket served through an Nginx slice cache, so the web container is stateless; sized the cache for 2 GB uploads and capped container memory at 2 GB after measuring image-processing memory.
+      - 'Replaced GitHub-based deployment after the account was flagged: a push to a bare Git repository on the server triggers a Coolify deployment through its API.'
+      - Wrote the production runbook, Coolify guide, and backup procedure, and a feasibility study with scaling triggers (CPU, memory, slowest 5% of pages) for a stepwise server budget.
+      - Delivered resumable **direct-to-S3 multipart uploads** for files up to 2 GB and widened direct upload to every file field, so large media bypasses the application server.
+      - Specified a fix for a slow YouTube import through **Gunicorn** settings and an HTTP timeout rather than ASGI or Celery, avoiding new infrastructure.
+    - name: Dawak Platform
+      role: Backend Engineer
+      tech_stack: Python, Django, Celery, Redis, PostgreSQL, WebSockets, Twilio, Docker, AWS S3, n8n
+      summary: 'Lead Backend Engineer architecting a real-time pharmacy discovery SaaS serving production workloads,
+
+        transforming complex pharmaceutical search requirements into a scalable, AI-driven architecture.
+
+        '
+      highlights:
+      - Architected a real-time pharmacy discovery SaaS using **Django 6.0** and **PostgreSQL**, owning end-to-end multi-tenant design and production deployment.
+      - Engineered an AI-powered medicine recognition pipeline using **OpenAI & Anthropic SDKs**, driving an automated ranked dispatch orchestrator.
+      - Designed a multi-channel dispatch system via **WhatsApp Flows (Meta Cloud API)**, enforcing atomic claiming and idempotent transitions using **Redis**.
+      - Developed a high-precision ranking engine with **GPS-based filtering** and timezone-aware resets (**timezonefinder**) via atomic **PostgreSQL** counters.
+      - Established full-stack observability and resilience using **OpenTelemetry (Jaeger)**, **Prometheus**, and **Circuit Breakers** to ensure 99.9% system reliability.
+    - name: Social Media Platform API
+      role: Lead Backend Developer
+      tech_stack: Django, Django REST Framework, Redis, Celery, Docker, Gunicorn, Nginx, Prometheus
+      summary: 'Designed and led the development of a secure, scalable social media backend supporting real-time interactions and high user concurrency.
+
+        '
+      highlights:
+      - Architected a **scalable RESTful API** supporting posts, real-time chat, and notifications.
+      - Implemented **JWT and OAuth authentication** for secure user access.
+      - Designed optimized data models and serializers for high-concurrency workloads.
+      - Improved performance using **Redis caching** and **Celery background tasks**.
+      - Deployed production services with **Docker, Gunicorn, and Nginx**.
+    - name: TechCare System
+      role: Web Developer
+      tech_stack: Django, Wagtail CMS, Gunicorn, Nginx
+      highlights:
+      - Improved **SEO performance** through content structure and metadata optimization.
+      - Enhanced frontend usability with responsive UI improvements.
+      - Refactored Django architecture for scalability and maintainability.
+      - Deployed and optimized production services using **Gunicorn** and **Nginx**.
+    education:
+    - institution: Al-Azhar University – Gaza
+      area: Software Engineering
+      start_date: 2018-09
+      end_date: 2023-05
+      highlights:
+      - Bachelor's Degree in Software Engineering with **GPA 85%+**.
+      - Strong foundation in **computer science**, **algorithms**, and **data structures**.
+      - Applied **software engineering principles**, including system design, testing, and documentation.
+      - Hands-on experience with **databases**, **DevOps fundamentals**, and **security best practices**.
+      - Developed collaboration and communication skills through **team-based and Agile projects**.
+    courses:
+    - name: Python for Everybody
+      location: Coursera
+      highlights:
+      - Built strong foundations in **Python programming**, data handling, and file processing.
+      - Applied Python to **web scraping**, **API consumption**, and **SQLite-based data workflows**.
+    - name: Google IT Automation with Python
+      location: Coursera
+      highlights:
+      - Developed **Python automation scripts** for system tasks and workflow optimization.
+      - Gained practical experience with **Git**, **regular expressions**, and **API-based automation**.
+    - name: Meta Back-End Developer
+      location: Coursera
+      highlights:
+      - Designed and built **RESTful APIs** using **Django** and **Django REST Framework**.
+      - Implemented **authentication**, **database modeling**, and **background processing**.
+      - Deployed production-ready services using **Docker**, **Gunicorn**, and **Nginx**.
+    - name: Data Structures & Algorithms
+      location: Coursera
+      highlights:
+      - Solid understanding of core **data structures** and **algorithms**.
+      - Strengthened problem-solving skills through complexity analysis and algorithmic thinking.
+    skills:
+    - label: DevOps & Deployment
+      details: Docker, Docker Compose, Gunicorn, Nginx, Cloudflare, Coolify, S3-compatible Object Storage (Multipart/Presigned Uploads), GitHub Actions CI/CD, Linux, Environment Configuration, Makefiles, Pre-commit Hooks
+    - label: Monitoring & Observability
+      details: OpenTelemetry, Prometheus, Grafana, Loki, Jaeger, Swagger UI, DRF-Spectacular, Logging, Profiling, Diagnostics
+    - label: System Design
+      details: Caching & Invalidation Strategy, Graceful Degradation, Concurrency Control (Row Locking, Optimistic Concurrency), Indexing Strategy, Search Design, Upload Security, Human-in-the-loop Approval Workflows, Trade-off Analysis
+    - label: API Design & Security
+      details: RESTful APIs, JWT Authentication, OAuth, CORS, CSRF, API Versioning, OpenAPI, RBAC, Rate Limiting, Idempotency, Circuit Breakers
+    - label: Databases & Data Management
+      details: PostgreSQL, SQLite, Database Modeling, Query Optimization, Indexing (GIN/Trigram), N+1 Elimination, select_for_update, Redis Caching, Offline-first Data Sync, Atomic Counters, PII Encryption, Timezone-aware Logic
+    - label: Asynchronous & Background Processing
+      details: Celery, Celery Beat, Flower, Task Scheduling, Message Queues, Event-driven Workflows
+    - label: Development Practices
+      details: Clean Architecture, SOLID Principles, Domain-Driven Design (DDD), Git, Unit & Integration Testing (pytest, Django tests, query-count regression tests), ruff, mypy, Agile Collaboration
+    languages:
+    - label: Arabic
+      details: Native
+    - label: English
+      details: Good Working Language
+settings:
+  render_command:
+    design: ./design.yml

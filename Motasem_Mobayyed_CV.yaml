@@ -1,6 +1,6 @@
 cv:
   name: "Motasem Al-Mobayyed"
-  headline: "Senior Backend Engineer | AI Systems Architect | Python, Django & Flet Mobile Expert"
+  headline: "System Design Architect | Backend Engineer | Python, Django & AI-Assisted Delivery"
 
   location: "Gaza-Palestine"
   email: "motasemalmobayyed@gmail.com"
@@ -12,7 +12,7 @@ cv:
     - network: GitHub
       username: Motasem20007204978
     - network: X
-      username: MotasemMobayyed
+      username: m3tsm_anwr
     - network: Telegram
       username: Motasem_Anwar
     - network: WhatsApp
@@ -22,9 +22,11 @@ cv:
 
     summary:
       - |
-          **Senior Backend Engineer & AI Systems Architect** focused on **system design** with **Python** and **Django**:
-          explicit trade-offs across caching, concurrency, search, and security. Delivers **RESTful APIs** and 
-          **AI agentic workflows** to production with **PostgreSQL**, **Redis**, **Docker**, **Nginx**, and **CI/CD**.
+          **System Design Architect** who turns business requirements into scalable, secure systems: explicit trade-offs across
+          caching, concurrency, search, and security. Chooses the architecture, defines the rules and data model, and directs
+          **AI coding tools** to implement them, then reviews the results for logic errors, security gaps, and business-rule mistakes.
+          Stack-flexible, with production work in **Python**, **Django**, **PostgreSQL**, **Redis**, **Flet**, **aiogram**, and **Flutter** (an offline-first Android app built with AI-directed development, in progress),
+          including a framework migration from Kivy to Flet, delivered with **Docker**, **Nginx**, and **CI/CD**.
 
     experience:
       - company: "Freelance / Contract Work"
@@ -55,6 +57,7 @@ cv:
           - "Specified a private **Redis** cache with database fallback and chose homepage caching with write-triggered invalidation, cutting homepage queries from **11 to 0** and response time from **127 ms to 37 ms** (measured on generated data)."
           - "Bound direct-upload tokens to the uploading user and shortened lifetimes to **10-minute** part URLs and a **1-hour** save token, limiting misuse of a shared or leaked token."
           - "Chose **optimistic concurrency** for the admin CMS so editors cannot silently overwrite each other: a stale save is refused by re-checking a **SHA-256** row fingerprint under a row lock, with no migration."
+          - "Built a **Telegram bot** (aiogram) that lets moderators upload photo albums from their phones, linking accounts by emailed code or admin approval and saving every album as a draft until an administrator publishes it."
           - "Built two **Flet** Android apps: a Quran-center app that works offline and syncs **SQLite to PostgreSQL**, and a devotional app moved off Kivy/KivyMD to fix Arabic RTL, with server-published content."
 
       - company: "MAF Palestinian Consultative Center"
@@ -107,16 +110,18 @@ cv:
 
       - name: "Algommaryya School Platform (Volunteer)"
         role: "Backend Developer"
-        tech_stack: "Python, Django, DRF, HTMX, Tailwind CSS, PostgreSQL, Redis, S3, Gunicorn, Docker, Nginx, Cloudflare, Coolify, MCP"
+        tech_stack: "Python, Django, DRF, HTMX, Tailwind CSS, PostgreSQL, Redis, S3, Gunicorn, Docker, Nginx, Cloudflare, Coolify, MCP, Telegram Bot API (aiogram)"
         summary: |
-          Arabic/RTL school website with a public site, admin CMS, JWT-secured REST API, and an MCP interface
-          for AI agents.
+          Arabic/RTL school website with a public site, admin CMS, JWT-secured REST API, an MCP interface
+          for AI agents, and a Telegram bot for photo-album uploads.
         highlights:
           - "Specified **row locks** only on read-then-write paths, taken in primary-key order, instead of locking every view or enabling ATOMIC_REQUESTS, so public reads stay lock-free."
           - "Chose two-tier **Arabic search** over normalized text: the header panel matches titles and names to stay light, while the full results page also searches body text."
           - "Specified indexes only for real filter-then-sort queries, reviewed before migration; added **partial indexes** for published lists and **trigram GIN** indexes for search."
           - "Delivered resumable **direct-to-S3 multipart uploads** for files up to 2 GB and widened direct upload to every file field, so large media bypasses the application server."
           - "Specified a fix for a slow YouTube import through **Gunicorn** settings and an HTTP timeout rather than ASGI or Celery, avoiding new infrastructure."
+          - "Built a **Telegram** album-upload bot (**aiogram 3**, long polling) with account linking by emailed code or admin-group approval, a fresh permission check on every message, and limits on linking attempts and uploads."
+          - "Designed bot uploads to record photos first and store them only when the moderator finishes: images are validated, **EXIF and GPS metadata is stripped**, and the album is saved as a **draft** for admin review."
 
       - name: "Quran Center Attendance & Evaluation System"
         role: "Full-Stack Developer"
@@ -141,6 +146,18 @@ cv:
           - "Built offline **prayer times** from GPS or a searchable city list, with typo-tolerant Arabic/English search, Android location-permission handling, and a city list that updates without a new APK."
           - "Designed a two-stage update system (optional, then required with a blocking screen) and protected upgrades by migrating saved favorites, using atomic writes, and recovering from damaged data files."
           - "Hardened releases with a content publish script that validates versions before upload, APK checks that reject leaked files and debug signatures, **pytest** tests, and a written release checklist."
+
+      - name: "Rawdat Al-Mutoon (In Development)"
+        role: "System Designer & Mobile Developer (AI-directed)"
+        tech_stack: "Flutter, Dart, Android, Django REST API (existing), Ed25519, GitHub Actions, AWS S3, MkDocs"
+        summary: |
+          Offline-first Android app for reading Islamic texts and listening to audio lessons, built by directing
+          AI coding tools and reviewing their output. In development, not yet released.
+        highlights:
+          - "Designed an **offline-first** architecture: texts and fonts ship inside the APK, while audio downloads and text updates live in app storage, using an existing **Django REST** API with no server changes."
+          - "Specified **signed content updates**: an **Ed25519**-signed manifest with per-file size and **SHA-256** checks, written to a temporary file then renamed, so altered or forged files are rejected (implemented and unit-tested, not yet enabled)."
+          - "Chose manual publishing of texts so scholars approve changes before release, over publish-on-merge, and kept a risk register ranking open failure points by impact."
+          - "Set up **GitHub Actions** workflows for checks, release APK builds with optional signing, and an emulator demo against a mock server; **AWS S3** publishing is prepared but not yet in use."
 
       - name: "Manga Scraping Automation"
         role: "Python Scraping Developer"
@@ -259,7 +276,7 @@ cv:
         details: "OpenTelemetry, Prometheus, Grafana, Loki, Jaeger, Swagger UI, DRF-Spectacular, Logging, Profiling, Diagnostics"
 
       - label: "Mobile Development"
-        details: "Flet (Flutter-backed Python), Android APK/AAB Builds, Offline-first Architecture, In-app Auto-update Pipelines, Geolocation & Permissions, Arabic/RTL UI"
+        details: "Flet (Flutter-backed Python), Flutter (Dart, AI-assisted), Android APK/AAB Builds, Offline-first Architecture, In-app Auto-update Pipelines, Geolocation & Permissions, Arabic/RTL UI"
 
       - label: "Automation & Web Scraping"
         details: "Selenium, BeautifulSoup, Multiprocessing, Regex, PDF Generation, Meta Cloud API (WhatsApp Flows)"

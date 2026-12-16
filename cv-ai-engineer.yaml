@@ -1,0 +1,155 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/rendercv/rendercv/refs/tags/v2.8/schema.json
+cv:
+  name: Motasem Al-Mobayyed
+  headline: AI Integration Engineer | LLM Apps, MCP Servers & Agentic Workflows | Python
+  location: Gaza-Palestine
+  email: motasemalmobayyed@gmail.com
+  phone: +972 597204978
+  social_networks:
+  - network: LinkedIn
+    username: motasem-mbyd
+  - network: GitHub
+    username: Motasem20007204978
+  - network: X
+    username: m3tsm_anwr
+  - network: Telegram
+    username: Motasem_Anwar
+  - network: WhatsApp
+    username: '+972597204978'
+  sections:
+    summary:
+    - '**AI Integration Engineer** who connects **LLMs** (**OpenAI**, **Anthropic**) and **AI agents** to real business systems with **Python** and **Django**. Builds an **MCP server** with a **human-in-the-loop** approval queue, an AI medicine-recognition pipeline feeding a ranked dispatch orchestrator, **WhatsApp Flows** automation, and a **Telegram** bot. Designs the guardrails first: permissions, approval, idempotency, and fallbacks. Directs **AI coding tools** to implement designs and reviews the output for logic and security errors.'
+    experience:
+    - company: Freelance / Contract Work
+      position: Lead Backend & Platform Engineer
+      start_date: 2023-03
+      end_date: 2026-06
+      highlights:
+      - Engineered **AI-Agentic workflows** using **PydanticAI** and **CrewAI**, integrating LLM-driven reasoning for automated decision-making.
+      - Designed **asynchronous and event-driven workflows** using **Celery, Redis, and message queues** to handle high-concurrency production workloads.
+      - Built **real-time systems** (order orchestration and notifications) using **WebSockets (Django Channels)** and integrated **WhatsApp Flows** via Meta Cloud API.
+      - Optimized mission-critical **PostgreSQL** schemas and query execution plans, reducing database latency and supporting scalable data growth.
+      - Applied production-hardened patterns including **Circuit Breakers (Redis-backed)** and idempotent state transitions to ensure 99.9% system reliability.
+      - Architected high-availability **RESTful APIs** using **Python, Django, and DRF**, implementing advanced security layers (JWT, OAuth, RBAC, and PII encryption).
+      - Deployed production systems using **Docker, Gunicorn, and Nginx** with a focus on Infrastructure-as-Code and fault-tolerant deployments.
+    - company: Algommaryya School to Revive Science (Volunteer)
+      position: Backend & AI Integration Developer
+      start_date: 2026-07
+      end_date: present
+      summary: Sole developer of an Arabic/RTL school platform, taken from prototype to a live Docker/Nginx/Cloudflare/Coolify deployment.
+      highlights:
+      - Chose a **propose-then-approve** queue over direct writes with logging for AI agents' content suggestions through the **MCP server**, so no suggestion goes live without an admin's approval.
+      - Built a **Telegram bot** (aiogram) that lets moderators upload photo albums from their phones, linking accounts by emailed code or admin approval and saving every album as a draft until an administrator publishes it.
+      - Specified a private **Redis** cache with database fallback and chose homepage caching with write-triggered invalidation, cutting homepage queries from **11 to 0** and response time from **127 ms to 37 ms** (measured on generated data).
+    - company: MAF Palestinian Consultative Center
+      position: Backend Development Training
+      start_date: 2022-07
+      end_date: 2023-01
+      highlights:
+      - Completed an intensive **6-month backend development training program** focused on Python and Django.
+      - Gained hands-on experience in building **RESTful APIs**, implementing **authentication mechanisms**, and managing **databases**.
+      - Developed practical skills in **asynchronous task processing** using **Celery** and **Redis**.
+      - Worked on real-world projects, applying best practices in **code organization**, **testing**, and **deployment**.
+    projects:
+    - name: Dawak Platform
+      role: Backend Engineer
+      tech_stack: Python, Django, Celery, Redis, PostgreSQL, WebSockets, Twilio, Docker, AWS S3, n8n
+      summary: 'Lead Backend Engineer architecting a real-time pharmacy discovery SaaS serving production workloads,
+
+        transforming complex pharmaceutical search requirements into a scalable, AI-driven architecture.
+
+        '
+      highlights:
+      - Architected a real-time pharmacy discovery SaaS using **Django 6.0** and **PostgreSQL**, owning end-to-end multi-tenant design and production deployment.
+      - Engineered an AI-powered medicine recognition pipeline using **OpenAI & Anthropic SDKs**, driving an automated ranked dispatch orchestrator.
+      - Designed a multi-channel dispatch system via **WhatsApp Flows (Meta Cloud API)**, enforcing atomic claiming and idempotent transitions using **Redis**.
+      - Developed a high-precision ranking engine with **GPS-based filtering** and timezone-aware resets (**timezonefinder**) via atomic **PostgreSQL** counters.
+      - Established full-stack observability and resilience using **OpenTelemetry (Jaeger)**, **Prometheus**, and **Circuit Breakers** to ensure 99.9% system reliability.
+    - name: Algommaryya School Platform (Volunteer)
+      role: Backend Developer
+      tech_stack: Python, Django, DRF, HTMX, Tailwind CSS, PostgreSQL, Redis, S3, Gunicorn, Docker, Nginx, Cloudflare, Coolify, MCP, Telegram Bot API (aiogram)
+      summary: 'Arabic/RTL school website with a public site, admin CMS, JWT-secured REST API, an MCP interface
+
+        for AI agents, and a Telegram bot for photo-album uploads.
+
+        '
+      highlights:
+      - Built an **MCP server** and staff API that let AI agents find content gaps and propose values; a suggestion changes nothing until an admin approves it, approval never overwrites a filled field, and it requires change permission on the target.
+      - Added MCP tools that read a book's PDF text and a video's captions inside the MCP process, keeping heavy dependencies out of the website, with errors returned as data so one bad file does not hide the others.
+      - Delivered resumable **direct-to-S3 multipart uploads** for files up to 2 GB and widened direct upload to every file field, so large media bypasses the application server.
+      - Built a **Telegram** album-upload bot (**aiogram 3**, long polling) with account linking by emailed code or admin-group approval, a fresh permission check on every message, and limits on linking attempts and uploads.
+      - 'Designed bot uploads to record photos first and store them only when the moderator finishes: images are validated, **EXIF and GPS metadata is stripped**, and the album is saved as a **draft** for admin review.'
+    - name: Maroof Business Data Scraping & Automation
+      role: Python Scraping Developer
+      tech_stack: Python, SQLite, Multiprocessing
+      highlights:
+      - Engineered a large-scale data extraction pipeline using public APIs.
+      - Implemented **multiprocessing**, reducing extraction time by over **60%**.
+      - Extracted and stored **100,000+ business records** in a normalized database.
+      - Optimized database inserts and ensured fault-tolerant execution.
+    - name: Leads Management System
+      role: Backend Developer
+      tech_stack: Django, Django REST Framework, PostgreSQL, Redis, Celery
+      highlights:
+      - Built a scalable **B2B REST API** with authentication, payments, and lead workflows.
+      - Implemented **OTP authentication**, RBAC, and automated lead lifecycle management.
+      - Designed real-time lead allocation and notification systems.
+      - Optimized performance with **Redis caching** and background processing.
+    education:
+    - institution: Al-Azhar University – Gaza
+      area: Software Engineering
+      start_date: 2018-09
+      end_date: 2023-05
+      highlights:
+      - Bachelor's Degree in Software Engineering with **GPA 85%+**.
+      - Strong foundation in **computer science**, **algorithms**, and **data structures**.
+      - Applied **software engineering principles**, including system design, testing, and documentation.
+      - Hands-on experience with **databases**, **DevOps fundamentals**, and **security best practices**.
+      - Developed collaboration and communication skills through **team-based and Agile projects**.
+    courses:
+    - name: Python for Everybody
+      location: Coursera
+      highlights:
+      - Built strong foundations in **Python programming**, data handling, and file processing.
+      - Applied Python to **web scraping**, **API consumption**, and **SQLite-based data workflows**.
+    - name: Google IT Automation with Python
+      location: Coursera
+      highlights:
+      - Developed **Python automation scripts** for system tasks and workflow optimization.
+      - Gained practical experience with **Git**, **regular expressions**, and **API-based automation**.
+    - name: Meta Back-End Developer
+      location: Coursera
+      highlights:
+      - Designed and built **RESTful APIs** using **Django** and **Django REST Framework**.
+      - Implemented **authentication**, **database modeling**, and **background processing**.
+      - Deployed production-ready services using **Docker**, **Gunicorn**, and **Nginx**.
+    - name: Data Structures & Algorithms
+      location: Coursera
+      highlights:
+      - Solid understanding of core **data structures** and **algorithms**.
+      - Strengthened problem-solving skills through complexity analysis and algorithmic thinking.
+    skills:
+    - label: AI & Agentic Systems
+      details: LLM Integration (OpenAI/Anthropic SDKs), Model Context Protocol (MCP) servers, AI Agents (PydanticAI, CrewAI), Human-in-the-loop Approval Workflows, WhatsApp Flows (Meta Cloud API), Telegram Bot (aiogram), Python, Django, DRF
+    - label: System Design
+      details: Caching & Invalidation Strategy, Graceful Degradation, Concurrency Control (Row Locking, Optimistic Concurrency), Indexing Strategy, Search Design, Upload Security, Human-in-the-loop Approval Workflows, Trade-off Analysis
+    - label: API Design & Security
+      details: RESTful APIs, JWT Authentication, OAuth, CORS, CSRF, API Versioning, OpenAPI, RBAC, Rate Limiting, Idempotency, Circuit Breakers
+    - label: Asynchronous & Background Processing
+      details: Celery, Celery Beat, Flower, Task Scheduling, Message Queues, Event-driven Workflows
+    - label: Databases & Data Management
+      details: PostgreSQL, SQLite, Database Modeling, Query Optimization, Indexing (GIN/Trigram), N+1 Elimination, select_for_update, Redis Caching, Offline-first Data Sync, Atomic Counters, PII Encryption, Timezone-aware Logic
+    - label: Automation & Web Scraping
+      details: Selenium, BeautifulSoup, Multiprocessing, Regex, PDF Generation, Meta Cloud API (WhatsApp Flows)
+    - label: DevOps & Deployment
+      details: Docker, Docker Compose, Gunicorn, Nginx, Cloudflare, Coolify, S3-compatible Object Storage (Multipart/Presigned Uploads), GitHub Actions CI/CD, Linux, Environment Configuration, Makefiles, Pre-commit Hooks
+    - label: Development Practices
+      details: Clean Architecture, SOLID Principles, Domain-Driven Design (DDD), Git, Unit & Integration Testing (pytest, Django tests, query-count regression tests), ruff, mypy, Agile Collaboration
+    languages:
+    - label: Arabic
+      details: Native
+    - label: English
+      details: Good Working Language
+settings:
+  render_command:
+    design: ./design.yml
