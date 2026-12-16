@@ -1,0 +1,67 @@
+cv:
+  name: "Motasem Al-Mobayyed"
+  headline: "Data Entry Operator Applicant (MT04900) | Software Engineering Graduate"
+
+  location: "Gaza-Palestine"
+  email: "motasemalmobayyed@gmail.com"
+  phone: "+972 597204978"
+
+  sections:
+
+    profile:
+      - "Software Engineering graduate applying for the Data Entry Operator position (MT04900). Experienced in structuring, storing and checking data in databases, and in protecting personal information. Native Arabic speaker with a good working level of English."
+
+    data_related_experience:
+      - company: "Algommaryya School (Volunteer)"
+        position: "Backend & Mobile App Developer"
+        start_date: "2026-07"
+        end_date: "present"
+        highlights:
+          - "Built an offline-first attendance and evaluation app for a Quran center, syncing records from the device to a central database."
+          - "Designed safeguards so that editors cannot silently overwrite each other's changes."
+
+      - company: "Freelance / Contract Work"
+        position: "Lead Backend & Platform Engineer"
+        start_date: "2023-03"
+        end_date: "2026-06"
+        highlights:
+          - "Designed and optimized PostgreSQL databases."
+          - "Protected personal data with encryption and role-based access control."
+
+    selected_project:
+      - name: "Business Data Extraction"
+        highlights:
+          - "Extracted and stored more than 100,000 business records in a normalized database."
+
+    education:
+      - institution: "Al-Azhar University – Gaza"
+        area: "Software Engineering"
+        start_date: "2018-09"
+        end_date: "2023-05"
+        highlights:
+          - "Bachelor's Degree in Software Engineering with GPA 85%+."
+
+    courses:
+      - bullet: "Google IT Automation with Python (Coursera)"
+      - bullet: "Python for Everybody (Coursera)"
+
+    skills:
+      - label: "Data"
+        details: "Database modeling, data storage and querying (PostgreSQL, SQLite), data synchronization"
+      - label: "Confidentiality"
+        details: "Access control, encryption of personal data"
+
+    languages:
+      - label: "Arabic"
+        details: "Native"
+      - label: "English"
+        details: "Good working level"
+
+settings:
+  render_command:
+    design: ./design.yml
+    pdf_path: rendercv_output/Motasem_Al-Mobayyed_CV_MT04900.pdf
+    typst_path: rendercv_output/Motasem_Al-Mobayyed_CV_MT04900.typ
+    dont_generate_png: true
+    dont_generate_html: true
+    dont_generate_markdown: true
