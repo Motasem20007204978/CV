@@ -27,7 +27,7 @@ cv:
       highlights:
       - Architected high-availability **RESTful APIs** using **Python, Django, and DRF**, implementing advanced security layers (JWT, OAuth, RBAC, and PII encryption).
       - Deployed production systems using **Docker, Gunicorn, and Nginx** with a focus on Infrastructure-as-Code and fault-tolerant deployments.
-      - Collaborated with global clients to analyze requirements, estimate scope, and deliver high-impact technical roadmaps aligned with business goals.
+      - Worked with remote clients to analyze requirements, estimate scope and agree delivery plans.
     - company: Algommaryya School to Revive Science (Volunteer)
       position: Backend Developer (SEO & Performance)
       start_date: 2026-07

@@ -32,7 +32,6 @@ cv:
         end_date: "present"
         highlights:
           - "Led **end-to-end system design** using **Clean Architecture**, translating complex requirements into high-availability backend platforms."
-          - "Demonstrated exceptional **self-management and resilience**, delivering global-tier technical quality in remote-first environments."
           - "Applied **Domain-Driven Design (DDD)** and data flow modeling to ensure decoupled service evolution and strict API contracts."
           - "Engineered **AI-Agentic workflows** using **PydanticAI** and **CrewAI**, integrating LLM-driven reasoning for automated decision-making."
           - "Established automated standards using **Makefiles** and **Pre-commit hooks** to maintain code quality and environment consistency."
@@ -41,7 +40,7 @@ cv:
           - "Built **real-time systems** using **WebSockets (Django Channels)** and integrated **WhatsApp Flows** via Meta Cloud API."
           - "Optimized **PostgreSQL** schemas and query execution, significantly reducing latency and supporting scalable data growth."
           - "Integrated **Observability pipelines** (**OpenTelemetry**, **Prometheus**, **Grafana**, **Loki**) for distributed tracing and diagnostics."
-          - "Applied production-hardened patterns: **Circuit Breakers (Redis)** and **Idempotency** to ensure 99.9% system reliability."
+          - "Applied production-hardened patterns: **Circuit Breakers (Redis)** and **Idempotency**, so failing dependencies are isolated and retried operations are safe."
           - "Deployed production systems using **Docker**, **Gunicorn**, and **Nginx** with a focus on Infrastructure-as-Code (IaC)."
 
       - company: "Algommaryya School to Revive Science (Volunteer)"
