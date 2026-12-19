@@ -1,6 +1,6 @@
 cv:
   name: "Motasem Al-Mobayyed"
-  headline: "Backend Software Engineer"
+  headline: "System Design Architect | Backend Engineer | Python, Django & AI-Assisted Delivery"
 
   location: "Gaza-Palestine"
   email: "motasemalmobayyed@gmail.com"
@@ -22,7 +22,7 @@ cv:
 
     summary:
       - |
-          **Backend Software Engineer** who turns business requirements into scalable, secure systems: explicit trade-offs across
+          **System Design Architect** who turns business requirements into scalable, secure systems: explicit trade-offs across
           caching, concurrency, search, and security. Chooses the architecture, defines the rules and data model, and directs
           **AI coding tools** to implement them, then reviews the results for logic errors, security gaps, and business-rule mistakes.
           Stack-flexible, with production work in **Python**, **Django**, **PostgreSQL**, **Redis**, **Flet**, **aiogram**, and **Flutter** (an offline-first Android app built with AI-directed development, in progress),
@@ -118,12 +118,13 @@ cv:
           Arabic/RTL school website for lessons, library and news, built with Claude Code, with a public site, admin CMS,
           DRF REST API with JWT, an MCP server, technical SEO, MkDocs documentation, and a manual test plan.
         highlights:
-          - "Built a **Redis** cache-aside layer with time-versioned, signal-driven invalidation and a database fallback, cutting homepage queries from **11 to 0** and response time from **127 ms to 37 ms** (measured on generated data)."
-          - "Prevented lost updates with **hybrid locking**: a row fingerprint (**SHA-256**) is checked on save (optimistic), under a short `select_for_update` row lock (pessimistic)."
-          - "Optimized list queries and pinned page and API **query counts** with tests; added pagination to the lessons page, which was 5 MB and 1.8 s with 80 series of test data (no after-figure measured)."
-          - "Built **Arabic search** with text normalization and **PostgreSQL trigram** indexes."
-          - "Added resumable **multipart uploads** from the browser straight to S3-compatible storage, plus bulk upload, so files above the 50 MB **nginx** limit no longer pass through the app server."
-          - "Traced a missing download progress bar to **Traefik** Gzip compression and disabled it; fixed slow YouTube imports that tied up workers by adding **Gunicorn** threads instead of a job queue."
+          - "Specified a private **Redis** cache with database fallback and time-versioned, signal-driven invalidation, cutting homepage queries from **11 to 0** and response time from **127 ms to 37 ms** (measured on generated data)."
+          - "Specified **row locks** only on read-then-write paths, taken in primary-key order, instead of locking every view or enabling ATOMIC_REQUESTS, so public reads stay lock-free; combined with a **SHA-256** row fingerprint so a stale admin save is refused (hybrid optimistic and pessimistic locking)."
+          - "Chose two-tier **Arabic search** over normalized text: the header panel matches titles and names to stay light, while the full results page also searches body text, backed by **partial** and **trigram GIN** indexes."
+          - "Specified indexes only for real filter-then-sort queries, reviewed before migration, and pinned page and API **query counts** with tests."
+          - "Chose resumable **direct-to-S3 multipart uploads** (files up to 2 GB, bypassing the 50 MB **nginx** limit), with upload tokens bound to the user and short lifetimes."
+          - "Fixed slow YouTube imports that tied up workers with **Gunicorn** threads and an HTTP timeout rather than ASGI or Celery, avoiding new infrastructure; traced a missing download progress bar to **Traefik** Gzip compression."
+          - "Designed a **Telegram** album-upload bot (aiogram 3; in development, not released): photos are recorded first and stored when the moderator finishes, validated, stripped of **EXIF and GPS** metadata, and saved as a **draft** for admin review."
 
       - name: "Quran Center Attendance & Evaluation System"
         role: "Full-Stack Developer"
