@@ -1,5 +1,5 @@
 <h1 align="center">Motasem Al-Mobayyed</h1>
-<h3 align="center">Backend Software Engineer · Python &amp; Django · Offline-first Android apps</h3>
+<h3 align="center">System Design Architect · Backend (Python &amp; Django) · Offline-first Android apps</h3>
 
 <p align="center">
   I design and ship reliable backends: simplest safe design first, then build, deploy and monitor.<br />
