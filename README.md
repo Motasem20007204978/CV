@@ -11,6 +11,18 @@ Specializing in Python, Django, scalable RESTful APIs, real-time systems, and AI
 - **LinkedIn**: [motasem-mbyd](https://linkedin.com/in/motasem-mbyd)
 - **GitHub**: [Motasem20007204978](https://github.com/Motasem20007204978)
 
+## Portfolio
+
+Case studies, live websites and certifications live in [`portfolio/`](portfolio/README.md). Each folder has its own README:
+
+| Section | Contents |
+|---|---|
+| [Portfolio home](portfolio/README.md) | Overview, featured project and contact links |
+| [Projects](portfolio/projects/README.md) | Seven case studies with architecture diagrams: [Alghommaria School Platform](portfolio/projects/alghommaria-school-platform/README.md), [Dawak Platform](portfolio/projects/dawak-platform/README.md), [Quran Center App](portfolio/projects/quran-center-app/README.md), [Azkar App](portfolio/projects/azkar-app/README.md), [REST API Platforms](portfolio/projects/rest-api-platforms/README.md), [Scraping & Automation](portfolio/projects/scraping-automation/README.md), [Rawdat Al-Mutoon](portfolio/projects/rawdat-al-mutoon/README.md) |
+| [Websites](portfolio/websites/README.md) | Live sites: Alghommaria, Dawakapp, TechCare |
+| [Certifications](portfolio/certifications/README.md) | Coursera certifications, education and training |
+| [Skills](portfolio/skills/README.md) | Technology map and system-design focus |
+
 ## Project Structure
 
 ```
@@ -19,6 +31,11 @@ Specializing in Python, Django, scalable RESTful APIs, real-time systems, and AI
 ├── ATS-tested.yaml             # ATS-optimized variant
 ├── system-developer-cv.yml     # System-developer-focused variant
 ├── design.yml                  # Design/layout configuration (theme, fonts, colors)
+├── portfolio/                  # Portfolio (projects, websites, certifications, skills)
+│   ├── projects/               # One folder and README per case study
+│   ├── websites/
+│   ├── certifications/
+│   └── skills/
 ├── assets/
 │   └── profile.png             # Profile photo
 ├── rendercv_output/            # Generated output files (gitignored — run render to produce)

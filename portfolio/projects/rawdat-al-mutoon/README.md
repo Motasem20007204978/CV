@@ -1,0 +1,20 @@
+# Rawdat Al-Mutoon (in development)
+
+> An offline-first Android app for reading Islamic texts and listening to audio lessons. Built by directing AI coding tools and reviewing their output. **Not yet released.**
+
+![Flutter](https://img.shields.io/badge/Flutter-Dart-02569B?style=flat-square)
+![Status](https://img.shields.io/badge/status-in%20development-orange?style=flat-square)
+
+| | |
+|---|---|
+| **Role** | System designer and mobile developer (AI-directed) |
+| **Stack** | Flutter, Dart, Android, existing Django REST API, Ed25519, GitHub Actions, AWS S3, MkDocs |
+
+## Design decisions
+
+- **Offline-first architecture:** texts and fonts ship inside the APK, while audio downloads and text updates live in app storage. The app uses an existing Django REST API with no server changes.
+- **Signed content updates:** an **Ed25519**-signed manifest with per-file size and **SHA-256** checks, written to a temporary file and then renamed, so altered or forged files are rejected. Implemented and unit-tested, not yet enabled.
+- **Manual publishing of texts**, so scholars approve changes before release, instead of publishing on merge. A risk register ranks open failure points by impact.
+- **CI:** GitHub Actions workflows for checks, release APK builds with optional signing, and an emulator demo against a mock server. AWS S3 publishing is prepared but not yet in use.
+
+[← All projects](../README.md)

@@ -40,3 +40,6 @@ desktop.ini
 *.tmp
 *.bak
 *.log
+
+# Portfolio: unblurred originals stay local
+portfolio/_private/

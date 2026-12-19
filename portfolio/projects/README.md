@@ -1,0 +1,17 @@
+# Projects
+
+Case studies of production systems, mobile apps and automation I designed and built. Each page covers the architecture, the engineering decisions and the outcome.
+
+| # | Project | Type | Highlights | Stack |
+|---|---|---|---|---|
+| 1 | [**Alghommaria School Platform**](alghommaria-school-platform/README.md) | Live website, volunteer | 10-app Django system, Redis cache (11 to 0 queries), 2 GB resumable uploads, MCP approval queue | Django, DRF, HTMX, PostgreSQL, Redis, S3, Docker, Cloudflare |
+| 2 | [**Dawak Platform**](dawak-platform/README.md) | Client SaaS | AI medicine recognition, ranked WhatsApp dispatch, atomic claiming, full observability | Django 6, Celery, Redis, OpenTelemetry |
+| 3 | [**Quran Center App**](quran-center-app/README.md) | Android app | Offline-first, SQLite to PostgreSQL sync, DDD, auto-updating APK pipeline | Flet, SQLAlchemy, PostgreSQL |
+| 4 | [**Azkar Devotional App**](azkar-app/README.md) | Android app | Remote JSON content, offline prayer times, two-stage updates | Flet, S3-compatible storage |
+| 5 | [**REST API Platforms**](rest-api-platforms/README.md) | Client backends | Social media, food delivery, B2B leads and drug-store APIs | Django, DRF, Redis, Celery, WebSockets |
+| 6 | [**Scraping & Automation**](scraping-automation/README.md) | Data pipelines | 100,000+ records, extraction time down over 60% | Selenium, multiprocessing, SQLite |
+| 7 | [**Rawdat Al-Mutoon**](rawdat-al-mutoon/README.md) | Android app, in development | Offline-first, Ed25519-signed content updates | Flutter, GitHub Actions |
+
+> Client projects are described at architecture level only. No client data or credentials appear in this portfolio.
+
+[← Back to portfolio](../README.md)
