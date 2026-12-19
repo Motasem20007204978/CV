@@ -70,7 +70,7 @@ A live Arabic (RTL) school platform that I designed, built and deployed alone.
 
 ## CVs
 
-Role-focused versions, each with a PDF: [General](cvs/main/README.md) · [Backend](cvs/backend-engineer/README.md) · [AI integration](cvs/ai-engineer/README.md) · [Full-stack and mobile](cvs/fullstack-mobile/README.md) · [Platform and DevOps](cvs/devops-platform/README.md) · [Observability](cvs/observability-engineer/README.md) · [Technical SEO](cvs/seo-engineer/README.md) · [Database systems](cvs/system-developer/README.md)
+Role-focused versions, each with a PDF: [General](cvs/main/README.md) · [Backend](cvs/backend-engineer/README.md) · [AI integration](cvs/ai-engineer/README.md) · [Full-stack and mobile](cvs/fullstack-mobile/README.md) · [Platform and DevOps](cvs/devops-platform/README.md) · [Observability](cvs/observability-engineer/README.md) · [Technical SEO](cvs/seo-engineer/README.md)
 
 ## All projects
 

@@ -11,7 +11,6 @@ One CV per target role, written in YAML and rendered to PDF with [RenderCV](http
 | [Platform and DevOps](devops-platform/README.md) | Docker, Nginx, Cloudflare and Coolify deployments, S3-compatible storage, observability, runbooks and backup procedures. | [PDF](devops-platform/Motasem_Al-Mobayyed_CV_devops-platform.pdf) | [`cv-devops-platform.yaml`](../cv-devops-platform.yaml) |
 | [Observability and performance](observability-engineer/README.md) | OpenTelemetry, Prometheus, Grafana and Loki, query-count tests, caching and circuit breakers. | [PDF](observability-engineer/Motasem_Al-Mobayyed_CV_observability-engineer.pdf) | [`cv-observability-engineer.yaml`](../cv-observability-engineer.yaml) |
 | [Technical SEO](seo-engineer/README.md) | Sitemaps, JSON-LD structured data, metadata, site performance and caching on Django sites. | [PDF](seo-engineer/Motasem_Al-Mobayyed_CV_seo-engineer.pdf) | [`cv-seo-engineer.yaml`](../cv-seo-engineer.yaml) |
-| [Database systems](system-developer/README.md) | Production databases, secure schemas, reports and data extraction for non-technical teams, backups and access control. | [PDF](system-developer/Motasem_Al-Mobayyed_CV_system-developer.pdf) | [`system-developer-cv.yml`](../system-developer-cv.yml) |
 
 > `ATS-tested.yaml` (an ATS-oriented variant) has no PDF here: it references a photo, `assets/profile.png`, that is not in the repository right now.
 

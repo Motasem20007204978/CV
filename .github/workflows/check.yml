@@ -20,7 +20,7 @@ jobs:
       - name: Render every CV
         run: |
           mkdir -p out
-          for f in Motasem_Mobayyed_CV.yaml cv-*.yaml system-developer-cv.yml; do
+          for f in Motasem_Mobayyed_CV.yaml cv-*.yaml; do
             echo "== $f"
             rendercv render "$f" -d design.yml -pdf "out/${f%.*}.pdf"
           done

@@ -15,7 +15,6 @@ build:
 	$(RENDER) cv-devops-platform.yaml -d design.yml -pdf cvs/devops-platform/Motasem_Al-Mobayyed_CV_devops-platform.pdf
 	$(RENDER) cv-observability-engineer.yaml -d design.yml -pdf cvs/observability-engineer/Motasem_Al-Mobayyed_CV_observability-engineer.pdf
 	$(RENDER) cv-seo-engineer.yaml -d design.yml -pdf cvs/seo-engineer/Motasem_Al-Mobayyed_CV_seo-engineer.pdf
-	$(RENDER) system-developer-cv.yml -d design.yml -pdf cvs/system-developer/Motasem_Al-Mobayyed_CV_system-developer.pdf
 
 watch:
 	$(RENDER) $(CV) -d design.yml --watch
