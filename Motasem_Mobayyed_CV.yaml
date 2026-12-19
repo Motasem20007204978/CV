@@ -46,9 +46,6 @@ cv:
           - "Deployed production systems using **Docker, Gunicorn, and Nginx** with a focus on Infrastructure-as-Code and fault-tolerant deployments."
           - "Worked with remote clients to analyze requirements, estimate scope and agree delivery plans."
 
-      - company: "MOHAMMED TARFA LIMITED (Dawakapp)"
-        position: "Backend Engineer"
-
       - company: "Algommaryya School to Revive Science (Volunteer)"
         position: "Backend & Mobile App Developer — Science Education Revival Initiative"
         start_date: "2026-07"
