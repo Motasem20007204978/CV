@@ -43,3 +43,6 @@ desktop.ini
 
 # Portfolio: unblurred originals stay local
 portfolio/_private/
+
+# Publish the CV PDFs under cvs/
+!cvs/**/*.pdf

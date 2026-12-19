@@ -19,7 +19,7 @@ cv:
         position: Backend & Database Systems Engineer
         location: Remote
         start_date: 2023-03
-        end_date: 2026 - 6
+        end_date: 2026-06
         highlights:
           - Designed and maintained relational database schemas (PostgreSQL) for multi-tenant production platforms, modeling entities for beneficiary/user records, transactions, and case tracking.
           - Diagnosed and resolved technical faults on live systems, including database performance issues, query bottlenecks, and service outages, restoring functionality with minimal downtime.

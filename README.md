@@ -1,134 +1,62 @@
-# Motasem Al-Mobayyed — CV
+# Motasem Al-Mobayyed
 
-A professional CV powered by [RenderCV](https://github.com/sinaatalay/rendercv), maintaining resume data in YAML and rendering it to PDF, Markdown, HTML, and Typst.
+**Backend Software Engineer** based in Gaza, Palestine. I turn business requirements into scalable, secure systems, with explicit trade-offs across caching, concurrency, search and security. Production work in Python, Django, PostgreSQL, Redis, Flet and Flutter, delivered with Docker, Nginx and CI/CD.
 
-## About
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-motasem--mbyd-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/motasem-mbyd)
+[![GitHub](https://img.shields.io/badge/GitHub-Motasem20007204978-181717?style=flat-square&logo=github)](https://github.com/Motasem20007204978)
+[![Khamsat](https://img.shields.io/badge/Khamsat-motasem__anwar-2E7D32?style=flat-square)](https://khamsat.com/user/motasem_anwar)
+[![Mostaql](https://img.shields.io/badge/Mostaql-Motasem2000-2386C8?style=flat-square)](https://mostaql.com/u/Motasem2000)
+[![Forlanso](https://img.shields.io/badge/Forlanso-profile-444?style=flat-square)](https://www.forlanso.com/ar/motasem-al-mobayyed)
+[![Live site](https://img.shields.io/badge/live-alghommaria.org-1a4731?style=flat-square)](https://alghommaria.org/)
 
-**Motasem Al-Mobayyed** — Senior Backend Engineer & AI Systems Architect based in Gaza, Palestine.  
-Specializing in Python, Django, scalable RESTful APIs, real-time systems, and AI Agentic workflows.
+## Contents
 
-- **Email**: motasemalmobayyed@gmail.com
-- **LinkedIn**: [motasem-mbyd](https://linkedin.com/in/motasem-mbyd)
-- **GitHub**: [Motasem20007204978](https://github.com/Motasem20007204978)
-
-## Portfolio
-
-Case studies, live websites and certifications live in [`portfolio/`](portfolio/README.md). Each folder has its own README:
-
-| Section | Contents |
+| Section | What you will find |
 |---|---|
-| [Portfolio home](portfolio/README.md) | Overview, featured project and contact links |
-| [Projects](portfolio/projects/README.md) | Seven case studies with architecture diagrams: [Alghommaria School Platform](portfolio/projects/alghommaria-school-platform/README.md), [Dawak Platform](portfolio/projects/dawak-platform/README.md), [Quran Center App](portfolio/projects/quran-center-app/README.md), [Azkar App](portfolio/projects/azkar-app/README.md), [REST API Platforms](portfolio/projects/rest-api-platforms/README.md), [Scraping & Automation](portfolio/projects/scraping-automation/README.md), [Rawdat Al-Mutoon](portfolio/projects/rawdat-al-mutoon/README.md) |
+| [Projects](portfolio/projects/README.md) | Seven case studies with architecture diagrams and engineering decisions |
 | [Websites](portfolio/websites/README.md) | Live sites: Alghommaria, Dawakapp, TechCare |
 | [Certifications](portfolio/certifications/README.md) | Coursera certifications, education and training |
 | [Skills](portfolio/skills/README.md) | Technology map and system-design focus |
+| [CVs](cvs/README.md) | Eight role-focused CVs with downloadable PDFs and the YAML sources |
 
-## Project Structure
+## Featured: Alghommaria School Platform
 
-```
-.
-├── Motasem_Mobayyed_CV.yaml    # Main CV content (experience, projects, skills, etc.)
-├── ATS-tested.yaml             # ATS-optimized variant
-├── system-developer-cv.yml     # System-developer-focused variant
-├── design.yml                  # Design/layout configuration (theme, fonts, colors)
-├── portfolio/                  # Portfolio (projects, websites, certifications, skills)
-│   ├── projects/               # One folder and README per case study
-│   ├── websites/
-│   ├── certifications/
-│   └── skills/
-├── assets/
-│   └── profile.png             # Profile photo
-├── rendercv_output/            # Generated output files (gitignored — run render to produce)
-├── requirements.txt            # Python dependencies (rendercv==2.6)
-└── README.md
-```
+A live Arabic (RTL) school platform that I designed, built and deployed alone.
 
-## Getting Started
+![Admin dashboard](portfolio/projects/alghommaria-school-platform/images/admin-dashboard.png)
 
-### Prerequisites
+- Redis cache-aside with a database fallback: homepage queries **11 to 0**, response time **127 ms to 37 ms** (measured on generated data).
+- Resumable direct-to-S3 uploads up to 2 GB, with user-bound, short-lived tokens.
+- MCP server where AI-agent suggestions need admin approval before going live.
+- Hybrid locking (SHA-256 row fingerprint plus `select_for_update`) so editors cannot overwrite each other.
 
-- Python 3.10+
+[Read the case study](portfolio/projects/alghommaria-school-platform/README.md) · [Visit the site](https://alghommaria.org/)
 
-### Installation
+## CVs
 
-```bash
-# Clone the repository
-git clone https://github.com/Motasem20007204978/cv.git
-cd cv
+Role-focused versions, each with a PDF: [General](cvs/main/README.md) · [Backend](cvs/backend-engineer/README.md) · [AI integration](cvs/ai-engineer/README.md) · [Full-stack and mobile](cvs/fullstack-mobile/README.md) · [Platform and DevOps](cvs/devops-platform/README.md) · [Observability](cvs/observability-engineer/README.md) · [Technical SEO](cvs/seo-engineer/README.md) · [Database systems](cvs/system-developer/README.md)
 
-# Create and activate a virtual environment
-python -m venv env
+## All projects
 
-# Windows
-env\Scripts\activate
-
-# macOS/Linux
-source env/bin/activate
-
-# Install dependencies
-pip install -r requirements.txt
-```
-
-### Generate Output Files
-
-The `rendercv_output/` directory is gitignored and not included in the repository.  
-Run this command to generate all output files locally:
-
-```bash
-rendercv render Motasem_Mobayyed_CV.yaml
-```
-
-This produces the following files in `rendercv_output/`:
-
-| File | Format |
+| Project | Summary |
 |---|---|
-| `Motasem_Al-Mobayyed_CV.pdf` | PDF (print-ready) |
-| `Motasem_Al-Mobayyed_CV.md` | Markdown |
-| `Motasem_Al-Mobayyed_CV.html` | HTML |
-| `Motasem_Al-Mobayyed_CV.typ` | Typst source |
+| [Alghommaria School Platform](portfolio/projects/alghommaria-school-platform/README.md) | Live Django platform with CMS, REST API, MCP server and S3 uploads |
+| [Dawak Platform](portfolio/projects/dawak-platform/README.md) | Real-time pharmacy discovery SaaS with AI recognition and WhatsApp dispatch |
+| [Quran Center App](portfolio/projects/quran-center-app/README.md) | Offline-first Android app with SQLite to PostgreSQL sync |
+| [Azkar Devotional App](portfolio/projects/azkar-app/README.md) | Android app with remote content and offline prayer times |
+| [REST API Platforms](portfolio/projects/rest-api-platforms/README.md) | Social media, food delivery, B2B leads and drug-store backends |
+| [Scraping & Automation](portfolio/projects/scraping-automation/README.md) | 100,000+ records extracted, time cut by over 60% |
+| [Rawdat Al-Mutoon](portfolio/projects/rawdat-al-mutoon/README.md) | In development: offline-first Flutter app with signed updates |
 
-### Watch Mode (live reload while editing)
+## Contact
 
-```bash
-rendercv render Motasem_Mobayyed_CV.yaml --watch
-```
+- Email: motasemalmobayyed@gmail.com
+- LinkedIn: [motasem-mbyd](https://linkedin.com/in/motasem-mbyd)
+- GitHub: [Motasem20007204978](https://github.com/Motasem20007204978)
+- Freelance: [Khamsat](https://khamsat.com/user/motasem_anwar) · [Mostaql](https://mostaql.com/u/Motasem2000) · [Forlanso](https://www.forlanso.com/ar/motasem-al-mobayyed)
 
-## Customization
+> Client projects are shown at architecture level only. No client data or credentials appear here.
 
-### CV Content
+---
 
-Edit `Motasem_Mobayyed_CV.yaml`. Sections include:
-
-- Personal info (name, headline, photo, location, contact, social networks)
-- Summary
-- Experience
-- Projects
-- Education
-- Courses & certifications
-- Skills
-- Languages
-
-### Design
-
-Edit `design.yml` to control:
-
-- **Theme**: `classic` (currently active), `moderncv`, `engineeringresumes`, `sb2nov`
-- **Colors**: name, headline, links, section titles, body, footer
-- **Typography**: font family (`Source Sans 3`), sizes, line spacing, alignment
-- **Layout**: page margins (0.7in), header alignment, photo position/size
-- **Templates**: footer, date formats, entry layouts
-
-## Tech Stack
-
-| Skill Area | Technologies |
-|---|---|
-| Backend & AI | Python, Django 6.0, DRF, PydanticAI, CrewAI, OpenAI/Anthropic SDKs, Celery, Redis, WebSockets |
-| Databases | PostgreSQL, SQLite, query optimization, PII encryption |
-| API & Security | RESTful APIs, JWT, OAuth, RBAC, Circuit Breakers, Idempotency |
-| DevOps | Docker, Gunicorn, Nginx, Linux, Makefiles, Pre-commit hooks |
-| Observability | OpenTelemetry, Prometheus, Grafana, Loki, Jaeger |
-| Automation | Selenium, BeautifulSoup, Multiprocessing, Meta Cloud API |
-
-## License
-
-[MIT](LICENSE)
+The CVs are written in YAML and rendered with [RenderCV](https://github.com/rendercv/rendercv); build steps are in [`cvs/README.md`](cvs/README.md). Licensed under [MIT](LICENSE).
