@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>معتصم المبيّض | مهندس Backend · Motasem Al-Mobayyed</title>
+<meta name="description" content="مهندس Backend بـ Python و Django: واجهات REST، لوحات تحكم عربية، أتمتة WhatsApp، تطبيقات أندرويد تعمل دون إنترنت، ونشر ومراقبة. Backend engineer for production systems.">
+<meta property="og:title" content="Motasem Al-Mobayyed | Backend Engineer">
+<meta property="og:description" content="Production Django systems, offline-first Android apps and AI integrations with human approval. Available for freelance work.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0b1411">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Motasem Al-Mobayyed","jobTitle":"Backend Software Engineer","email":"motasemalmobayyed@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Gaza","addressCountry":"PS"},"sameAs":["https://github.com/Motasem20007204978","https://linkedin.com/in/motasem-mbyd","https://khamsat.com/user/motasem_anwar","https://mostaql.com/u/Motasem2000"]}
+</script>
+<style>
+:root{
+  --bg:#0b1411; --bg2:#101c17; --card:#12201a; --line:#1f3328;
+  --text:#e8efe9; --muted:#9db0a5; --accent:#3ddc97; --accent-ink:#06261a; --gold:#e4c06a;
+  --radius:16px; --max:1120px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"IBM Plex Sans Arabic",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.75;font-size:17px;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+/* language switch: pairs of spans/blocks */
+html[lang="ar"] .en{display:none!important}
+html[lang="en"] .ar{display:none!important}
+html[lang="en"] body{font-size:16.5px}
+
+/* nav */
+header{position:sticky;top:0;z-index:20;background:rgba(11,20,17,.82);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.brand{font-weight:700;letter-spacing:.2px}
+.brand b{color:var(--accent)}
+.nav-links{display:flex;gap:22px;color:var(--muted);font-size:15px}
+.nav-links a:hover{color:var(--text)}
+.nav-end{display:flex;gap:10px;align-items:center}
+.lang{border:1px solid var(--line);background:transparent;color:var(--text);padding:6px 14px;border-radius:999px;font:inherit;font-size:14px;cursor:pointer}
+.lang:hover{border-color:var(--accent)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:999px;font-weight:600;font-size:16px;border:1px solid transparent;cursor:pointer;transition:transform .15s,background .15s,border-color .15s}
+.btn-primary{background:var(--accent);color:var(--accent-ink)}
+.btn-primary:hover{transform:translateY(-2px);background:#5fe8ae}
+.btn-ghost{border-color:var(--line);color:var(--text);background:transparent}
+.btn-ghost:hover{border-color:var(--accent);transform:translateY(-2px)}
+.btn-sm{padding:8px 18px;font-size:15px}
+@media(max-width:820px){.nav-links{display:none}}
+
+/* hero */
+.hero{position:relative;padding:92px 0 72px;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:-20% -10% auto auto;width:640px;height:640px;background:radial-gradient(closest-side,rgba(61,220,151,.16),transparent);pointer-events:none}
+html[dir="rtl"] .hero::before{inset:-20% auto auto -10%}
+.badge{display:inline-flex;align-items:center;gap:10px;padding:6px 14px;border:1px solid var(--line);border-radius:999px;color:var(--muted);font-size:14px;background:var(--bg2)}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 0 rgba(61,220,151,.6);animation:pulse 2.2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(61,220,151,0)}100%{box-shadow:0 0 0 0 rgba(61,220,151,0)}}
+h1{font-size:clamp(34px,5.6vw,60px);line-height:1.2;margin:22px 0 18px;font-weight:700;max-width:18ch}
+h1 em{font-style:normal;color:var(--accent)}
+.lead{font-size:clamp(18px,2vw,21px);color:var(--muted);max-width:60ch}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:56px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+.stat strong{display:block;font-size:30px;line-height:1.2;color:var(--gold);font-weight:700;direction:ltr;unicode-bidi:isolate}
+html[dir="rtl"] .stat strong{text-align:right}
+.stat span{color:var(--muted);font-size:14.5px}
+@media(max-width:820px){.stats{grid-template-columns:repeat(2,1fr)}}
+.note{color:var(--muted);font-size:13.5px;margin-top:12px}
+
+/* sections */
+section{padding:72px 0;border-top:1px solid var(--line)}
+.eyebrow{color:var(--accent);font-size:14px;font-weight:600;letter-spacing:.4px;margin-bottom:8px}
+h2{font-size:clamp(26px,3.4vw,38px);line-height:1.3;margin-bottom:14px}
+.sub{color:var(--muted);max-width:62ch;margin-bottom:38px}
+.grid{display:grid;gap:18px}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+@media(max-width:1000px){.g4{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.g4{grid-template-columns:1fr}}
+@media(max-width:900px){.g3{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.g3,.g2{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;transition:border-color .2s,transform .2s}
+.card:hover{border-color:#2f5a44;transform:translateY(-3px)}
+.card h3{font-size:19px;margin-bottom:8px;line-height:1.4}
+.card p{color:var(--muted);font-size:15.5px}
+.ico{width:42px;height:42px;border-radius:12px;background:rgba(61,220,151,.1);color:var(--accent);display:grid;place-items:center;font-weight:700;margin-bottom:14px;font-size:18px}
+.proj{display:flex;flex-direction:column;gap:12px}
+.proj .tag{align-self:flex-start;font-size:12.5px;padding:3px 12px;border-radius:999px;border:1px solid var(--line);color:var(--muted)}
+.tag.live{color:var(--accent);border-color:rgba(61,220,151,.4)}
+.tag.dev{color:var(--gold);border-color:rgba(228,192,106,.4)}
+.proj ul{list-style:none;display:grid;gap:6px;color:var(--muted);font-size:15px}
+.proj li::before{content:"›";color:var(--accent);margin-inline-end:8px}
+html[dir="rtl"] .proj li::before{content:"‹"}
+.proj .stack{font-size:13.5px;color:#7f948a;direction:ltr;text-align:start;unicode-bidi:isolate}
+.proj .link{margin-top:auto;color:var(--accent);font-weight:600;font-size:15px}
+.proj .link:hover{text-decoration:underline}
+.feature{grid-column:1/-1;display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:center;background:linear-gradient(135deg,#12261d,#0f1b16);border-color:#27493a}
+@media(max-width:820px){.feature{grid-template-columns:1fr}}
+.shot{border:1px solid var(--line);border-radius:14px;background:#0a120f;padding:14px;direction:ltr}
+.shot .bar{display:flex;gap:6px;margin-bottom:12px}
+.shot .bar i{width:9px;height:9px;border-radius:50%;background:#2c4437}
+.shot .row{display:flex;justify-content:space-between;font-size:13px;color:var(--muted);padding:8px 0;border-bottom:1px dashed var(--line)}
+.shot .row b{color:var(--accent);font-weight:600}
+.meter{height:8px;border-radius:99px;background:#1b2e24;overflow:hidden;margin:6px 0 14px}
+.meter i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),#9be8c4)}
+
+/* steps */
+.steps{counter-reset:s;display:grid;gap:14px}
+.step{display:grid;grid-template-columns:44px 1fr;gap:16px;align-items:start;padding:18px 20px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius)}
+.step::before{counter-increment:s;content:counter(s);width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:rgba(228,192,106,.12);color:var(--gold);font-weight:700}
+.step h3{font-size:18px;margin-bottom:2px}
+.step p{color:var(--muted);font-size:15.5px}
+
+/* chips */
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{padding:6px 14px;border:1px solid var(--line);border-radius:999px;font-size:14px;color:var(--muted);background:var(--bg2);direction:ltr}
+.stk h3{font-size:16px;margin:22px 0 10px;color:var(--text)}
+
+/* cvs */
+.cv{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:16px 20px}
+.cv h3{font-size:16.5px;margin:0}
+.cv p{font-size:14px}
+.cv .btn{flex-shrink:0}
+
+/* contact */
+.contact{background:linear-gradient(135deg,#12261d,#0d1814);border:1px solid #27493a;border-radius:24px;padding:48px 32px;text-align:center}
+.contact h2{margin-bottom:12px}
+.contact .sub{margin-inline:auto}
+.contact .cta{justify-content:center}
+.links{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:26px}
+.links a{padding:8px 16px;border:1px solid var(--line);border-radius:999px;color:var(--muted);font-size:15px}
+.links a:hover{border-color:var(--accent);color:var(--text)}
+footer{padding:36px 0 48px;color:var(--muted);font-size:14px;text-align:center;border-top:1px solid var(--line)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top"><span class="ar">معتصم <b>المبيّض</b></span><span class="en">Motasem <b>Al-Mobayyed</b></span></a>
+    <nav class="nav-links" aria-label="main">
+      <a href="#services"><span class="ar">الخدمات</span><span class="en">Services</span></a>
+      <a href="#work"><span class="ar">الأعمال</span><span class="en">Work</span></a>
+      <a href="#process"><span class="ar">طريقة العمل</span><span class="en">Process</span></a>
+      <a href="#cv"><span class="ar">السير الذاتية</span><span class="en">CVs</span></a>
+    </nav>
+    <div class="nav-end">
+      <button class="lang" id="lang" type="button" aria-label="Language"><span class="ar">English</span><span class="en">العربية</span></button>
+      <a class="btn btn-primary btn-sm" href="#contact"><span class="ar">تواصل معي</span><span class="en">Contact me</span></a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div class="wrap">
+    <span class="badge"><i class="dot"></i><span class="ar">متاح لمشاريع جديدة · غزة، فلسطين · عن بُعد</span><span class="en">Open to new projects · Gaza, Palestine · Remote</span></span>
+    <h1>
+      <span class="ar">أصمّم أنظمة <em>Backend</em> موثوقة وأنشرها لك</span>
+      <span class="en">I design and ship <em>reliable backends</em></span>
+    </h1>
+    <p class="lead">
+      <span class="ar">مهندس Backend بـ Python و Django. أبدأ بفهم مشكلتك وقواعد عملك، ثم أصمم الحل الأبسط والأكثر أماناً قبل كتابة أي كود، وأنفّذه من التصميم حتى النشر.</span>
+      <span class="en">Backend engineer working with Python and Django. I start from your problem and business rules, design the simplest safe solution before writing code, then carry it from design to deployment.</span>
+    </p>
+    <div class="cta">
+      <a class="btn btn-primary" href="https://wa.me/972597204978" target="_blank" rel="noopener"><span class="ar">ابدأ بمحادثة واتساب</span><span class="en">Start on WhatsApp</span></a>
+      <a class="btn btn-ghost" href="#work"><span class="ar">شاهد أعمالي</span><span class="en">See my work</span></a>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><strong>11 → 0</strong><span class="ar">استعلامات قاعدة البيانات للصفحة الرئيسية بعد التخزين المؤقت</span><span class="en">homepage database queries after caching</span></div>
+      <div class="stat"><strong>127 → 37 ms</strong><span class="ar">زمن استجابة الصفحة الرئيسية</span><span class="en">homepage response time</span></div>
+      <div class="stat"><strong>100,000+</strong><span class="ar">سجل استُخرج وخُزّن في قاعدة بيانات منظّمة</span><span class="en">records extracted into a normalized database</span></div>
+      <div class="stat"><strong>2 GB</strong><span class="ar">رفع ملفات قابل للاستئناف مباشرة إلى S3</span><span class="en">resumable direct-to-S3 uploads</span></div>
+    </div>
+    <p class="note"><span class="ar">أرقام الأداء مقاسة على بيانات مُولَّدة، وليست من بيانات عميل.</span><span class="en">Performance figures were measured on generated data, not client data.</span></p>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <div class="eyebrow"><span class="ar">الخدمات</span><span class="en">SERVICES</span></div>
+    <h2><span class="ar">ماذا أبني لك</span><span class="en">What I build for you</span></h2>
+    <p class="sub"><span class="ar">أخبرك بوضوح ما يمكن إنجازه وما لا يمكن قبل أن تدفع أي مبلغ.</span><span class="en">I tell you clearly what can and cannot be done before you pay anything.</span></p>
+    <div class="grid g4">
+      <div class="card"><div class="ico">API</div><h3><span class="ar">واجهات REST برمجية</span><span class="en">REST APIs</span></h3><p><span class="ar">Django REST Framework مع توثيق ومصادقة وإدارة صلاحيات.</span><span class="en">Django REST Framework with docs, authentication and role-based permissions.</span></p></div>
+      <div class="card"><div class="ico">RTL</div><h3><span class="ar">مواقع ولوحات تحكم عربية</span><span class="en">Arabic websites and dashboards</span></h3><p><span class="ar">واجهات RTL مع بحث وتحسين محركات البحث التقني (SEO).</span><span class="en">RTL interfaces with search and technical SEO.</span></p></div>
+      <div class="card"><div class="ico">ERP</div><h3><span class="ar">أنظمة إدارة الأعمال</span><span class="en">Business systems</span></h3><p><span class="ar">طلبات، مخزون، عملاء وإشعارات لحظية.</span><span class="en">Orders, inventory, customers and real-time notifications.</span></p></div>
+      <div class="card"><div class="ico">AI</div><h3><span class="ar">حلول الذكاء الاصطناعي</span><span class="en">AI integrations</span></h3><p><span class="ar">دمج نماذج اللغة وخوادم MCP، مع موافقة بشرية قبل تنفيذ أي اقتراح.</span><span class="en">LLM integration and MCP servers, with human approval before any suggestion goes live.</span></p></div>
+      <div class="card"><div class="ico">WA</div><h3><span class="ar">أتمتة WhatsApp وبوتات تيليجرام</span><span class="en">WhatsApp and Telegram automation</span></h3><p><span class="ar">WhatsApp Flows عبر Meta Cloud API وبوتات تعمل مع نظامك.</span><span class="en">WhatsApp Flows via Meta Cloud API and bots that work with your system.</span></p></div>
+      <div class="card"><div class="ico">APK</div><h3><span class="ar">تطبيقات أندرويد دون إنترنت</span><span class="en">Offline-first Android apps</span></h3><p><span class="ar">بـ Flet أو Flutter، مع مزامنة وتحديثات من الخادم.</span><span class="en">Built with Flet or Flutter, with sync and remote updates.</span></p></div>
+      <div class="card"><div class="ico">ETL</div><h3><span class="ar">استخراج البيانات</span><span class="en">Web scraping</span></h3><p><span class="ar">استخراج من مواقع ديناميكية وواجهات عامة بإخراج نظيف.</span><span class="en">Extraction from dynamic sites and public APIs with clean output.</span></p></div>
+      <div class="card"><div class="ico">OPS</div><h3><span class="ar">النشر والمراقبة</span><span class="en">Deployment and monitoring</span></h3><p><span class="ar">Docker و Nginx و Cloudflare، وتتبّع الأداء والأعطال.</span><span class="en">Docker, Nginx and Cloudflare, with performance and error tracking.</span></p></div>
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="wrap">
+    <div class="eyebrow"><span class="ar">الأعمال</span><span class="en">SELECTED WORK</span></div>
+    <h2><span class="ar">مشاريع حقيقية وقرارات موثّقة</span><span class="en">Real projects, documented decisions</span></h2>
+    <p class="sub"><span class="ar">مشاريع العملاء معروضة على مستوى المعمارية فقط، دون أي بيانات أو مفاتيح.</span><span class="en">Client projects are shown at architecture level only, with no client data or credentials.</span></p>
+    <div class="grid g2">
+
+      <article class="card proj feature">
+        <div class="proj" style="gap:12px">
+          <span class="tag live"><span class="ar">يعمل الآن · تطوّع</span><span class="en">Live · volunteer</span></span>
+          <h3><span class="ar">منصة المدرسة الغمارية</span><span class="en">Alghommaria School Platform</span></h3>
+          <p><span class="ar">موقع مدرسة عربي (RTL) كامل صمّمته ونفّذته ونشرته بمفردي: دروس مرئية ومسموعة ومكتوبة، مكتبة كتب، أخبار، ألبومات، بحث عربي، ولوحة إدارة محتوى.</span><span class="en">A complete Arabic (RTL) school platform that I designed, built and deployed alone: video, audio and written lessons, a library, news, albums, Arabic search and an admin CMS.</span></p>
+          <ul>
+            <li><span class="ar">تخزين Redis مؤقت مع احتياطي قاعدة البيانات</span><span class="en">Redis cache-aside with a database fallback</span></li>
+            <li><span class="ar">رفع حتى 2 GB قابل للاستئناف بتوكنات قصيرة العمر</span><span class="en">Resumable uploads up to 2 GB with short-lived tokens</span></li>
+            <li><span class="ar">خادم MCP: اقتراحات الوكلاء لا تُنشر إلا بموافقة المشرف</span><span class="en">MCP server: agent suggestions need admin approval</span></li>
+            <li><span class="ar">قفل هجين يمنع الكتابة فوق عمل محرّر آخر</span><span class="en">Hybrid locking so editors cannot overwrite each other</span></li>
+          </ul>
+          <div class="stack">Django · DRF · HTMX · PostgreSQL · Redis · S3 · Docker · Nginx · Cloudflare</div>
+          <a class="link" href="https://alghommaria.org/" target="_blank" rel="noopener"><span class="ar">زيارة الموقع ←</span><span class="en">Visit the site →</span></a>
+        </div>
+        <div class="shot" aria-hidden="true">
+          <div class="bar"><i></i><i></i><i></i></div>
+          <div class="row"><span>Homepage queries</span><b>11 → 0</b></div>
+          <div class="row"><span>Response time</span><b>127 → 37 ms</b></div>
+          <div class="row"><span>Site readiness</span><b>OK</b></div>
+          <div class="meter"><i style="width:86%"></i></div>
+          <div class="row"><span>Pending AI suggestions</span><b>review</b></div>
+          <div class="row" style="border:0"><span>Editors conflicts</span><b>locked</b></div>
+        </div>
+      </article>
+
+      <article class="card proj">
+        <span class="tag"><span class="ar">عمل عميل · معمارية فقط</span><span class="en">Client work · architecture only</span></span>
+        <h3><span class="ar">Dawak: بحث لحظي عن الأدوية في الصيدليات</span><span class="en">Dawak: real-time pharmacy discovery</span></h3>
+        <ul>
+          <li><span class="ar">تعرّف بالذكاء الاصطناعي على الدواء المطلوب</span><span class="en">AI recognition of the requested medicine</span></li>
+          <li><span class="ar">إرسال مرتّب للصيدليات القريبة عبر WhatsApp Flows</span><span class="en">Ranked dispatch to nearby pharmacies over WhatsApp Flows</span></li>
+          <li><span class="ar">Celery و WebSockets وقواطع دارة وتتبّع OpenTelemetry</span><span class="en">Celery, WebSockets, circuit breakers and OpenTelemetry tracing</span></li>
+        </ul>
+        <div class="stack">Django 6 · Celery · Redis · PostgreSQL · OpenTelemetry · Prometheus</div>
+        <a class="link" href="https://dawakapp.com/" target="_blank" rel="noopener">dawakapp.com <span class="ar">←</span><span class="en">→</span></a>
+      </article>
+
+      <article class="card proj">
+        <span class="tag"><span class="ar">أندرويد</span><span class="en">Android</span></span>
+        <h3><span class="ar">تطبيق حضور وتقييم لمراكز تحفيظ القرآن</span><span class="en">Quran center attendance and evaluation app</span></h3>
+        <ul>
+          <li><span class="ar">يعمل دون إنترنت مع مزامنة SQLite ↔ PostgreSQL آمنة من التعارض</span><span class="en">Works offline with conflict-safe SQLite ↔ PostgreSQL sync</span></li>
+          <li><span class="ar">فصل DDD واضح بين النطاق والبنية والتطبيق</span><span class="en">Clean DDD split between domain, infrastructure and application</span></li>
+          <li><span class="ar">محدّث تلقائي داخل التطبيق</span><span class="en">In-app auto-updater</span></li>
+        </ul>
+        <div class="stack">Flet · SQLAlchemy · SQLite · PostgreSQL</div>
+      </article>
+
+      <article class="card proj">
+        <span class="tag"><span class="ar">أندرويد</span><span class="en">Android</span></span>
+        <h3><span class="ar">تطبيق أذكار بمحتوى يتحدّث عن بُعد</span><span class="en">Azkar devotional app with remote content</span></h3>
+        <ul>
+          <li><span class="ar">محتوى JSON بإصدارات على تخزين S3: محتوى جديد دون إصدار جديد</span><span class="en">Versioned JSON on S3: new content without a new release</span></li>
+          <li><span class="ar">مواقيت صلاة دون إنترنت وبحث عربي متسامح مع الأخطاء</span><span class="en">Offline prayer times and typo-tolerant Arabic search</span></li>
+          <li><span class="ar">ترحيل من Kivy إلى Flet لحل مشاكل RTL والتغليف</span><span class="en">Migrated from Kivy to Flet to fix RTL and packaging issues</span></li>
+        </ul>
+        <div class="stack">Python · Flet · S3 · pytest</div>
+      </article>
+
+      <article class="card proj">
+        <span class="tag dev"><span class="ar">قيد التطوير</span><span class="en">In development</span></span>
+        <h3><span class="ar">روضة المتون</span><span class="en">Rawdat Al-Mutoon</span></h3>
+        <p><span class="ar">تطبيق Flutter لقراءة المتون العلمية والاستماع إلى شروحها دون إنترنت. صمّمتُ المعمارية ووجّهتُ أدوات الذكاء الاصطناعي في التنفيذ، وراجعتُ النتيجة.</span><span class="en">A Flutter app for reading scholarly texts and listening to lessons offline. I designed the architecture, directed AI coding tools to implement it, and reviewed the result.</span></p>
+        <ul>
+          <li><span class="ar">تحديث نصوص موقّع بـ Ed25519 مع فحص SHA-256 وكتابة ذرّية</span><span class="en">Ed25519-signed text updates with SHA-256 checks and atomic writes</span></li>
+          <li><span class="ar">نشر النصوص يدوي بعد موافقة المشايخ، وسجل مخاطر مرتّب بالأثر</span><span class="en">Manual publishing after scholar approval, and an impact-ranked risk register</span></li>
+        </ul>
+        <div class="stack">Flutter · Dart · GitHub Actions · S3</div>
+      </article>
+
+      <article class="card proj">
+        <span class="tag"><span class="ar">خلفيات REST</span><span class="en">REST backends</span></span>
+        <h3><span class="ar">منصات REST للإنتاج</span><span class="en">Production REST platforms</span></h3>
+        <p><span class="ar">تواصل اجتماعي، توصيل طعام، عملاء محتملين B2B، ومخزون صيدليات، على نفس الحزمة: Django و DRF و Redis و Celery و Docker.</span><span class="en">Social media, food delivery, B2B leads and drug-store inventory on one proven stack: Django, DRF, Redis, Celery and Docker.</span></p>
+        <a class="link" href="https://github.com/Motasem20007204978/Social_Media_API" target="_blank" rel="noopener"><span class="ar">مثال مفتوح المصدر ←</span><span class="en">Open-source example →</span></a>
+      </article>
+
+      <article class="card proj">
+        <span class="tag"><span class="ar">أتمتة</span><span class="en">Automation</span></span>
+        <h3><span class="ar">خطوط استخراج بيانات</span><span class="en">Scraping pipelines</span></h3>
+        <p><span class="ar">أكثر من 100,000 سجل أعمال في قاعدة بيانات منظّمة، وخفض زمن الاستخراج بأكثر من 60% عبر المعالجة المتوازية.</span><span class="en">100,000+ business records in a normalized database, with extraction time cut by over 60% through multiprocessing.</span></p>
+        <div class="stack">Python · Selenium · BeautifulSoup · multiprocessing</div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="process">
+  <div class="wrap">
+    <div class="eyebrow"><span class="ar">طريقة العمل</span><span class="en">HOW I WORK</span></div>
+    <h2><span class="ar">لماذا تعمل معي</span><span class="en">Why work with me</span></h2>
+    <p class="sub"><span class="ar">أستخدم أدوات الذكاء الاصطناعي لتسريع التنفيذ، وأراجع كل ناتج بنفسي بحثاً عن أخطاء المنطق والأمان وقواعد العمل.</span><span class="en">I use AI tools to speed up delivery, and I review every output myself for logic, security and business-rule mistakes.</span></p>
+    <div class="steps">
+      <div class="step"><div><h3><span class="ar">التصميم أولاً</span><span class="en">Design first</span></h3><p><span class="ar">نموذج بيانات واضح وصلاحيات محددة وحلول بسيطة قبل أي تعقيد.</span><span class="en">A clear data model, defined permissions and simple solutions before any complexity.</span></p></div></div>
+      <div class="step"><div><h3><span class="ar">الأداء بالقياس</span><span class="en">Performance by measurement</span></h3><p><span class="ar">أقيس قبل أن أحسّن، وأضيف التخزين المؤقت والفهارس حيث تفيد فقط.</span><span class="en">I measure before optimizing, and add caching and indexes only where they help.</span></p></div></div>
+      <div class="step"><div><h3><span class="ar">الأمان والموثوقية</span><span class="en">Security and reliability</span></h3><p><span class="ar">أفكر في نقاط الفشل قبل الإطلاق وأعالجها حسب أثرها.</span><span class="en">I think through failure points before launch and handle them by impact.</span></p></div></div>
+      <div class="step"><div><h3><span class="ar">التحكم البشري</span><span class="en">Human control</span></h3><p><span class="ar">في أنظمة الذكاء الاصطناعي، لا يُنفَّذ اقتراح الوكيل إلا بموافقة المشرف.</span><span class="en">In AI systems, an agent's suggestion runs only after an admin approves it.</span></p></div></div>
+      <div class="step"><div><h3><span class="ar">التوثيق</span><span class="en">Documentation</span></h3><p><span class="ar">أشرح قراراتي وأوثقها، فتفهم نظامك وتستطيع تطويره بعدي.</span><span class="en">I document my decisions so you understand your system and can evolve it after me.</span></p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="stack">
+  <div class="wrap stk">
+    <div class="eyebrow"><span class="ar">التقنيات</span><span class="en">STACK</span></div>
+    <h2><span class="ar">الأدوات التي أعمل بها</span><span class="en">Tools I work with</span></h2>
+    <h3><span class="ar">Backend وقواعد البيانات</span><span class="en">Backend and data</span></h3>
+    <div class="chips"><span class="chip">Python</span><span class="chip">Django</span><span class="chip">DRF</span><span class="chip">HTMX</span><span class="chip">PostgreSQL</span><span class="chip">Redis</span><span class="chip">Celery</span><span class="chip">WebSockets</span><span class="chip">SQLAlchemy</span></div>
+    <h3><span class="ar">الذكاء الاصطناعي والتكامل</span><span class="en">AI and integrations</span></h3>
+    <div class="chips"><span class="chip">OpenAI SDK</span><span class="chip">Anthropic SDK</span><span class="chip">MCP</span><span class="chip">WhatsApp Flows</span><span class="chip">aiogram</span></div>
+    <h3><span class="ar">النشر والمراقبة</span><span class="en">DevOps and observability</span></h3>
+    <div class="chips"><span class="chip">Docker</span><span class="chip">Nginx</span><span class="chip">Cloudflare</span><span class="chip">Coolify</span><span class="chip">S3</span><span class="chip">GitHub Actions</span><span class="chip">OpenTelemetry</span><span class="chip">Prometheus</span><span class="chip">Grafana</span><span class="chip">Loki</span></div>
+    <h3><span class="ar">الجوال</span><span class="en">Mobile</span></h3>
+    <div class="chips"><span class="chip">Flet</span><span class="chip">Flutter (AI-directed)</span><span class="chip">Android APK/AAB</span></div>
+    <h3><span class="ar">التعليم</span><span class="en">Education</span></h3>
+    <p class="sub" style="margin:0"><span class="ar">بكالوريوس هندسة برمجيات، جامعة الأزهر بغزة (2018–2023). شهادات Coursera: Meta Back-End Developer و Google IT Automation with Python.</span><span class="en">B.Sc. Software Engineering, Al-Azhar University, Gaza (2018–2023). Coursera: Meta Back-End Developer and Google IT Automation with Python.</span></p>
+  </div>
+</section>
+
+<section id="cv">
+  <div class="wrap">
+    <div class="eyebrow"><span class="ar">السير الذاتية</span><span class="en">CVs</span></div>
+    <h2><span class="ar">حمّل السيرة المناسبة لدورك</span><span class="en">Download the CV that fits your role</span></h2>
+    <p class="sub"><span class="ar">كل سيرة مركّزة على دور واحد.</span><span class="en">Each CV is focused on one role.</span></p>
+    <div class="grid g2">
+      <a class="card cv" href="cvs/main/Motasem_Al-Mobayyed_CV_main.pdf"><div><h3><span class="ar">عامة</span><span class="en">General</span></h3><p class="ar">الصورة الكاملة</p><p class="en">The full picture</p></div><span class="btn btn-ghost btn-sm">PDF</span></a>
+      <a class="card cv" href="cvs/backend-engineer/Motasem_Al-Mobayyed_CV_backend-engineer.pdf"><div><h3>Backend</h3><p class="ar">واجهات REST وقواعد بيانات وأمان</p><p class="en">REST APIs, databases and security</p></div><span class="btn btn-ghost btn-sm">PDF</span></a>
+      <a class="card cv" href="cvs/ai-engineer/Motasem_Al-Mobayyed_CV_ai-engineer.pdf"><div><h3><span class="ar">دمج الذكاء الاصطناعي</span><span class="en">AI integration</span></h3><p class="ar">LLM و MCP بموافقة بشرية</p><p class="en">LLMs and MCP with human approval</p></div><span class="btn btn-ghost btn-sm">PDF</span></a>
+      <a class="card cv" href="cvs/fullstack-mobile/Motasem_Al-Mobayyed_CV_fullstack-mobile.pdf"><div><h3>Full-stack &amp; Mobile</h3><p class="ar">ويب RTL وتطبيقات أندرويد</p><p class="en">RTL web and Android apps</p></div><span class="btn btn-ghost btn-sm">PDF</span></a>
+      <a class="card cv" href="cvs/devops-platform/Motasem_Al-Mobayyed_CV_devops-platform.pdf"><div><h3>Platform &amp; DevOps</h3><p class="ar">النشر والمراقبة والنسخ الاحتياطي</p><p class="en">Deployment, monitoring and backups</p></div><span class="btn btn-ghost btn-sm">PDF</span></a>
+      <a class="card cv" href="cvs/observability-engineer/Motasem_Al-Mobayyed_CV_observability-engineer.pdf"><div><h3>Observability</h3><p class="ar">تتبّع وأداء</p><p class="en">Tracing and performance</p></div><span class="btn btn-ghost btn-sm">PDF</span></a>
+      <a class="card cv" href="cvs/seo-engineer/Motasem_Al-Mobayyed_CV_seo-engineer.pdf"><div><h3>Technical SEO</h3><p class="ar">خرائط الموقع وبيانات منظّمة</p><p class="en">Sitemaps and structured data</p></div><span class="btn btn-ghost btn-sm">PDF</span></a>
+      <a class="card cv" href="cvs/system-developer/Motasem_Al-Mobayyed_CV_system-developer.pdf"><div><h3><span class="ar">أنظمة قواعد البيانات</span><span class="en">Database systems</span></h3><p class="ar">مخططات وتقارير ونسخ احتياطي</p><p class="en">Schemas, reports and backups</p></div><span class="btn btn-ghost btn-sm">PDF</span></a>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="contact">
+      <h2><span class="ar">أرسل وصف مشروعك</span><span class="en">Send me your project brief</span></h2>
+      <p class="sub"><span class="ar">سأقترح عليك الحل المناسب قبل أي التزام.</span><span class="en">I will propose the right solution before any commitment.</span></p>
+      <div class="cta">
+        <a class="btn btn-primary" href="https://wa.me/972597204978" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="btn btn-ghost" href="mailto:motasemalmobayyed@gmail.com">Email</a>
+        <a class="btn btn-ghost" href="https://t.me/Motasem_Anwar" target="_blank" rel="noopener">Telegram</a>
+      </div>
+      <div class="links">
+        <a href="https://khamsat.com/user/motasem_anwar" target="_blank" rel="noopener">Khamsat</a>
+        <a href="https://mostaql.com/u/Motasem2000" target="_blank" rel="noopener">Mostaql</a>
+        <a href="https://www.forlanso.com/ar/motasem-al-mobayyed" target="_blank" rel="noopener">Forlanso</a>
+        <a href="https://linkedin.com/in/motasem-mbyd" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/Motasem20007204978" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap"><span class="ar">© معتصم المبيّض · غزة، فلسطين</span><span class="en">© Motasem Al-Mobayyed · Gaza, Palestine</span></div>
+</footer>
+
+<script>
+(function(){
+  var root=document.documentElement, btn=document.getElementById('lang'), key='lang';
+  function set(l){root.lang=l;root.dir=l==='ar'?'rtl':'ltr';try{localStorage.setItem(key,l)}catch(e){}}
+  var saved=null;try{saved=localStorage.getItem(key)}catch(e){}
+  if(saved==='en'||saved==='ar'){set(saved)}
+  else if((navigator.language||'').toLowerCase().indexOf('ar')!==0){set('en')}
+  btn.addEventListener('click',function(){set(root.lang==='ar'?'en':'ar')});
+})();
+</script>
+</body>
+</html>

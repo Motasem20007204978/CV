@@ -1,0 +1,35 @@
+name: Check CVs
+
+# Every pull request and push to main renders all CVs, so a broken YAML never reaches the PDFs.
+# The rendered PDFs are attached to the run; refresh the ones under cvs/ with `make build`.
+on:
+  push:
+    branches: [master]
+  pull_request:
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Render every CV
+        run: |
+          mkdir -p out
+          for f in Motasem_Mobayyed_CV.yaml cv-*.yaml system-developer-cv.yml; do
+            echo "== $f"
+            rendercv render "$f" -d design.yml -pdf "out/${f%.*}.pdf"
+          done
+      - name: The portfolio page links only to PDFs that exist
+        run: |
+          for p in $(grep -o 'cvs/[^"]*\.pdf' index.html | sort -u); do
+            test -f "$p" || { echo "missing $p"; exit 1; }
+          done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cv-pdfs
+          path: out/*.pdf

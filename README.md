@@ -1,5 +1,7 @@
 # Motasem Al-Mobayyed
 
+**Portfolio site:** <https://motasem20007204978.github.io/CV/> (source: [`index.html`](index.html))
+
 **Backend Software Engineer** based in Gaza, Palestine. I turn business requirements into scalable, secure systems, with explicit trade-offs across caching, concurrency, search and security. Production work in Python, Django, PostgreSQL, Redis, Flet and Flutter, delivered with Docker, Nginx and CI/CD.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-motasem--mbyd-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/motasem-mbyd)
