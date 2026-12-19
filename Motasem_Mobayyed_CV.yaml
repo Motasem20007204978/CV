@@ -1,6 +1,6 @@
 cv:
   name: "Motasem Al-Mobayyed"
-  headline: "System Design Architect | Backend Engineer | Python, Django & AI-Assisted Delivery"
+  headline: "Backend Software Engineer"
 
   location: "Gaza-Palestine"
   email: "motasemalmobayyed@gmail.com"
@@ -22,7 +22,7 @@ cv:
 
     summary:
       - |
-          **System Design Architect** who turns business requirements into scalable, secure systems: explicit trade-offs across
+          **Backend Software Engineer** who turns business requirements into scalable, secure systems: explicit trade-offs across
           caching, concurrency, search, and security. Chooses the architecture, defines the rules and data model, and directs
           **AI coding tools** to implement them, then reviews the results for logic errors, security gaps, and business-rule mistakes.
           Stack-flexible, with production work in **Python**, **Django**, **PostgreSQL**, **Redis**, **Flet**, **aiogram**, and **Flutter** (an offline-first Android app built with AI-directed development, in progress),
@@ -47,6 +47,9 @@ cv:
           - "Deployed production systems using **Docker, Gunicorn, and Nginx** with a focus on Infrastructure-as-Code and fault-tolerant deployments."
           - "Collaborated with global clients to analyze requirements, estimate scope, and deliver high-impact technical roadmaps aligned with business goals."
 
+      - company: "MOHAMMED TARFA LIMITED (Dawakapp)"
+        position: "Backend Engineer"
+
       - company: "Algommaryya School to Revive Science (Volunteer)"
         position: "Backend & Mobile App Developer — Science Education Revival Initiative"
         start_date: "2026-07"
@@ -57,7 +60,7 @@ cv:
           - "Specified a private **Redis** cache with database fallback and chose homepage caching with write-triggered invalidation, cutting homepage queries from **11 to 0** and response time from **127 ms to 37 ms** (measured on generated data)."
           - "Bound direct-upload tokens to the uploading user and shortened lifetimes to **10-minute** part URLs and a **1-hour** save token, limiting misuse of a shared or leaked token."
           - "Chose **optimistic concurrency** for the admin CMS so editors cannot silently overwrite each other: a stale save is refused by re-checking a **SHA-256** row fingerprint under a row lock, with no migration."
-          - "Built a **Telegram bot** (aiogram) that lets moderators upload photo albums from their phones, linking accounts by emailed code or admin approval and saving every album as a draft until an administrator publishes it."
+          - "Planned and manually tested a **Telegram bot** (aiogram; in development, not released) that lets moderators upload photo albums from their phones, linking accounts by emailed code or admin approval and saving every album as a draft until an administrator publishes it."
           - "Built two **Flet** Android apps: a Quran-center app that works offline and syncs **SQLite to PostgreSQL**, and a devotional app moved off Kivy/KivyMD to fix Arabic RTL, with server-published content."
 
       - company: "MAF Palestinian Consultative Center"
@@ -112,16 +115,15 @@ cv:
         role: "Backend Developer"
         tech_stack: "Python, Django, DRF, HTMX, Tailwind CSS, PostgreSQL, Redis, S3, Gunicorn, Docker, Nginx, Cloudflare, Coolify, MCP, Telegram Bot API (aiogram)"
         summary: |
-          Arabic/RTL school website with a public site, admin CMS, JWT-secured REST API, an MCP interface
-          for AI agents, and a Telegram bot for photo-album uploads.
+          Arabic/RTL school website for lessons, library and news, built with Claude Code, with a public site, admin CMS,
+          DRF REST API with JWT, an MCP server, technical SEO, MkDocs documentation, and a manual test plan.
         highlights:
-          - "Specified **row locks** only on read-then-write paths, taken in primary-key order, instead of locking every view or enabling ATOMIC_REQUESTS, so public reads stay lock-free."
-          - "Chose two-tier **Arabic search** over normalized text: the header panel matches titles and names to stay light, while the full results page also searches body text."
-          - "Specified indexes only for real filter-then-sort queries, reviewed before migration; added **partial indexes** for published lists and **trigram GIN** indexes for search."
-          - "Delivered resumable **direct-to-S3 multipart uploads** for files up to 2 GB and widened direct upload to every file field, so large media bypasses the application server."
-          - "Specified a fix for a slow YouTube import through **Gunicorn** settings and an HTTP timeout rather than ASGI or Celery, avoiding new infrastructure."
-          - "Built a **Telegram** album-upload bot (**aiogram 3**, long polling) with account linking by emailed code or admin-group approval, a fresh permission check on every message, and limits on linking attempts and uploads."
-          - "Designed bot uploads to record photos first and store them only when the moderator finishes: images are validated, **EXIF and GPS metadata is stripped**, and the album is saved as a **draft** for admin review."
+          - "Built a **Redis** cache-aside layer with time-versioned, signal-driven invalidation and a database fallback, cutting homepage queries from **11 to 0** and response time from **127 ms to 37 ms** (measured on generated data)."
+          - "Prevented lost updates with **hybrid locking**: a row fingerprint (**SHA-256**) is checked on save (optimistic), under a short `select_for_update` row lock (pessimistic)."
+          - "Optimized list queries and pinned page and API **query counts** with tests; added pagination to the lessons page, which was 5 MB and 1.8 s with 80 series of test data (no after-figure measured)."
+          - "Built **Arabic search** with text normalization and **PostgreSQL trigram** indexes."
+          - "Added resumable **multipart uploads** from the browser straight to S3-compatible storage, plus bulk upload, so files above the 50 MB **nginx** limit no longer pass through the app server."
+          - "Traced a missing download progress bar to **Traefik** Gzip compression and disabled it; fixed slow YouTube imports that tied up workers by adding **Gunicorn** threads instead of a job queue."
 
       - name: "Quran Center Attendance & Evaluation System"
         role: "Full-Stack Developer"
