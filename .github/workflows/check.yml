@@ -4,7 +4,7 @@ name: Check CVs
 # The rendered PDFs are attached to the run; refresh the ones under cvs/ with `make build`.
 on:
   push:
-    branches: [main]
+    branches: [master]
   pull_request:
 
 jobs:
