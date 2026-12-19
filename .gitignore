@@ -20,9 +20,6 @@ venv.bak/
 rendercv_output/
 *.pdf
 *.typ
-*.html
-*.md
-!README.md
 
 # IDE
 .vscode/

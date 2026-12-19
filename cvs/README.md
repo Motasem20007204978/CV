@@ -22,7 +22,9 @@ Requires Python 3.10+.
 ```bash
 python -m venv env
 env\Scripts\activate          # Windows  (macOS/Linux: source env/bin/activate)
-pip install -r requirements.txt
+pip install -r requirements.txt   # installs rendercv[full]; the plain package cannot render PDFs
+
+# Or on macOS/Linux, render all CVs: make setup && make build
 
 # Render one CV to PDF (example: backend)
 rendercv render cv-backend-engineer.yaml -d design.yml -pdf cvs/backend-engineer/Motasem_Al-Mobayyed_CV_backend-engineer.pdf
