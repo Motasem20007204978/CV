@@ -1,6 +1,6 @@
 cv:
   name: "Motasem Al-Mobayyed"
-  headline: "Backend Software Engineer"
+  headline: "System Design Architect | Backend Engineer | Python, Django & AI-Assisted Delivery"
 
   location: "Gaza-Palestine"
   email: "motasemalmobayyed@gmail.com"
@@ -22,7 +22,7 @@ cv:
 
     summary:
       - |
-          **Backend Software Engineer** who turns business requirements into scalable, secure systems: explicit trade-offs across
+          **System Design Architect** who turns business requirements into scalable, secure systems: explicit trade-offs across
           caching, concurrency, search, and security. Chooses the architecture, defines the rules and data model, and directs
           **AI coding tools** to implement them, then reviews the results for logic errors, security gaps, and business-rule mistakes.
           Stack-flexible, with production work in **Python**, **Django**, **PostgreSQL**, **Redis**, **Flet**, **aiogram**, and **Flutter** (an offline-first Android app built with AI-directed development, in progress),
@@ -34,18 +34,17 @@ cv:
         start_date: "2023-03"
         end_date: "2026-06"
         highlights:
-          - "Led **end-to-end system design** for global-scale backend platforms, transforming complex business requirements into scalable, maintainable **Clean Architectures**."
-          - "Demonstrated exceptional **self-management and resilience** by delivering world-class technical quality and meeting rigorous deadlines in dynamic, remote-first environments."
+          - "Led **end-to-end system design** for backend platforms, transforming complex business requirements into scalable, maintainable **Clean Architectures**."
           - "Conducted deep **Domain-Driven Design (DDD)** and data flow modeling, ensuring strict API contracts and decoupled service evolution."
-          - "Established automated development standards using **Makefiles and Pre-commit hooks**, ensuring **global-tier code quality** and environment consistency."
+          - "Established automated development standards using **Makefiles and Pre-commit hooks**, for consistent code quality and environments."
           - "Architected high-availability **RESTful APIs** using **Python, Django, and DRF**, implementing advanced security layers (JWT, OAuth, RBAC, and PII encryption)."
           - "Designed **asynchronous and event-driven workflows** using **Celery, Redis, and message queues** to handle high-concurrency production workloads."
           - "Built **real-time systems** (order orchestration and notifications) using **WebSockets (Django Channels)** and integrated **WhatsApp Flows** via Meta Cloud API."
-          - "Optimized mission-critical **PostgreSQL** schemas and query execution plans, reducing database latency and supporting scalable data growth."
+          - "Optimized **PostgreSQL** schemas and query execution plans to reduce database latency."
           - "Integrated advanced **observability pipelines** (OpenTelemetry, Prometheus, Grafana, Loki) for distributed tracing and proactive production diagnostics."
-          - "Applied production-hardened patterns including **Circuit Breakers (Redis-backed)** and idempotent state transitions to ensure 99.9% system reliability."
+          - "Applied production-hardened patterns including **Circuit Breakers (Redis-backed)** and idempotent state transitions, so failing dependencies are isolated and retried operations are safe."
           - "Deployed production systems using **Docker, Gunicorn, and Nginx** with a focus on Infrastructure-as-Code and fault-tolerant deployments."
-          - "Collaborated with global clients to analyze requirements, estimate scope, and deliver high-impact technical roadmaps aligned with business goals."
+          - "Worked with remote clients to analyze requirements, estimate scope and agree delivery plans."
 
       - company: "MOHAMMED TARFA LIMITED (Dawakapp)"
         position: "Backend Engineer"
@@ -85,7 +84,7 @@ cv:
           - "Engineered an AI-powered medicine recognition pipeline using **OpenAI & Anthropic SDKs**, driving an automated ranked dispatch orchestrator."
           - "Designed a multi-channel dispatch system via **WhatsApp Flows (Meta Cloud API)**, enforcing atomic claiming and idempotent transitions using **Redis**."
           - "Developed a high-precision ranking engine with **GPS-based filtering** and timezone-aware resets (**timezonefinder**) via atomic **PostgreSQL** counters."
-          - "Established full-stack observability and resilience using **OpenTelemetry (Jaeger)**, **Prometheus**, and **Circuit Breakers** to ensure 99.9% system reliability."
+          - "Established full-stack observability and resilience using **OpenTelemetry (Jaeger)**, **Prometheus**, and **Circuit Breakers** to trace requests, measure services and isolate failing dependencies."
 
       - name: "Social Media Platform API"
         role: "Lead Backend Developer"
@@ -118,12 +117,13 @@ cv:
           Arabic/RTL school website for lessons, library and news, built with Claude Code, with a public site, admin CMS,
           DRF REST API with JWT, an MCP server, technical SEO, MkDocs documentation, and a manual test plan.
         highlights:
-          - "Built a **Redis** cache-aside layer with time-versioned, signal-driven invalidation and a database fallback, cutting homepage queries from **11 to 0** and response time from **127 ms to 37 ms** (measured on generated data)."
-          - "Prevented lost updates with **hybrid locking**: a row fingerprint (**SHA-256**) is checked on save (optimistic), under a short `select_for_update` row lock (pessimistic)."
-          - "Optimized list queries and pinned page and API **query counts** with tests; added pagination to the lessons page, which was 5 MB and 1.8 s with 80 series of test data (no after-figure measured)."
-          - "Built **Arabic search** with text normalization and **PostgreSQL trigram** indexes."
-          - "Added resumable **multipart uploads** from the browser straight to S3-compatible storage, plus bulk upload, so files above the 50 MB **nginx** limit no longer pass through the app server."
-          - "Traced a missing download progress bar to **Traefik** Gzip compression and disabled it; fixed slow YouTube imports that tied up workers by adding **Gunicorn** threads instead of a job queue."
+          - "Specified a private **Redis** cache with database fallback and time-versioned, signal-driven invalidation, cutting homepage queries from **11 to 0** and response time from **127 ms to 37 ms** (measured on generated data)."
+          - "Specified **row locks** only on read-then-write paths, taken in primary-key order, instead of locking every view or enabling ATOMIC_REQUESTS, so public reads stay lock-free; combined with a **SHA-256** row fingerprint so a stale admin save is refused (hybrid optimistic and pessimistic locking)."
+          - "Chose two-tier **Arabic search** over normalized text: the header panel matches titles and names to stay light, while the full results page also searches body text, backed by **partial** and **trigram GIN** indexes."
+          - "Specified indexes only for real filter-then-sort queries, reviewed before migration, and pinned page and API **query counts** with tests."
+          - "Chose resumable **direct-to-S3 multipart uploads** (files up to 2 GB, bypassing the 50 MB **nginx** limit), with upload tokens bound to the user and short lifetimes."
+          - "Fixed slow YouTube imports that tied up workers with **Gunicorn** threads and an HTTP timeout rather than ASGI or Celery, avoiding new infrastructure; traced a missing download progress bar to **Traefik** Gzip compression."
+          - "Designed a **Telegram** album-upload bot (aiogram 3; in development, not released): photos are recorded first and stored when the moderator finishes, validated, stripped of **EXIF and GPS** metadata, and saved as a **draft** for admin review."
 
       - name: "Quran Center Attendance & Evaluation System"
         role: "Full-Stack Developer"

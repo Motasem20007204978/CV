@@ -27,11 +27,11 @@ cv:
       highlights:
       - Architected high-availability **RESTful APIs** using **Python, Django, and DRF**, implementing advanced security layers (JWT, OAuth, RBAC, and PII encryption).
       - Designed **asynchronous and event-driven workflows** using **Celery, Redis, and message queues** to handle high-concurrency production workloads.
-      - Optimized mission-critical **PostgreSQL** schemas and query execution plans, reducing database latency and supporting scalable data growth.
+      - Optimized **PostgreSQL** schemas and query execution plans to reduce database latency.
       - Conducted deep **Domain-Driven Design (DDD)** and data flow modeling, ensuring strict API contracts and decoupled service evolution.
-      - Established automated development standards using **Makefiles and Pre-commit hooks**, ensuring **global-tier code quality** and environment consistency.
+      - Established automated development standards using **Makefiles and Pre-commit hooks**, for consistent code quality and environments.
       - Deployed production systems using **Docker, Gunicorn, and Nginx** with a focus on Infrastructure-as-Code and fault-tolerant deployments.
-      - Collaborated with global clients to analyze requirements, estimate scope, and deliver high-impact technical roadmaps aligned with business goals.
+      - Worked with remote clients to analyze requirements, estimate scope and agree delivery plans.
     - company: Algommaryya School to Revive Science (Volunteer)
       position: Full-Stack & Mobile Developer
       start_date: 2026-07
@@ -136,7 +136,7 @@ cv:
       - Engineered an AI-powered medicine recognition pipeline using **OpenAI & Anthropic SDKs**, driving an automated ranked dispatch orchestrator.
       - Designed a multi-channel dispatch system via **WhatsApp Flows (Meta Cloud API)**, enforcing atomic claiming and idempotent transitions using **Redis**.
       - Developed a high-precision ranking engine with **GPS-based filtering** and timezone-aware resets (**timezonefinder**) via atomic **PostgreSQL** counters.
-      - Established full-stack observability and resilience using **OpenTelemetry (Jaeger)**, **Prometheus**, and **Circuit Breakers** to ensure 99.9% system reliability.
+      - Established full-stack observability and resilience using **OpenTelemetry (Jaeger)**, **Prometheus**, and **Circuit Breakers** to trace requests, measure services and isolate failing dependencies.
     - name: Food Delivery Management System
       role: Backend Developer
       tech_stack: Django, Django REST Framework, PostgreSQL, Redis, Celery

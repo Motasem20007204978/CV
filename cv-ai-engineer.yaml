@@ -28,8 +28,8 @@ cv:
       - Engineered **AI-Agentic workflows** using **PydanticAI** and **CrewAI**, integrating LLM-driven reasoning for automated decision-making.
       - Designed **asynchronous and event-driven workflows** using **Celery, Redis, and message queues** to handle high-concurrency production workloads.
       - Built **real-time systems** (order orchestration and notifications) using **WebSockets (Django Channels)** and integrated **WhatsApp Flows** via Meta Cloud API.
-      - Optimized mission-critical **PostgreSQL** schemas and query execution plans, reducing database latency and supporting scalable data growth.
-      - Applied production-hardened patterns including **Circuit Breakers (Redis-backed)** and idempotent state transitions to ensure 99.9% system reliability.
+      - Optimized **PostgreSQL** schemas and query execution plans to reduce database latency.
+      - Applied production-hardened patterns including **Circuit Breakers (Redis-backed)** and idempotent state transitions, so failing dependencies are isolated and retried operations are safe.
       - Architected high-availability **RESTful APIs** using **Python, Django, and DRF**, implementing advanced security layers (JWT, OAuth, RBAC, and PII encryption).
       - Deployed production systems using **Docker, Gunicorn, and Nginx** with a focus on Infrastructure-as-Code and fault-tolerant deployments.
     - company: Algommaryya School to Revive Science (Volunteer)
@@ -64,7 +64,7 @@ cv:
       - Engineered an AI-powered medicine recognition pipeline using **OpenAI & Anthropic SDKs**, driving an automated ranked dispatch orchestrator.
       - Designed a multi-channel dispatch system via **WhatsApp Flows (Meta Cloud API)**, enforcing atomic claiming and idempotent transitions using **Redis**.
       - Developed a high-precision ranking engine with **GPS-based filtering** and timezone-aware resets (**timezonefinder**) via atomic **PostgreSQL** counters.
-      - Established full-stack observability and resilience using **OpenTelemetry (Jaeger)**, **Prometheus**, and **Circuit Breakers** to ensure 99.9% system reliability.
+      - Established full-stack observability and resilience using **OpenTelemetry (Jaeger)**, **Prometheus**, and **Circuit Breakers** to trace requests, measure services and isolate failing dependencies.
     - name: Algommaryya School Platform (Volunteer)
       role: Backend Developer
       tech_stack: Python, Django, DRF, HTMX, Tailwind CSS, PostgreSQL, Redis, S3, Gunicorn, Docker, Nginx, Cloudflare, Coolify, MCP, Telegram Bot API (aiogram)
