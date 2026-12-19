@@ -9,6 +9,11 @@
 <meta property="og:description" content="Production Django systems, offline-first Android apps and AI integrations with human approval. Available for freelance work.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#0b1411">
+<link rel="canonical" href="https://motasem20007204978.github.io/CV/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1411'/%3E%3Ctext x='32' y='43' font-size='32' font-family='Arial' font-weight='700' text-anchor='middle' fill='%233ddc97'%3EM%3C/text%3E%3C/svg%3E">
+<meta property="og:url" content="https://motasem20007204978.github.io/CV/">
+<meta property="og:image" content="https://motasem20007204978.github.io/CV/portfolio/projects/alghommaria-school-platform/images/admin-dashboard.png">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -104,6 +109,8 @@ html[dir="rtl"] .proj li::before{content:"‹"}
 .shot .bar i{width:9px;height:9px;border-radius:50%;background:#2c4437}
 .shot .row{display:flex;justify-content:space-between;font-size:13px;color:var(--muted);padding:8px 0;border-bottom:1px dashed var(--line)}
 .shot .row b{color:var(--accent);font-weight:600}
+.shotimg{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:14px;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+.cap{font-size:12.5px;color:#7f948a;margin-top:8px}
 .meter{height:8px;border-radius:99px;background:#1b2e24;overflow:hidden;margin:6px 0 14px}
 .meter i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),#9be8c4)}
 
@@ -147,6 +154,7 @@ footer{padding:36px 0 48px;color:var(--muted);font-size:14px;text-align:center;b
       <a href="#work"><span class="ar">الأعمال</span><span class="en">Work</span></a>
       <a href="#process"><span class="ar">طريقة العمل</span><span class="en">Process</span></a>
       <a href="#cv"><span class="ar">السير الذاتية</span><span class="en">CVs</span></a>
+      <a href="https://github.com/Motasem20007204978" target="_blank" rel="noopener">GitHub</a>
     </nav>
     <div class="nav-end">
       <button class="lang" id="lang" type="button" aria-label="Language"><span class="ar">English</span><span class="en">العربية</span></button>
@@ -220,16 +228,12 @@ footer{padding:36px 0 48px;color:var(--muted);font-size:14px;text-align:center;b
           </ul>
           <div class="stack">Django · DRF · HTMX · PostgreSQL · Redis · S3 · Docker · Nginx · Cloudflare</div>
           <a class="link" href="https://alghommaria.org/" target="_blank" rel="noopener"><span class="ar">زيارة الموقع ←</span><span class="en">Visit the site →</span></a>
+          <a class="link" href="https://github.com/Motasem20007204978/CV/blob/master/portfolio/projects/alghommaria-school-platform/README.md" target="_blank" rel="noopener"><span class="ar">دراسة الحالة مع المخططات ←</span><span class="en">Case study with diagrams →</span></a>
         </div>
-        <div class="shot" aria-hidden="true">
-          <div class="bar"><i></i><i></i><i></i></div>
-          <div class="row"><span>Homepage queries</span><b>11 → 0</b></div>
-          <div class="row"><span>Response time</span><b>127 → 37 ms</b></div>
-          <div class="row"><span>Site readiness</span><b>OK</b></div>
-          <div class="meter"><i style="width:86%"></i></div>
-          <div class="row"><span>Pending AI suggestions</span><b>review</b></div>
-          <div class="row" style="border:0"><span>Editors conflicts</span><b>locked</b></div>
-        </div>
+        <a href="https://github.com/Motasem20007204978/CV/blob/master/portfolio/projects/alghommaria-school-platform/README.md" target="_blank" rel="noopener" aria-label="Case study">
+          <img class="shotimg" src="portfolio/projects/alghommaria-school-platform/images/admin-dashboard.png" alt="Admin CMS dashboard of the Alghommaria platform (user details blurred)" loading="lazy" width="1349" height="595">
+          <div class="cap"><span class="ar">لوحة إدارة المحتوى (بيانات المستخدم مموّهة)</span><span class="en">Admin CMS dashboard (user details blurred)</span></div>
+        </a>
       </article>
 
       <article class="card proj">
@@ -242,6 +246,7 @@ footer{padding:36px 0 48px;color:var(--muted);font-size:14px;text-align:center;b
         </ul>
         <div class="stack">Django 6 · Celery · Redis · PostgreSQL · OpenTelemetry · Prometheus</div>
         <a class="link" href="https://dawakapp.com/" target="_blank" rel="noopener">dawakapp.com <span class="ar">←</span><span class="en">→</span></a>
+        <a class="link" href="https://github.com/Motasem20007204978/CV/blob/master/portfolio/projects/dawak-platform/README.md" target="_blank" rel="noopener"><span class="ar">دراسة الحالة مع المخططات ←</span><span class="en">Case study with diagrams →</span></a>
       </article>
 
       <article class="card proj">
@@ -253,6 +258,7 @@ footer{padding:36px 0 48px;color:var(--muted);font-size:14px;text-align:center;b
           <li><span class="ar">محدّث تلقائي داخل التطبيق</span><span class="en">In-app auto-updater</span></li>
         </ul>
         <div class="stack">Flet · SQLAlchemy · SQLite · PostgreSQL</div>
+        <a class="link" href="https://github.com/Motasem20007204978/CV/blob/master/portfolio/projects/quran-center-app/README.md" target="_blank" rel="noopener"><span class="ar">دراسة الحالة مع المخططات ←</span><span class="en">Case study with diagrams →</span></a>
       </article>
 
       <article class="card proj">
@@ -264,6 +270,7 @@ footer{padding:36px 0 48px;color:var(--muted);font-size:14px;text-align:center;b
           <li><span class="ar">ترحيل من Kivy إلى Flet لحل مشاكل RTL والتغليف</span><span class="en">Migrated from Kivy to Flet to fix RTL and packaging issues</span></li>
         </ul>
         <div class="stack">Python · Flet · S3 · pytest</div>
+        <a class="link" href="https://github.com/Motasem20007204978/CV/blob/master/portfolio/projects/azkar-app/README.md" target="_blank" rel="noopener"><span class="ar">دراسة الحالة مع المخططات ←</span><span class="en">Case study with diagrams →</span></a>
       </article>
 
       <article class="card proj">
@@ -275,6 +282,7 @@ footer{padding:36px 0 48px;color:var(--muted);font-size:14px;text-align:center;b
           <li><span class="ar">نشر النصوص يدوي بعد موافقة المشايخ، وسجل مخاطر مرتّب بالأثر</span><span class="en">Manual publishing after scholar approval, and an impact-ranked risk register</span></li>
         </ul>
         <div class="stack">Flutter · Dart · GitHub Actions · S3</div>
+        <a class="link" href="https://github.com/Motasem20007204978/CV/blob/master/portfolio/projects/rawdat-al-mutoon/README.md" target="_blank" rel="noopener"><span class="ar">دراسة الحالة مع المخططات ←</span><span class="en">Case study with diagrams →</span></a>
       </article>
 
       <article class="card proj">
@@ -282,6 +290,7 @@ footer{padding:36px 0 48px;color:var(--muted);font-size:14px;text-align:center;b
         <h3><span class="ar">منصات REST للإنتاج</span><span class="en">Production REST platforms</span></h3>
         <p><span class="ar">تواصل اجتماعي، توصيل طعام، عملاء محتملين B2B، ومخزون صيدليات، على نفس الحزمة: Django و DRF و Redis و Celery و Docker.</span><span class="en">Social media, food delivery, B2B leads and drug-store inventory on one proven stack: Django, DRF, Redis, Celery and Docker.</span></p>
         <a class="link" href="https://github.com/Motasem20007204978/Social_Media_API" target="_blank" rel="noopener"><span class="ar">مثال مفتوح المصدر ←</span><span class="en">Open-source example →</span></a>
+        <a class="link" href="https://github.com/Motasem20007204978/CV/blob/master/portfolio/projects/rest-api-platforms/README.md" target="_blank" rel="noopener"><span class="ar">دراسة الحالة مع المخططات ←</span><span class="en">Case study with diagrams →</span></a>
       </article>
 
       <article class="card proj">
@@ -289,8 +298,12 @@ footer{padding:36px 0 48px;color:var(--muted);font-size:14px;text-align:center;b
         <h3><span class="ar">خطوط استخراج بيانات</span><span class="en">Scraping pipelines</span></h3>
         <p><span class="ar">أكثر من 100,000 سجل أعمال في قاعدة بيانات منظّمة، وخفض زمن الاستخراج بأكثر من 60% عبر المعالجة المتوازية.</span><span class="en">100,000+ business records in a normalized database, with extraction time cut by over 60% through multiprocessing.</span></p>
         <div class="stack">Python · Selenium · BeautifulSoup · multiprocessing</div>
+        <a class="link" href="https://github.com/Motasem20007204978/CV/blob/master/portfolio/projects/scraping-automation/README.md" target="_blank" rel="noopener"><span class="ar">دراسة الحالة مع المخططات ←</span><span class="en">Case study with diagrams →</span></a>
       </article>
     </div>
+    <p class="sub" style="margin:28px 0 0"><span class="ar">كل دراسات الحالة والكود على GitHub:</span><span class="en">All case studies and code on GitHub:</span>
+      <a href="https://github.com/Motasem20007204978" target="_blank" rel="noopener" style="color:var(--accent);font-weight:600">github.com/Motasem20007204978</a> ·
+      <a href="https://github.com/Motasem20007204978/CV/tree/master/portfolio/projects" target="_blank" rel="noopener" style="color:var(--accent);font-weight:600"><span class="ar">دراسات الحالة</span><span class="en">case studies</span></a></p>
   </div>
 </section>
 
@@ -352,7 +365,7 @@ footer{padding:36px 0 48px;color:var(--muted);font-size:14px;text-align:center;b
       <div class="cta">
         <a class="btn btn-primary" href="https://wa.me/972597204978" target="_blank" rel="noopener">WhatsApp</a>
         <a class="btn btn-ghost" href="mailto:motasemalmobayyed@gmail.com">Email</a>
-        <a class="btn btn-ghost" href="https://t.me/Motasem_Anwar" target="_blank" rel="noopener">Telegram</a>
+        <a class="btn btn-ghost" href="https://t.me/M3tsm_anwr" target="_blank" rel="noopener">Telegram</a>
       </div>
       <div class="links">
         <a href="https://khamsat.com/user/motasem_anwar" target="_blank" rel="noopener">Khamsat</a>
@@ -360,6 +373,7 @@ footer{padding:36px 0 48px;color:var(--muted);font-size:14px;text-align:center;b
         <a href="https://www.forlanso.com/ar/motasem-al-mobayyed" target="_blank" rel="noopener">Forlanso</a>
         <a href="https://linkedin.com/in/motasem-mbyd" target="_blank" rel="noopener">LinkedIn</a>
         <a href="https://github.com/Motasem20007204978" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://github.com/Motasem20007204978/CV" target="_blank" rel="noopener"><span class="ar">ريبو السير والأعمال</span><span class="en">CV &amp; portfolio repo</span></a>
       </div>
     </div>
   </div>
@@ -367,7 +381,7 @@ footer{padding:36px 0 48px;color:var(--muted);font-size:14px;text-align:center;b
 </main>
 
 <footer>
-  <div class="wrap"><span class="ar">© معتصم المبيّض · غزة، فلسطين</span><span class="en">© Motasem Al-Mobayyed · Gaza, Palestine</span></div>
+  <div class="wrap"><span class="ar">© معتصم المبيّض · غزة، فلسطين · <a href="https://github.com/Motasem20007204978/CV" target="_blank" rel="noopener" style="text-decoration:underline">مصدر هذه الصفحة</a></span><span class="en">© Motasem Al-Mobayyed · Gaza, Palestine · <a href="https://github.com/Motasem20007204978/CV" target="_blank" rel="noopener" style="text-decoration:underline">Source of this page</a></span></div>
 </footer>
 
 <script>
