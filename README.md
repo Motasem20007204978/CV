@@ -1,21 +1,55 @@
-# Motasem Al-Mobayyed
+<h1 align="center">Motasem Al-Mobayyed</h1>
+<h3 align="center">Backend Software Engineer · Python &amp; Django · Offline-first Android apps</h3>
 
-**Portfolio site:** <https://motasem20007204978.github.io/CV/> (source: [`index.html`](index.html))
+<p align="center">
+  I design and ship reliable backends: simplest safe design first, then build, deploy and monitor.<br />
+  <sub>Gaza, Palestine · Remote · Open to contract and full-time work</sub>
+</p>
 
-**Backend Software Engineer** based in Gaza, Palestine. I turn business requirements into scalable, secure systems, with explicit trade-offs across caching, concurrency, search and security. Production work in Python, Django, PostgreSQL, Redis, Flet and Flutter, delivered with Docker, Nginx and CI/CD.
+<p align="center">
+  <a href="https://motasem20007204978.github.io/CV/"><img src="https://img.shields.io/badge/Portfolio_site-3ddc97?style=for-the-badge" alt="Portfolio site" /></a>
+  <a href="https://wa.me/972597204978"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
+  <a href="mailto:motasemalmobayyed@gmail.com"><img src="https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://linkedin.com/in/motasem-mbyd"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-motasem--mbyd-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/motasem-mbyd)
-[![GitHub](https://img.shields.io/badge/GitHub-Motasem20007204978-181717?style=flat-square&logo=github)](https://github.com/Motasem20007204978)
-[![Khamsat](https://img.shields.io/badge/Khamsat-motasem__anwar-2E7D32?style=flat-square)](https://khamsat.com/user/motasem_anwar)
-[![Mostaql](https://img.shields.io/badge/Mostaql-Motasem2000-2386C8?style=flat-square)](https://mostaql.com/u/Motasem2000)
-[![Forlanso](https://img.shields.io/badge/Forlanso-profile-444?style=flat-square)](https://www.forlanso.com/ar/motasem-al-mobayyed)
-[![Live site](https://img.shields.io/badge/live-alghommaria.org-1a4731?style=flat-square)](https://alghommaria.org/)
+<p align="center">
+  <a href="https://github.com/Motasem20007204978">GitHub</a> ·
+  <a href="https://khamsat.com/user/motasem_anwar">Khamsat</a> ·
+  <a href="https://mostaql.com/u/Motasem2000">Mostaql</a> ·
+  <a href="https://www.forlanso.com/ar/motasem-al-mobayyed">Forlanso</a> ·
+  <a href="https://alghommaria.org/">Live: alghommaria.org</a>
+</p>
+
+---
+
+## Results, measured
+
+| **11 → 0** | **127 → 37 ms** | **100,000+** | **2 GB** |
+|:---:|:---:|:---:|:---:|
+| homepage DB queries after caching | homepage response time | records extracted into a normalized DB | resumable direct-to-S3 uploads |
+
+<sub>Performance figures were measured on generated data, not client data.</sub>
+
+## What I build for you
+
+| You need | I deliver |
+|---|---|
+| A product backend | Secure, documented REST APIs with Django and DRF |
+| AI inside your workflow | LLM integrations and MCP servers, with human approval before anything goes live |
+| A faster system | Measured query optimization, indexing and Redis caching |
+| Real-time and messaging | WebSockets, notifications, WhatsApp Flows, Telegram bots |
+| A mobile app | Offline-first Android apps (Flet or Flutter) with Arabic/RTL support |
+| Data at scale | Web scraping and automation pipelines |
+| Deployment | Docker, Nginx, Cloudflare, monitoring and runbooks |
+
+**How I work:** design first, measure before optimizing, think through failure points before launch, keep humans in control of AI, document the decisions. I use AI coding tools to move faster and review every output myself.
 
 ## Contents
 
 | Section | What you will find |
 |---|---|
-| [Projects](portfolio/projects/README.md) | Seven case studies with architecture diagrams and engineering decisions |
+| [Projects](portfolio/projects/README.md) | Case studies with architecture diagrams and engineering decisions |
 | [Websites](portfolio/websites/README.md) | Live sites: Alghommaria, Dawakapp, TechCare |
 | [Certifications](portfolio/certifications/README.md) | Coursera certifications, education and training |
 | [Skills](portfolio/skills/README.md) | Technology map and system-design focus |
