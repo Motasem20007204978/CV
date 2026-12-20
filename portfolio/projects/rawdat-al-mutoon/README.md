@@ -17,4 +17,10 @@
 - **Manual publishing of texts**, so scholars approve changes before release, instead of publishing on merge. A risk register ranks open failure points by impact.
 - **CI:** GitHub Actions workflows for checks, release APK builds with optional signing, and an emulator demo against a mock server. AWS S3 publishing is prepared but not yet in use.
 
+## Concept design
+
+![Concept design with placeholder text](images/concept.png)
+
+An illustration of the idea, **not screenshots of the app**. All text on the screens is placeholder text; the app is still in development.
+
 [← All projects](../README.md)

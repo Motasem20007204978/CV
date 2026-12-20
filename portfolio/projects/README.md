@@ -11,6 +11,7 @@ Case studies of production systems, mobile apps and automation I designed and bu
 | 5 | [**REST API Platforms**](rest-api-platforms/README.md) | Client backends | Social media, food delivery, B2B leads and drug-store APIs | Django, DRF, Redis, Celery, WebSockets |
 | 6 | [**Scraping & Automation**](scraping-automation/README.md) | Data pipelines | 100,000+ records, extraction time down over 60% | Selenium, multiprocessing, SQLite |
 | 7 | [**Rawdat Al-Mutoon**](rawdat-al-mutoon/README.md) | Android app, in development | Offline-first, Ed25519-signed content updates | Flutter, GitHub Actions |
+| 8 | [**Notes App (Flutter)**](https://github.com/Motasem20007204978/note_taking_app_with_flutter) | Android app, university project (2022) | Offline notes in SQLite; CI-rendered screenshots | Flutter, sqflite |
 
 > Client projects are described at architecture level only. No client data or credentials appear in this portfolio.
 

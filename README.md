@@ -7,7 +7,8 @@
 </p>
 
 <p align="center">
-  <a href="https://motasem20007204978.github.io/CV/"><img src="https://img.shields.io/badge/Portfolio_site-3ddc97?style=for-the-badge" alt="Portfolio site" /></a>
+  <a href="https://motasem20007204978.github.io/"><img src="https://img.shields.io/badge/Portfolio_site-3ddc97?style=for-the-badge" alt="Portfolio site" /></a>
+  <a href="https://motasem20007204978.github.io/en/"><img src="https://img.shields.io/badge/English_edition-0b1411?style=for-the-badge" alt="English edition" /></a>
   <a href="https://wa.me/972597204978"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
   <a href="mailto:motasemalmobayyed@gmail.com"><img src="https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://linkedin.com/in/motasem-mbyd"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
@@ -83,6 +84,7 @@ Role-focused versions, each with a PDF: [General](cvs/main/README.md) · [Backen
 | [REST API Platforms](portfolio/projects/rest-api-platforms/README.md) | Social media, food delivery, B2B leads and drug-store backends |
 | [Scraping & Automation](portfolio/projects/scraping-automation/README.md) | 100,000+ records extracted, time cut by over 60% |
 | [Rawdat Al-Mutoon](portfolio/projects/rawdat-al-mutoon/README.md) | In development: offline-first Flutter app with signed updates |
+| [Notes App (Flutter)](https://github.com/Motasem20007204978/note_taking_app_with_flutter) | 2022 university project: offline notes with SQLite ([source](https://github.com/Motasem20007204978/note_taking_app_with_flutter)) |
 
 ## Contact
 

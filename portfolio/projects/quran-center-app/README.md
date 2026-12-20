@@ -42,7 +42,15 @@ flowchart TB
 - **N+1 elimination:** about 7 queries per student per render found through profiling, then removed with a **version-stamped cache** so both UI writes and the background sync thread keep reads fresh.
 - **Android distribution pipeline:** bytecode precompilation, asset resizing, a remote-config credential flow and an in-app auto-updater that stages APKs to Downloads and invokes the Android installer.
 
-<!-- Screenshots (no real student data): add files to images/ and link them here, e.g. ![Teacher view](images/teacher-view.png) -->
+## Screenshots
+
+Taken from the running app on a throwaway database with generated sample data only. No real student data appears.
+
+| Login | Admin: daily view | Teacher: evaluation |
+|---|---|---|
+| ![Login](images/login.png) | ![Admin daily view](images/admin.png) | ![Teacher evaluation](images/teacher.png) |
+
+Source: [Khalil96N/quran-center-management](https://github.com/Khalil96N/quran-center-management) (private).
 
 <details>
 <summary><b>ملخص بالعربية</b></summary>
