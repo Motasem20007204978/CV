@@ -9,6 +9,7 @@
 | | |
 |---|---|
 | **Role** | Mobile developer |
+| **Source** | [azkar-ghommaryya on GitHub](https://github.com/Motasem20007204978/azkar-ghommaryya) (public, MIT) |
 | **Stack** | Python, Flet (Flutter-backed), Android, Hetzner Object Storage (S3), flet-geolocator, adhanpy, pytest; Kivy/KivyMD (legacy version) |
 
 ## Content pipeline

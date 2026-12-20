@@ -79,7 +79,7 @@ Role-focused versions, each with a PDF: [General](cvs/main/README.md) · [Backen
 | [Alghommaria School Platform](portfolio/projects/alghommaria-school-platform/README.md) | Live Django platform with CMS, REST API, MCP server and S3 uploads |
 | [Dawak Platform](portfolio/projects/dawak-platform/README.md) | Real-time pharmacy discovery SaaS with AI recognition and WhatsApp dispatch |
 | [Quran Center App](portfolio/projects/quran-center-app/README.md) | Offline-first Android app with SQLite to PostgreSQL sync |
-| [Azkar Devotional App](portfolio/projects/azkar-app/README.md) | Android app with remote content and offline prayer times |
+| [Azkar Devotional App](portfolio/projects/azkar-app/README.md) | Android app with remote content and offline prayer times ([source](https://github.com/Motasem20007204978/azkar-ghommaryya)) |
 | [REST API Platforms](portfolio/projects/rest-api-platforms/README.md) | Social media, food delivery, B2B leads and drug-store backends |
 | [Scraping & Automation](portfolio/projects/scraping-automation/README.md) | 100,000+ records extracted, time cut by over 60% |
 | [Rawdat Al-Mutoon](portfolio/projects/rawdat-al-mutoon/README.md) | In development: offline-first Flutter app with signed updates |
