@@ -275,7 +275,7 @@ cv:
         details: "OpenTelemetry, Prometheus, Grafana, Loki, Jaeger, Swagger UI, DRF-Spectacular, Logging, Profiling, Diagnostics"
 
       - label: "Mobile Development"
-        details: "Flet (Flutter-backed Python), Flutter (Dart, AI-assisted), Android APK/AAB Builds, Offline-first Architecture, In-app Auto-update Pipelines, Geolocation & Permissions, Arabic/RTL UI"
+        details: "Flet (Flutter-backed Python), Flutter (Dart, sqflite; a 2022 university notes app plus an AI-assisted offline-first app), Android APK/AAB Builds, Offline-first Architecture, In-app Auto-update Pipelines, Geolocation & Permissions, Arabic/RTL UI"
 
       - label: "Automation & Web Scraping"
         details: "Selenium, BeautifulSoup, Multiprocessing, Regex, PDF Generation, Meta Cloud API (WhatsApp Flows)"

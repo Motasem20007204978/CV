@@ -183,7 +183,7 @@ cv:
     - label: Frontend
       details: HTML, CSS, JavaScript, HTMX, Tailwind CSS, Bootstrap, Django Templates, Django Unfold, Responsive & RTL Design, Accessibility (WCAG AA contrast), Content-Security-Policy, SEO (Sitemaps, JSON-LD)
     - label: Mobile Development
-      details: Flet (Flutter-backed Python), Flutter (Dart, AI-assisted), Android APK/AAB Builds, Offline-first Architecture, In-app Auto-update Pipelines, Geolocation & Permissions, Arabic/RTL UI
+      details: Flet (Flutter-backed Python), Flutter (Dart, sqflite; a 2022 university notes app plus an AI-assisted offline-first app), Android APK/AAB Builds, Offline-first Architecture, In-app Auto-update Pipelines, Geolocation & Permissions, Arabic/RTL UI
     - label: Backend & AI Architecture
       details: Python, Django 6.0, Django REST Framework (DRF), HTMX, SQLAlchemy, AI Agents (PydanticAI, CrewAI), LLM Integration (OpenAI/Anthropic), Model Context Protocol (MCP) servers, Celery, Redis, WebSockets
     - label: API Design & Security
