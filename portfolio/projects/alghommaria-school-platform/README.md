@@ -14,6 +14,8 @@
 | **Stack** | Python, Django, DRF, HTMX, Tailwind CSS, PostgreSQL, Redis, S3-compatible storage, Gunicorn, Docker, Nginx, Cloudflare, Coolify, MCP |
 
 ![Admin dashboard (user details blurred)](images/admin-dashboard.png)
+
+![Swagger page of the platform REST API](images/api-swagger.png)
 <sub>Admin CMS dashboard: content counts, items needing review and a site-readiness gauge. The account area is blurred.</sub>
 
 ## What it is
