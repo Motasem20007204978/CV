@@ -32,6 +32,17 @@
 
 <sub>Performance figures were measured on generated data, not client data.</sub>
 
+## Experience
+
+| Role | Company | Dates |
+|---|---|---|
+| Backend Engineer | MOHAMMED TARFA LIMITED: [Dawak](https://dawakapp.com) and [Chmala](https://chmala.com) | Sep 2025 – Oct 2026 |
+| Backend & Mobile Developer (volunteer) | Algommaryya School | Jul 2026 – present |
+| Full-Stack Developer | [TechCare](https://techcare.health/) | Jan 2025 – Feb 2025 |
+| Lead Backend & Platform Engineer | Freelance / client projects (food delivery, B2B leads) | Mar 2023 – Jun 2026 |
+
+Graduation project: Drug Store Management System, Al-Azhar University – Gaza (2023).
+
 ## What I build for you
 
 | You need | I deliver |

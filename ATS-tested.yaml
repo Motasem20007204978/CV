@@ -18,14 +18,28 @@ cv:
   sections:
     summary:
       - |
-          **System Design Architect** who turns business requirements into scalable, secure systems. Chooses the architecture,
-          defines the rules and data model, and directs **AI coding tools** to implement them, then reviews the results for logic errors,
-          security gaps, and business-rule mistakes. Stack-flexible, with production work in **Python**, **Django**, **PostgreSQL**,
-          **Redis**, **Flet**, and **aiogram**. Delivers **RESTful APIs**, **real-time systems**, and **AI agentic workflows**
-          (including an **MCP server**), plus **front-end** work in **HTML, CSS, JavaScript, HTMX, and Tailwind CSS**.
-          Skilled in **database design**, **performance optimization**, and **Observability** (Prometheus, Grafana).
+        **System Design Architect** who turns business requirements into scalable, secure systems. Chooses the architecture,
+        defines the rules and data model, and directs **AI coding tools** to implement them, then reviews the results for logic errors,
+        security gaps, and business-rule mistakes. Stack-flexible, with production work in **Python**, **Django**, **PostgreSQL**,
+        **Redis**, **Flet**, and **aiogram**. Delivers **RESTful APIs**, **real-time systems**, and **AI agentic workflows**
+        (including an **MCP server**), plus **front-end** work in **HTML, CSS, JavaScript, HTMX, and Tailwind CSS**.
+        Skilled in **database design**, **performance optimization**, and **Observability** (Prometheus, Grafana).
 
     experience:
+      - company: MOHAMMED TARFA LIMITED
+        position: Backend Engineer
+        start_date: 2025-09
+        end_date: 2026-10
+        summary: 'Products: [Dawak](https://dawakapp.com) (pharmacy and medicine search platform) and [Chmala](https://chmala.com) (system for pharmacists).'
+        highlights:
+          - 'Built medicine search and order distribution for a pharmacy discovery platform (**Django/DRF, Celery, Redis**): multi-medicine requests, sequential pharmacy dispatch and state-aware request propagation.'
+          - 'Designed pharmacy **ranking and inactivation algorithms**: health scoring, tiering, specialty and distance ordering, and timezone-aware daily response caps.'
+          - Integrated **WhatsApp Cloud API** (Meta templates, Flows, OTP) with **HMAC**-verified webhooks.
+          - Built an intent-based **ads engine** with geo targeting, async billing via **Celery** and a WhatsApp chatbot for advertisers.
+          - Added **AI** medicine validation and specialty classification with a persistent cache.
+          - Built an **HMAC**-secured sync bridge between Dawak and Chmala with **Celery** event sync, plus Google Maps working-hours sync.
+          - 'Chmala: built **OTP/JWT** authentication flows and **PostgreSQL trigram search** with **GIN** indexes.'
+          - "Set up the platform's infrastructure: **Docker Compose**, ASGI/**WebSockets**, **S3** storage, Flower, observability and CI hardening with offline tests, deployed on **Fly.io** and **Coolify**."
       - company: "Freelance / Contract Work"
         position: "Lead Backend & Platform Engineer"
         start_date: "2023-03"
@@ -43,6 +57,15 @@ cv:
           - "Applied production-hardened patterns: **Circuit Breakers (Redis)** and **Idempotency**, so failing dependencies are isolated and retried operations are safe."
           - "Deployed production systems using **Docker**, **Gunicorn**, and **Nginx** with a focus on Infrastructure-as-Code (IaC)."
 
+      - company: TechCare
+        position: Full-Stack Developer
+        start_date: 2025-01
+        end_date: 2025-02
+        summary: 'Health platform: [techcare.health](https://techcare.health/)'
+        highlights:
+          - Restructured an existing **Django/Wagtail** health platform for maintainability.
+          - 'Built an AI **meal analyzer API** (DRF, token auth): users upload a meal photo and an LLM (**Gemini**) returns ingredients, nutrition values and diabetes advice as structured JSON.'
+          - Improved the frontend and applied fixes from an **SEO** report; optimized the blog and the heart-age calculator.
       - company: "Algommaryya School to Revive Science (Volunteer)"
         position: "Backend & Mobile App Developer"
         start_date: "2026-07"
@@ -63,16 +86,6 @@ cv:
           - "Mastered asynchronous task processing using **Celery** and **Redis** for real-world projects."
 
     projects:
-      - name: "Dawak Platform"
-        role: "Lead Backend Engineer"
-        tech_stack: "Django 6.0, DRF, PostgreSQL, Redis, Celery, OpenAI, OpenTelemetry, Docker"
-        highlights:
-          - "Architected a real-time pharmacy discovery SaaS using **Django 6.0**, owning multi-tenant design and production deployment."
-          - "Engineered an AI-powered recognition pipeline using **OpenAI & Anthropic SDKs** and an automated ranked dispatch orchestrator."
-          - "Designed a multi-channel dispatch system via **WhatsApp Flows**, enforcing atomic claiming and idempotent transitions via **Redis**."
-          - "Developed a ranking engine with **GPS-based filtering** and timezone-aware resets (**timezonefinder**) via **PostgreSQL** counters."
-          - "Established full-stack observability and resilience using **OpenTelemetry (Jaeger)**, **Prometheus**, and **Circuit Breakers**."
-
       - name: "Algommaryya School Platform (Volunteer)"
         role: "Backend Developer"
         tech_stack: "Django, DRF, HTMX, PostgreSQL, Redis, S3, Docker, Nginx, Cloudflare, MCP"
@@ -94,15 +107,15 @@ cv:
           - "Migrated from Kivy/KivyMD to **Flet** and made sections **content-driven** from versioned JSON on **object storage**; built offline prayer times from GPS or a searchable city list."
           - "Designed optional and required in-app updates and hardened releases with content validation, APK signature checks, and **pytest** tests."
 
-      - name: "Leads Management System"
-        role: "Backend Developer"
+      - name: "Leads Management System (Client Project)"
+        role: "Backend Engineer & System Architect"
         tech_stack: "Django, DRF, PostgreSQL, Redis, Celery"
         highlights:
           - "Built a scalable **B2B REST API** with **OTP authentication**, RBAC, and automated lead lifecycle management."
           - "Optimized performance using **Redis caching** and real-time lead allocation notification systems."
 
-      - name: "Food Delivery Management System"
-        role: "Backend Developer"
+      - name: "Food Delivery Management System (Client Project)"
+        role: "Backend Engineer & System Architect"
         tech_stack: "Django, DRF, PostgreSQL, Redis, Celery"
         highlights:
           - "Architected high-performance APIs for orders and payments with multi-role **RBAC** and geo-based targeting."

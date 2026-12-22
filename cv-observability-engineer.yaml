@@ -20,6 +20,16 @@ cv:
     summary:
     - '**Backend engineer** who makes Django systems visible and diagnosable: **OpenTelemetry** tracing (**Jaeger**), **Prometheus**, **Grafana**, **Loki**, **circuit breakers**, and query-count tests. Finds the real cause by measuring and tracing across layers (application, **PostgreSQL**, **Nginx**, proxy, **Cloudflare**) and keeps an issue log with verified causes and fixes.'
     experience:
+    - company: MOHAMMED TARFA LIMITED
+      position: Backend Engineer
+      start_date: 2025-09
+      end_date: 2026-10
+      summary: 'Products: [Dawak](https://dawakapp.com) (pharmacy and medicine search platform) and [Chmala](https://chmala.com) (system for pharmacists).'
+      highlights:
+      - "Set up the platform's infrastructure: **Docker Compose**, ASGI/**WebSockets**, **S3** storage, Flower, observability and CI hardening with offline tests, deployed on **Fly.io** and **Coolify**."
+      - 'Built medicine search and order distribution for a pharmacy discovery platform (**Django/DRF, Celery, Redis**): multi-medicine requests, sequential pharmacy dispatch and state-aware request propagation.'
+      - 'Designed pharmacy **ranking and inactivation algorithms**: health scoring, tiering, specialty and distance ordering, and timezone-aware daily response caps.'
+      - Built an **HMAC**-secured sync bridge between Dawak and Chmala with **Celery** event sync, plus Google Maps working-hours sync.
     - company: Freelance / Contract Work
       position: Lead Backend & Platform Engineer
       start_date: 2023-03
@@ -29,6 +39,15 @@ cv:
       - Applied production-hardened patterns including **Circuit Breakers (Redis-backed)** and idempotent state transitions.
       - Architected high-availability **RESTful APIs** using **Python, Django, and DRF**, implementing advanced security layers (JWT, OAuth, RBAC, and PII encryption).
       - Deployed production systems using **Docker, Gunicorn, and Nginx** with a focus on Infrastructure-as-Code and fault-tolerant deployments.
+    - company: TechCare
+      position: Full-Stack Developer
+      start_date: 2025-01
+      end_date: 2025-02
+      summary: 'Health platform: [techcare.health](https://techcare.health/)'
+      highlights:
+      - Restructured an existing **Django/Wagtail** health platform for maintainability.
+      - 'Built an AI **meal analyzer API** (DRF, token auth): users upload a meal photo and an LLM (**Gemini**) returns ingredients, nutrition values and diabetes advice as structured JSON.'
+      - Improved the frontend and applied fixes from an **SEO** report; optimized the blog and the heart-age calculator.
     - company: Algommaryya School to Revive Science (Volunteer)
       position: Backend & Platform Developer
       start_date: 2026-07
@@ -58,17 +77,6 @@ cv:
       - Added media-request logging in **Nginx** and per-visitor rate limits, and set a 5-second **PostgreSQL** statement timeout, so slow or abusive requests show up and cannot hold workers.
       - Rolled out a **Content-Security-Policy** in report-only mode to collect violations before enforcing it.
       - Kept an issue log with status, severity, verified cause and fixing commit for each problem, and wrote a runbook and troubleshooting guide for the production server.
-    - name: Dawak Platform
-      role: Backend Engineer
-      tech_stack: Python, Django, Celery, Redis, PostgreSQL, WebSockets, Twilio, Docker, AWS S3, n8n
-      summary: 'Lead Backend Engineer architecting a real-time pharmacy discovery SaaS serving production workloads,
-
-        transforming complex pharmaceutical search requirements into a scalable, AI-driven architecture.
-
-        '
-      highlights:
-      - Engineered an AI-powered medicine recognition pipeline using **OpenAI & Anthropic SDKs**, driving an automated ranked dispatch orchestrator.
-      - Designed a multi-channel dispatch system via **WhatsApp Flows (Meta Cloud API)**, enforcing atomic claiming and idempotent transitions using **Redis**.
     - name: Quran Center Attendance & Evaluation System
       role: Full-Stack Developer
       tech_stack: Python, Flet (Flutter-backed), SQLAlchemy, SQLite, PostgreSQL, Domain-Driven Design, Android
