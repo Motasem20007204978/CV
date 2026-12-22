@@ -20,6 +20,15 @@ cv:
     summary:
     - '**Technical SEO** developer on **Django** sites: canonical URLs, **JSON-LD** structured data, sitemaps, robots rules, **Open Graph** previews, and **Lighthouse** fixes, built in code instead of plugins. Handles Arabic/RTL sites and **Wagtail CMS** content structure. Pairs SEO with backend performance (**Redis** caching, query optimization, **Nginx**) so pages are both indexable and fast.'
     experience:
+    - company: MOHAMMED TARFA LIMITED
+      position: Backend Engineer
+      start_date: 2025-09
+      end_date: 2026-10
+      summary: 'Products: [Dawak](https://dawakapp.com) (pharmacy and medicine search platform) and [Chmala](https://chmala.com) (system for pharmacists).'
+      highlights:
+      - 'Built medicine search and order distribution for a pharmacy discovery platform (**Django/DRF, Celery, Redis**): multi-medicine requests, sequential pharmacy dispatch and state-aware request propagation.'
+      - 'Chmala: built **OTP/JWT** authentication flows and **PostgreSQL trigram search** with **GIN** indexes.'
+      - "Set up the platform's infrastructure: **Docker Compose**, ASGI/**WebSockets**, **S3** storage, Flower, observability and CI hardening with offline tests, deployed on **Fly.io** and **Coolify**."
     - company: Freelance / Contract Work
       position: Lead Backend & Platform Engineer
       start_date: 2023-03
@@ -28,6 +37,15 @@ cv:
       - Architected high-availability **RESTful APIs** using **Python, Django, and DRF**, implementing advanced security layers (JWT, OAuth, RBAC, and PII encryption).
       - Deployed production systems using **Docker, Gunicorn, and Nginx** with a focus on Infrastructure-as-Code and fault-tolerant deployments.
       - Worked with remote clients to analyze requirements, estimate scope and agree delivery plans.
+    - company: TechCare
+      position: Full-Stack Developer
+      start_date: 2025-01
+      end_date: 2025-02
+      summary: 'Health platform: [techcare.health](https://techcare.health/)'
+      highlights:
+      - Restructured an existing **Django/Wagtail** health platform for maintainability.
+      - 'Built an AI **meal analyzer API** (DRF, token auth): users upload a meal photo and an LLM (**Gemini**) returns ingredients, nutrition values and diabetes advice as structured JSON.'
+      - Improved the frontend and applied fixes from an **SEO** report; optimized the blog and the heart-age calculator.
     - company: Algommaryya School to Revive Science (Volunteer)
       position: Backend Developer (SEO & Performance)
       start_date: 2026-07
@@ -58,14 +76,6 @@ cv:
       - Kept `robots.txt` from blocking query URLs, so crawlers can still read each page's canonical and noindex tags, while blocking heavy media files and bandwidth-heavy bots.
       - 'Improved page quality for **Lighthouse**: self-hosted fonts and htmx, text contrast, and a **Content-Security-Policy** rolled out in report-only mode.'
       - Wrote a SEO guide covering page tags, parameter rules, structured data, sitemaps and the steps after launch, including a warning about fake indexing-service emails.
-    - name: TechCare System
-      role: Web Developer
-      tech_stack: Django, Wagtail CMS, Gunicorn, Nginx
-      highlights:
-      - Improved **SEO performance** through content structure and metadata optimization.
-      - Enhanced frontend usability with responsive UI improvements.
-      - Refactored Django architecture for scalability and maintainability.
-      - Deployed and optimized production services using **Gunicorn** and **Nginx**.
     education:
     - institution: Al-Azhar University – Gaza
       area: Software Engineering

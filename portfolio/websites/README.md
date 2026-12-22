@@ -6,7 +6,8 @@ Live sites I built or worked on.
 |---|---|---|---|
 | **Alghommaria School** | Arabic (RTL) school platform with lessons, library, news, albums, search and an admin CMS | Sole developer: design, backend, deployment | [alghommaria.org](https://alghommaria.org/) |
 | **Dawakapp** | Real-time pharmacy discovery platform | Backend engineer (architecture, AI pipeline, dispatch, deployment) | [dawakapp.com](https://dawakapp.com/) |
-| **TechCare** | Django and Wagtail CMS website (English) | Web developer: SEO, responsive UI, deployment | [techcare.health](https://techcare.health/en/) |
+| **Chmala** | System for pharmacists, synced with Dawak | Backend engineer (OTP/JWT auth, trigram search, Dawak sync bridge) | [chmala.com](https://chmala.com/) |
+| **TechCare** | Django and Wagtail CMS health website | Full-stack developer: restructuring, AI meal analyzer (Gemini), frontend and SEO | [techcare.health](https://techcare.health/) |
 
 Case studies: [Alghommaria](../projects/alghommaria-school-platform/README.md) · [Dawak Platform](../projects/dawak-platform/README.md).
 

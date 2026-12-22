@@ -20,6 +20,17 @@ cv:
     summary:
     - '**AI Integration Engineer** who connects **LLMs** (**OpenAI**, **Anthropic**) and **AI agents** to real business systems with **Python** and **Django**. Builds an **MCP server** with a **human-in-the-loop** approval queue, an AI medicine-recognition pipeline feeding a ranked dispatch orchestrator, **WhatsApp Flows** automation, and a **Telegram** bot. Designs the guardrails first: permissions, approval, idempotency, and fallbacks. Directs **AI coding tools** to implement designs and reviews the output for logic and security errors.'
     experience:
+    - company: MOHAMMED TARFA LIMITED
+      position: Backend Engineer
+      start_date: 2025-09
+      end_date: 2026-10
+      summary: 'Products: [Dawak](https://dawakapp.com) (pharmacy and medicine search platform) and [Chmala](https://chmala.com) (system for pharmacists).'
+      highlights:
+      - Added **AI** medicine validation and specialty classification with a persistent cache.
+      - Built an intent-based **ads engine** with geo targeting, async billing via **Celery** and a WhatsApp chatbot for advertisers.
+      - 'Built medicine search and order distribution for a pharmacy discovery platform (**Django/DRF, Celery, Redis**): multi-medicine requests, sequential pharmacy dispatch and state-aware request propagation.'
+      - Integrated **WhatsApp Cloud API** (Meta templates, Flows, OTP) with **HMAC**-verified webhooks.
+      - Built an **HMAC**-secured sync bridge between Dawak and Chmala with **Celery** event sync, plus Google Maps working-hours sync.
     - company: Freelance / Contract Work
       position: Lead Backend & Platform Engineer
       start_date: 2023-03
@@ -32,6 +43,15 @@ cv:
       - Applied production-hardened patterns including **Circuit Breakers (Redis-backed)** and idempotent state transitions, so failing dependencies are isolated and retried operations are safe.
       - Architected high-availability **RESTful APIs** using **Python, Django, and DRF**, implementing advanced security layers (JWT, OAuth, RBAC, and PII encryption).
       - Deployed production systems using **Docker, Gunicorn, and Nginx** with a focus on Infrastructure-as-Code and fault-tolerant deployments.
+    - company: TechCare
+      position: Full-Stack Developer
+      start_date: 2025-01
+      end_date: 2025-02
+      summary: 'Health platform: [techcare.health](https://techcare.health/)'
+      highlights:
+      - Restructured an existing **Django/Wagtail** health platform for maintainability.
+      - 'Built an AI **meal analyzer API** (DRF, token auth): users upload a meal photo and an LLM (**Gemini**) returns ingredients, nutrition values and diabetes advice as structured JSON.'
+      - Improved the frontend and applied fixes from an **SEO** report; optimized the blog and the heart-age calculator.
     - company: Algommaryya School to Revive Science (Volunteer)
       position: Backend & AI Integration Developer
       start_date: 2026-07
@@ -51,20 +71,6 @@ cv:
       - Developed practical skills in **asynchronous task processing** using **Celery** and **Redis**.
       - Worked on real-world projects, applying best practices in **code organization**, **testing**, and **deployment**.
     projects:
-    - name: Dawak Platform
-      role: Backend Engineer
-      tech_stack: Python, Django, Celery, Redis, PostgreSQL, WebSockets, Twilio, Docker, AWS S3, n8n
-      summary: 'Lead Backend Engineer architecting a real-time pharmacy discovery SaaS serving production workloads,
-
-        transforming complex pharmaceutical search requirements into a scalable, AI-driven architecture.
-
-        '
-      highlights:
-      - Architected a real-time pharmacy discovery SaaS using **Django 6.0** and **PostgreSQL**, owning end-to-end multi-tenant design and production deployment.
-      - Engineered an AI-powered medicine recognition pipeline using **OpenAI & Anthropic SDKs**, driving an automated ranked dispatch orchestrator.
-      - Designed a multi-channel dispatch system via **WhatsApp Flows (Meta Cloud API)**, enforcing atomic claiming and idempotent transitions using **Redis**.
-      - Developed a high-precision ranking engine with **GPS-based filtering** and timezone-aware resets (**timezonefinder**) via atomic **PostgreSQL** counters.
-      - Established full-stack observability and resilience using **OpenTelemetry (Jaeger)**, **Prometheus**, and **Circuit Breakers** to trace requests, measure services and isolate failing dependencies.
     - name: Algommaryya School Platform (Volunteer)
       role: Backend Developer
       tech_stack: Python, Django, DRF, HTMX, Tailwind CSS, PostgreSQL, Redis, S3, Gunicorn, Docker, Nginx, Cloudflare, Coolify, MCP, Telegram Bot API (aiogram)
@@ -87,14 +93,16 @@ cv:
       - Implemented **multiprocessing**, reducing extraction time by over **60%**.
       - Extracted and stored **100,000+ business records** in a normalized database.
       - Optimized database inserts and ensured fault-tolerant execution.
-    - name: Leads Management System
-      role: Backend Developer
-      tech_stack: Django, Django REST Framework, PostgreSQL, Redis, Celery
+    - name: Leads Management System (Client Project)
+      role: Backend Engineer & System Architect
+      start_date: 2023-09
+      end_date: 2024-08
+      tech_stack: Django, DRF, PostgreSQL, Redis, Celery, Django Channels, JavaScript
       highlights:
-      - Built a scalable **B2B REST API** with authentication, payments, and lead workflows.
-      - Implemented **OTP authentication**, RBAC, and automated lead lifecycle management.
-      - Designed real-time lead allocation and notification systems.
-      - Optimized performance with **Redis caching** and background processing.
+      - Built a **leads marketplace API** where customers buy lead data filtered by field, sub-field, country and price, with lead export files.
+      - Implemented **OTP authentication** and separate customer and staff panels with role permissions.
+      - Built **real-time notifications** with **Django Channels** and **Celery**, and transactions with receipts embedded via caching.
+      - Connected frontend auth pages to the API with **JavaScript** and documented the API with **Swagger**.
     education:
     - institution: Al-Azhar University – Gaza
       area: Software Engineering
