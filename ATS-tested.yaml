@@ -109,18 +109,22 @@ cv:
 
       - name: "Leads Management System (Client Project)"
         role: "Backend Engineer & System Architect"
-        tech_stack: "Django, DRF, PostgreSQL, Redis, Celery"
+        start_date: 2023-09
+        end_date: 2024-08
+        tech_stack: "Django, DRF, PostgreSQL, Redis, Celery, Django Channels, JavaScript"
         highlights:
-          - "Built a scalable **B2B REST API** with **OTP authentication**, RBAC, and automated lead lifecycle management."
-          - "Optimized performance using **Redis caching** and real-time lead allocation notification systems."
-
+          - Built a **leads marketplace API** where customers buy lead data filtered by field, sub-field, country and price, with lead export files.
+          - Implemented **OTP authentication** and separate customer and staff panels with role permissions.
+          - Built **real-time notifications** with **Django Channels** and **Celery**, and transactions with receipts embedded via caching.
       - name: "Food Delivery Management System (Client Project)"
         role: "Backend Engineer & System Architect"
-        tech_stack: "Django, DRF, PostgreSQL, Redis, Celery"
+        start_date: 2023-03
+        end_date: 2026-01
+        tech_stack: "Django, DRF, PostgreSQL, Redis, Celery, Django Channels, Docker, Nginx, Prometheus, OpenTelemetry, Jaeger"
         highlights:
-          - "Architected high-performance APIs for orders and payments with multi-role **RBAC** and geo-based targeting."
-          - "Optimized **PostgreSQL** schemas and background workflows to handle high-concurrency order processing."
-
+          - 'Designed APIs for restaurants, customers and deliveries: menus, orders, working hours, wallets and financial transactions.'
+          - Implemented **SMS OTP** authentication and a payment-terminal service connected to the order flow.
+          - Built **chats and notifications** over **WebSockets (Django Channels)**, and a geo-targeted ads module (**GeoIP**).
     education:
       - institution: "Al-Azhar University – Gaza"
         area: "Software Engineering"

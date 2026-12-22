@@ -19,6 +19,7 @@
   <a href="https://khamsat.com/user/motasem_anwar">Khamsat</a> ·
   <a href="https://mostaql.com/u/Motasem2000">Mostaql</a> ·
   <a href="https://www.forlanso.com/ar/motasem-al-mobayyed">Forlanso</a> ·
+  <a href="https://www.fiverr.com/s/YLeq3vl">Fiverr</a> ·
   <a href="https://alghommaria.org/">Live: alghommaria.org</a>
 </p>
 
@@ -39,7 +40,7 @@
 | Backend Engineer | MOHAMMED TARFA LIMITED: [Dawak](https://dawakapp.com) and [Chmala](https://chmala.com) | Sep 2025 – Oct 2026 |
 | Backend & Mobile Developer (volunteer) | Algommaryya School | Jul 2026 – present |
 | Full-Stack Developer | [TechCare](https://techcare.health/) | Jan 2025 – Feb 2025 |
-| Lead Backend & Platform Engineer | Freelance / client projects (food delivery, B2B leads) | Mar 2023 – Jun 2026 |
+| Lead Backend & Platform Engineer | Freelance / client projects ([food delivery](https://github.com/Motasem20007204978/Food_Delivery_API), [leads marketplace](https://github.com/Motasem20007204978/Leading_MS_Project)) | Mar 2023 – Jun 2026 |
 
 Graduation project: Drug Store Management System, Al-Azhar University – Gaza (2023).
 
@@ -102,7 +103,7 @@ Role-focused versions, each with a PDF: [General](cvs/main/README.md) · [Backen
 - Email: motasemalmobayyed@gmail.com
 - LinkedIn: [motasem-mbyd](https://linkedin.com/in/motasem-mbyd)
 - GitHub: [Motasem20007204978](https://github.com/Motasem20007204978)
-- Freelance: [Khamsat](https://khamsat.com/user/motasem_anwar) · [Mostaql](https://mostaql.com/u/Motasem2000) · [Forlanso](https://www.forlanso.com/ar/motasem-al-mobayyed)
+- Freelance: [Khamsat](https://khamsat.com/user/motasem_anwar) · [Mostaql](https://mostaql.com/u/Motasem2000) · [Forlanso](https://www.forlanso.com/ar/motasem-al-mobayyed) · [Fiverr](https://www.fiverr.com/s/YLeq3vl)
 
 > Client projects are shown at architecture level only. No client data or credentials appear here.
 

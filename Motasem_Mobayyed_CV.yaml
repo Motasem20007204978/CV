@@ -197,23 +197,24 @@ cv:
 
       - name: "Leads Management System (Client Project)"
         role: "Backend Engineer & System Architect"
-        tech_stack: "Django, Django REST Framework, PostgreSQL, Redis, Celery"
+        start_date: 2023-09
+        end_date: 2024-08
+        tech_stack: "Django, DRF, PostgreSQL, Redis, Celery, Django Channels, JavaScript"
         highlights:
-          - Built a scalable **B2B REST API** with authentication, payments, and lead workflows.
-          - Implemented **OTP authentication**, RBAC, and automated lead lifecycle management.
-          - Designed real-time lead allocation and notification systems.
-          - Optimized performance with **Redis caching** and background processing.
-
+          - Built a **leads marketplace API** where customers buy lead data filtered by field, sub-field, country and price, with lead export files.
+          - Implemented **OTP authentication** and separate customer and staff panels with role permissions.
+          - Built **real-time notifications** with **Django Channels** and **Celery**, and transactions with receipts embedded via caching.
+          - Connected frontend auth pages to the API with **JavaScript** and documented the API with **Swagger**.
       - name: "Food Delivery Management System (Client Project)"
         role: "Backend Engineer & System Architect"
-        tech_stack: "Django, Django REST Framework, PostgreSQL, Redis, Celery"
+        start_date: 2023-03
+        end_date: 2026-01
+        tech_stack: "Django, DRF, PostgreSQL, Redis, Celery, Django Channels, Docker, Nginx, Prometheus, OpenTelemetry, Jaeger"
         highlights:
-          - Architected high-performance APIs for orders, payments, and restaurant management.
-          - Implemented multi-role **RBAC** and **OTP-based authentication**.
-          - Integrated online payments and geo-based targeting features.
-          - Designed asynchronous workflows and notification systems.
-          - Optimized PostgreSQL schemas and Redis caching for scalability.
-
+          - 'Designed APIs for restaurants, customers and deliveries: menus, orders, working hours, wallets and financial transactions.'
+          - Implemented **SMS OTP** authentication and a payment-terminal service connected to the order flow.
+          - Built **chats and notifications** over **WebSockets (Django Channels)**, and a geo-targeted ads module (**GeoIP**).
+          - Added **Docker** and **Nginx** production setup with **Prometheus** metrics and **OpenTelemetry/Jaeger** tracing; serves over ASGI (Granian).
     education:
       - institution: "Al-Azhar University – Gaza"
         area: "Software Engineering"
