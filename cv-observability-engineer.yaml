@@ -41,7 +41,7 @@ cv:
     - company: Freelance / Contract Work
       position: Backend Engineer & System Architect
       start_date: 2023-03
-      end_date: 2026-01
+      end_date: 2024-08
       summary: 'Client projects: a food delivery platform and a leads marketplace.'
       highlights:
       - 'Food Delivery API: production setup with **Docker** and **Nginx**, **Prometheus** metrics and **OpenTelemetry/Jaeger** tracing, served over ASGI (Granian).'
