@@ -20,6 +20,14 @@ cv:
     summary:
     - '**Backend engineer** who makes Django systems visible and diagnosable: **OpenTelemetry** tracing (**Jaeger**), **Prometheus**, **Grafana**, **Loki**, **circuit breakers**, and query-count tests. Finds the real cause by measuring and tracing across layers (application, **PostgreSQL**, **Nginx**, proxy, **Cloudflare**) and keeps an issue log with verified causes and fixes.'
     experience:
+    - company: Algommaryya School to Revive Science (Volunteer)
+      position: Backend & Platform Developer
+      start_date: 2026-07
+      end_date: present
+      summary: Sole developer of an Arabic/RTL school platform, taken from prototype to a live Docker/Nginx/Cloudflare/Coolify deployment.
+      highlights:
+      - Found slow queries and a lost download progress bar by measuring and tracing, then fixed each at its source.
+      - Specified a private Redis cache with database fallback, cutting homepage queries from **11 to 0** (measured on generated data).
     - company: MOHAMMED TARFA LIMITED
       position: Backend Engineer
       start_date: 2025-09
@@ -48,14 +56,6 @@ cv:
       - Restructured an existing **Django/Wagtail** health platform for maintainability.
       - 'Built an AI **meal analyzer API** (DRF, token auth): users upload a meal photo and an LLM (**Gemini**) returns ingredients, nutrition values and diabetes advice as structured JSON.'
       - Improved the frontend and applied fixes from an **SEO** report; optimized the blog and the heart-age calculator.
-    - company: Algommaryya School to Revive Science (Volunteer)
-      position: Backend & Platform Developer
-      start_date: 2026-07
-      end_date: present
-      summary: Sole developer of an Arabic/RTL school platform, taken from prototype to a live Docker/Nginx/Cloudflare/Coolify deployment.
-      highlights:
-      - Found slow queries and a lost download progress bar by measuring and tracing, then fixed each at its source.
-      - Specified a private Redis cache with database fallback, cutting homepage queries from **11 to 0** (measured on generated data).
     - company: MAF Palestinian Consultative Center
       position: Backend Development Training
       start_date: 2022-07

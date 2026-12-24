@@ -20,6 +20,14 @@ cv:
     summary:
     - '**Platform Engineer** who designs, deploys, and operates Django-based systems with **Docker**, **Nginx**, **Cloudflare**, and **Coolify**. Experienced with edge and caching behavior, **S3-compatible object storage**, rate limiting, database timeouts, and **observability** (**OpenTelemetry**, **Prometheus**, **Grafana**, **Loki**). Writes runbooks, backup procedures, and scaling plans, and traces production faults across layers to the real cause.'
     experience:
+    - company: Algommaryya School to Revive Science (Volunteer)
+      position: Backend & Platform Developer
+      start_date: 2026-07
+      end_date: present
+      summary: Sole developer of an Arabic/RTL school platform, taken from prototype to a live Docker/Nginx/Cloudflare/Coolify deployment.
+      highlights:
+      - Bound direct-upload tokens to the uploading user and shortened lifetimes to **10-minute** part URLs and a **1-hour** save token, limiting misuse of a shared or leaked token.
+      - Specified a private **Redis** cache with database fallback and chose homepage caching with write-triggered invalidation, cutting homepage queries from **11 to 0** and response time from **127 ms to 37 ms** (measured on generated data).
     - company: MOHAMMED TARFA LIMITED
       position: Backend Engineer
       start_date: 2025-09
@@ -50,14 +58,6 @@ cv:
       - Restructured an existing **Django/Wagtail** health platform for maintainability.
       - 'Built an AI **meal analyzer API** (DRF, token auth): users upload a meal photo and an LLM (**Gemini**) returns ingredients, nutrition values and diabetes advice as structured JSON.'
       - Improved the frontend and applied fixes from an **SEO** report; optimized the blog and the heart-age calculator.
-    - company: Algommaryya School to Revive Science (Volunteer)
-      position: Backend & Platform Developer
-      start_date: 2026-07
-      end_date: present
-      summary: Sole developer of an Arabic/RTL school platform, taken from prototype to a live Docker/Nginx/Cloudflare/Coolify deployment.
-      highlights:
-      - Bound direct-upload tokens to the uploading user and shortened lifetimes to **10-minute** part URLs and a **1-hour** save token, limiting misuse of a shared or leaked token.
-      - Specified a private **Redis** cache with database fallback and chose homepage caching with write-triggered invalidation, cutting homepage queries from **11 to 0** and response time from **127 ms to 37 ms** (measured on generated data).
     - company: MAF Palestinian Consultative Center
       position: Backend Development Training
       start_date: 2022-07

@@ -29,6 +29,19 @@ cv:
         delivered with **Docker**, **Nginx**, and **CI/CD**.
 
     experience:
+      - company: "Algommaryya School to Revive Science (Volunteer)"
+        position: "Backend & Mobile App Developer — Science Education Revival Initiative"
+        start_date: "2026-07"
+        end_date: "present"
+        summary: "Sole developer of an Arabic/RTL school platform, taken from prototype to a live Docker/Nginx/Cloudflare/Coolify deployment."
+        highlights:
+          - "Chose a **propose-then-approve** queue over direct writes with logging for AI agents' content suggestions through the **MCP server**, so no suggestion goes live without an admin's approval."
+          - "Specified a private **Redis** cache with database fallback and chose homepage caching with write-triggered invalidation, cutting homepage queries from **11 to 0** and response time from **127 ms to 37 ms** (measured on generated data)."
+          - "Bound direct-upload tokens to the uploading user and shortened lifetimes to **10-minute** part URLs and a **1-hour** save token, limiting misuse of a shared or leaked token."
+          - "Chose **optimistic concurrency** for the admin CMS so editors cannot silently overwrite each other: a stale save is refused by re-checking a **SHA-256** row fingerprint under a row lock, with no migration."
+          - "Planned and manually tested a **Telegram bot** (aiogram; in development, not released) that lets moderators upload photo albums from their phones, linking accounts by emailed code or admin approval and saving every album as a draft until an administrator publishes it."
+          - "Built two **Flet** Android apps: a Quran-center app that works offline and syncs **SQLite to PostgreSQL**, and a devotional app with server-published content."
+
       - company: MOHAMMED TARFA LIMITED
         position: Backend Engineer
         start_date: 2025-09
@@ -65,19 +78,6 @@ cv:
           - 'Built an AI **meal analyzer API** (DRF, token auth): users upload a meal photo and an LLM (**Gemini**) returns ingredients, nutrition values and diabetes advice as structured JSON.'
           - Improved the frontend and applied fixes from an **SEO** report; optimized the blog and the heart-age calculator.
           - Built a recipe scraper for Atyab Tabkha (**Selenium**, **BeautifulSoup**) with parallel extraction via **multiprocessing**, exporting recipes to structured **JSON**.
-      - company: "Algommaryya School to Revive Science (Volunteer)"
-        position: "Backend & Mobile App Developer — Science Education Revival Initiative"
-        start_date: "2026-07"
-        end_date: "present"
-        summary: "Sole developer of an Arabic/RTL school platform, taken from prototype to a live Docker/Nginx/Cloudflare/Coolify deployment."
-        highlights:
-          - "Chose a **propose-then-approve** queue over direct writes with logging for AI agents' content suggestions through the **MCP server**, so no suggestion goes live without an admin's approval."
-          - "Specified a private **Redis** cache with database fallback and chose homepage caching with write-triggered invalidation, cutting homepage queries from **11 to 0** and response time from **127 ms to 37 ms** (measured on generated data)."
-          - "Bound direct-upload tokens to the uploading user and shortened lifetimes to **10-minute** part URLs and a **1-hour** save token, limiting misuse of a shared or leaked token."
-          - "Chose **optimistic concurrency** for the admin CMS so editors cannot silently overwrite each other: a stale save is refused by re-checking a **SHA-256** row fingerprint under a row lock, with no migration."
-          - "Planned and manually tested a **Telegram bot** (aiogram; in development, not released) that lets moderators upload photo albums from their phones, linking accounts by emailed code or admin approval and saving every album as a draft until an administrator publishes it."
-          - "Built two **Flet** Android apps: a Quran-center app that works offline and syncs **SQLite to PostgreSQL**, and a devotional app with server-published content."
-
       - company: "MAF Palestinian Consultative Center"
         position: "Backend Development Training"
         start_date: "2022-07"
