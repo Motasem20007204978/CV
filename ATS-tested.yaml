@@ -99,7 +99,7 @@ cv:
         role: "Mobile Developer"
         tech_stack: "Python, Flet, Android, S3-compatible Object Storage, flet-geolocator, adhanpy, pytest"
         highlights:
-          - "Migrated from Kivy/KivyMD to **Flet** and made sections **content-driven** from versioned JSON on **object storage**; built offline prayer times from GPS or a searchable city list."
+          - "Built in **Flet** with sections **content-driven** from versioned JSON on **object storage**; built offline prayer times from GPS or a searchable city list."
           - "Designed optional and required in-app updates and hardened releases with content validation, APK signature checks, and **pytest** tests."
 
     education:

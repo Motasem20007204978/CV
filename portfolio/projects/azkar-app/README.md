@@ -10,7 +10,7 @@
 |---|---|
 | **Role** | Mobile developer |
 | **Source** | [azkar-ghommaryya on GitHub](https://github.com/Motasem20007204978/azkar-ghommaryya) (public, MIT) |
-| **Stack** | Python, Flet (Flutter-backed), Android, Hetzner Object Storage (S3), flet-geolocator, adhanpy, pytest; Kivy/KivyMD (legacy version) |
+| **Stack** | Python, Flet (Flutter-backed), Android, Hetzner Object Storage (S3), flet-geolocator, adhanpy, pytest |
 
 ## Content pipeline
 
@@ -32,7 +32,6 @@ flowchart LR
 
 ## Highlights
 
-- **Framework migration:** rewrote a Kivy/KivyMD prototype in **Flet** to fix Arabic RTL rendering and packaging problems.
 - **Content-driven UI:** menus and sections are built from versioned JSON on S3-compatible storage, so new content needs no app release.
 - **Offline prayer times** from GPS or a searchable city list, with typo-tolerant Arabic and English search, Android location-permission handling and a city list that updates without a new APK.
 - **Two-stage update system:** an optional update first, then a required one with a blocking screen. Upgrades are protected by migrating saved favorites, writing files atomically and recovering from damaged data files.
@@ -47,7 +46,6 @@ flowchart LR
 
 تطبيق أذكار وأوراد وحِكَم بعدّاد للذكر وحساب أوقات الصلاة دون إنترنت ومحتوى يُحدَّث عن بُعد.
 
-- إعادة كتابة التطبيق من Kivy/KivyMD إلى Flet لحل مشاكل عرض العربية (RTL) وتغليف أندرويد.
 - نقل المحتوى إلى JSON مُصدَّر من تخزين كائنات متوافق مع S3، لفصل تحديث المحتوى عن إصدارات التطبيق.
 - نظام تحديث على مرحلتين (اختياري ثم إلزامي) مع حماية المفضلة والبيانات التالفة.
 - سكربت نشر المحتوى وفحوصات للـ APK واختبارات pytest وقائمة تحقق للإصدار.
