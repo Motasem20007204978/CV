@@ -26,6 +26,16 @@ cv:
         Skilled in **database design**, **performance optimization**, and **Observability** (Prometheus, Grafana).
 
     experience:
+      - company: "Algommaryya School to Revive Science (Volunteer)"
+        position: "Backend & Mobile App Developer"
+        start_date: "2026-07"
+        end_date: "present"
+        highlights:
+          - "Sole developer of an Arabic (RTL) school platform using **Django, DRF, HTMX, and PostgreSQL**, deployed with **Docker, Nginx, Cloudflare, and Coolify**."
+          - "Built a **JWT-secured REST API** and an **MCP server** for AI agents with a human approval queue; improved performance with a **Redis** cache and **resumable direct-to-S3 uploads**."
+          - "Built a **Telegram bot** (aiogram) for uploading photo albums, with account linking by emailed code or admin approval and draft albums reviewed by an administrator before publishing."
+          - "Built two **Flet** Android apps: an offline-first one with **SQLite-to-PostgreSQL** sync, **DDD** architecture, and APK auto-update, and a devotional one with server-published content, location-based prayer times, and optional or required updates."
+
       - company: MOHAMMED TARFA LIMITED
         position: Backend Engineer
         start_date: 2025-09
@@ -40,18 +50,6 @@ cv:
           - Built an **HMAC**-secured sync bridge between Dawak and Chmala with **Celery** event sync, plus Google Maps working-hours sync.
           - 'Chmala: built **OTP/JWT** authentication flows and **PostgreSQL trigram search** with **GIN** indexes.'
           - "Set up the platform's infrastructure: **Docker Compose**, ASGI/**WebSockets**, **S3** storage, Flower, observability and CI hardening with offline tests, deployed on **Fly.io** and **Coolify**."
-      - company: "Freelance / Contract Work"
-        position: "Backend Engineer & System Architect"
-        start_date: "2023-03"
-        end_date: "2026-01"
-        summary: 'Client projects: a food delivery platform and a leads marketplace.'
-        highlights:
-          - 'Food Delivery API: designed APIs for restaurants, customers and deliveries (menus, orders, working hours, wallets and financial transactions) with **SMS OTP** authentication and a payment-terminal service.'
-          - 'Food Delivery API: built real-time chats and notifications over **WebSockets (Django Channels)**, background jobs with **Celery** and **Redis**, and a geo-targeted ads module (**GeoIP**).'
-          - 'Food Delivery API: production setup with **Docker** and **Nginx**, **Prometheus** metrics and **OpenTelemetry/Jaeger** tracing, served over ASGI (Granian).'
-          - 'Leads Marketplace API: customers buy lead data filtered by field, country and price, with export files, **OTP** authentication, and customer and staff panels with role permissions.'
-          - 'Leads Marketplace API: real-time notifications with **Django Channels** and **Celery**, transaction receipts cached for fast retrieval, and **Swagger** API docs.'
-          - Worked with remote clients to analyze requirements, estimate scope and agree delivery plans.
       - company: TechCare
         position: Full-Stack Developer
         start_date: 2025-01
@@ -61,16 +59,18 @@ cv:
           - Restructured an existing **Django/Wagtail** health platform for maintainability.
           - 'Built an AI **meal analyzer API** (DRF, token auth): users upload a meal photo and an LLM (**Gemini**) returns ingredients, nutrition values and diabetes advice as structured JSON.'
           - Improved the frontend and applied fixes from an **SEO** report; optimized the blog and the heart-age calculator.
-      - company: "Algommaryya School to Revive Science (Volunteer)"
-        position: "Backend & Mobile App Developer"
-        start_date: "2026-07"
-        end_date: "present"
+      - company: "Freelance / Contract Work"
+        position: "Backend Engineer & System Architect"
+        start_date: "2023-03"
+        end_date: "2024-08"
+        summary: 'Client projects: a food delivery platform and a leads marketplace.'
         highlights:
-          - "Sole developer of an Arabic (RTL) school platform using **Django, DRF, HTMX, and PostgreSQL**, deployed with **Docker, Nginx, Cloudflare, and Coolify**."
-          - "Built a **JWT-secured REST API** and an **MCP server** for AI agents with a human approval queue; improved performance with a **Redis** cache and **resumable direct-to-S3 uploads**."
-          - "Built a **Telegram bot** (aiogram) for uploading photo albums, with account linking by emailed code or admin approval and draft albums reviewed by an administrator before publishing."
-          - "Built two **Flet** Android apps: an offline-first one with **SQLite-to-PostgreSQL** sync, **DDD** architecture, and APK auto-update, and a devotional one with server-published content, location-based prayer times, and optional or required updates."
-
+          - 'Food Delivery API: designed APIs for restaurants, customers and deliveries (menus, orders, working hours, wallets and financial transactions) with **SMS OTP** authentication and a payment-terminal service.'
+          - 'Food Delivery API: built real-time chats and notifications over **WebSockets (Django Channels)**, background jobs with **Celery** and **Redis**, and a geo-targeted ads module (**GeoIP**).'
+          - 'Food Delivery API: production setup with **Docker** and **Nginx**, **Prometheus** metrics and **OpenTelemetry/Jaeger** tracing, served over ASGI (Granian).'
+          - 'Leads Marketplace API: customers buy lead data filtered by field, country and price, with export files, **OTP** authentication, and customer and staff panels with role permissions.'
+          - 'Leads Marketplace API: real-time notifications with **Django Channels** and **Celery**, transaction receipts cached for fast retrieval, and **Swagger** API docs.'
+          - Worked with remote clients to analyze requirements, estimate scope and agree delivery plans.
       - company: "MAF Palestinian Consultative Center"
         position: "Backend Development Training"
         start_date: "2022-07"

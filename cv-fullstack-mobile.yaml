@@ -20,6 +20,16 @@ cv:
     summary:
     - '**Full-Stack Developer** who ships web and Android products end to end with **Python**. Builds responsive **Arabic/RTL** web interfaces with **Django**, **HTMX**, **Tailwind CSS**, and **JavaScript**, and cross-platform **Android** apps with **Flet**, including offline-first apps with **SQLite-to-PostgreSQL** sync and in-app update pipelines. Backed by solid **REST API** and **PostgreSQL** skills, so the front end and the data layer are designed together.'
     experience:
+    - company: Algommaryya School to Revive Science (Volunteer)
+      position: Full-Stack & Mobile Developer
+      start_date: 2026-07
+      end_date: present
+      summary: Sole developer of an Arabic/RTL school platform, taken from prototype to a live Docker/Nginx/Cloudflare/Coolify deployment.
+      highlights:
+      - 'Built two **Flet** Android apps: a Quran-center app that works offline and syncs **SQLite to PostgreSQL**, and a devotional app with server-published content.'
+      - Chose a **propose-then-approve** queue over direct writes with logging for AI agents' content suggestions through the **MCP server**, so no suggestion goes live without an admin's approval.
+      - Built a **Telegram bot** (aiogram) that lets moderators upload photo albums from their phones, linking accounts by emailed code or admin approval and saving every album as a draft until an administrator publishes it.
+      - Bound direct-upload tokens to the uploading user and shortened lifetimes to **10-minute** part URLs and a **1-hour** save token, limiting misuse of a shared or leaked token.
     - company: MOHAMMED TARFA LIMITED
       position: Backend Engineer
       start_date: 2025-09
@@ -31,16 +41,6 @@ cv:
       - Built an intent-based **ads engine** with geo targeting, async billing via **Celery** and a WhatsApp chatbot for advertisers.
       - Added **AI** medicine validation and specialty classification with a persistent cache.
       - "Set up the platform's infrastructure: **Docker Compose**, ASGI/**WebSockets**, **S3** storage, Flower, observability and CI hardening with offline tests, deployed on **Fly.io** and **Coolify**."
-    - company: Freelance / Contract Work
-      position: Backend Engineer & System Architect
-      start_date: 2023-03
-      end_date: 2026-01
-      summary: 'Client projects: a food delivery platform and a leads marketplace.'
-      highlights:
-      - 'Food Delivery API: designed APIs for restaurants, customers and deliveries (menus, orders, working hours, wallets and financial transactions) with **SMS OTP** authentication and a payment-terminal service.'
-      - 'Leads Marketplace API: customers buy lead data filtered by field, country and price, with export files, **OTP** authentication, and customer and staff panels with role permissions.'
-      - 'Leads Marketplace API: real-time notifications with **Django Channels** and **Celery**, transaction receipts cached for fast retrieval, and **Swagger** API docs.'
-      - Worked with remote clients to analyze requirements, estimate scope and agree delivery plans.
     - company: TechCare
       position: Full-Stack Developer
       start_date: 2025-01
@@ -50,16 +50,16 @@ cv:
       - Restructured an existing **Django/Wagtail** health platform for maintainability.
       - 'Built an AI **meal analyzer API** (DRF, token auth): users upload a meal photo and an LLM (**Gemini**) returns ingredients, nutrition values and diabetes advice as structured JSON.'
       - Improved the frontend and applied fixes from an **SEO** report; optimized the blog and the heart-age calculator.
-    - company: Algommaryya School to Revive Science (Volunteer)
-      position: Full-Stack & Mobile Developer
-      start_date: 2026-07
-      end_date: present
-      summary: Sole developer of an Arabic/RTL school platform, taken from prototype to a live Docker/Nginx/Cloudflare/Coolify deployment.
+    - company: Freelance / Contract Work
+      position: Backend Engineer & System Architect
+      start_date: 2023-03
+      end_date: 2024-08
+      summary: 'Client projects: a food delivery platform and a leads marketplace.'
       highlights:
-      - 'Built two **Flet** Android apps: a Quran-center app that works offline and syncs **SQLite to PostgreSQL**, and a devotional app with server-published content.'
-      - Chose a **propose-then-approve** queue over direct writes with logging for AI agents' content suggestions through the **MCP server**, so no suggestion goes live without an admin's approval.
-      - Built a **Telegram bot** (aiogram) that lets moderators upload photo albums from their phones, linking accounts by emailed code or admin approval and saving every album as a draft until an administrator publishes it.
-      - Bound direct-upload tokens to the uploading user and shortened lifetimes to **10-minute** part URLs and a **1-hour** save token, limiting misuse of a shared or leaked token.
+      - 'Food Delivery API: designed APIs for restaurants, customers and deliveries (menus, orders, working hours, wallets and financial transactions) with **SMS OTP** authentication and a payment-terminal service.'
+      - 'Leads Marketplace API: customers buy lead data filtered by field, country and price, with export files, **OTP** authentication, and customer and staff panels with role permissions.'
+      - 'Leads Marketplace API: real-time notifications with **Django Channels** and **Celery**, transaction receipts cached for fast retrieval, and **Swagger** API docs.'
+      - Worked with remote clients to analyze requirements, estimate scope and agree delivery plans.
     - company: MAF Palestinian Consultative Center
       position: Backend Development Training
       start_date: 2022-07

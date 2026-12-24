@@ -20,6 +20,14 @@ cv:
     summary:
     - '**Platform Engineer** who designs, deploys, and operates Django-based systems with **Docker**, **Nginx**, **Cloudflare**, and **Coolify**. Experienced with edge and caching behavior, **S3-compatible object storage**, rate limiting, database timeouts, and **observability** (**OpenTelemetry**, **Prometheus**, **Grafana**, **Loki**). Writes runbooks, backup procedures, and scaling plans, and traces production faults across layers to the real cause.'
     experience:
+    - company: Algommaryya School to Revive Science (Volunteer)
+      position: Backend & Platform Developer
+      start_date: 2026-07
+      end_date: present
+      summary: Sole developer of an Arabic/RTL school platform, taken from prototype to a live Docker/Nginx/Cloudflare/Coolify deployment.
+      highlights:
+      - Bound direct-upload tokens to the uploading user and shortened lifetimes to **10-minute** part URLs and a **1-hour** save token, limiting misuse of a shared or leaked token.
+      - Specified a private **Redis** cache with database fallback and chose homepage caching with write-triggered invalidation, cutting homepage queries from **11 to 0** and response time from **127 ms to 37 ms** (measured on generated data).
     - company: MOHAMMED TARFA LIMITED
       position: Backend Engineer
       start_date: 2025-09
@@ -31,16 +39,6 @@ cv:
       - Integrated **WhatsApp Cloud API** (Meta templates, Flows, OTP) with **HMAC**-verified webhooks.
       - 'Built medicine search and order distribution for a pharmacy discovery platform (**Django/DRF, Celery, Redis**): multi-medicine requests, sequential pharmacy dispatch and state-aware request propagation.'
       - 'Chmala: built **OTP/JWT** authentication flows and **PostgreSQL trigram search** with **GIN** indexes.'
-    - company: Freelance / Contract Work
-      position: Backend Engineer & System Architect
-      start_date: 2023-03
-      end_date: 2026-01
-      summary: 'Client projects: a food delivery platform and a leads marketplace.'
-      highlights:
-      - 'Food Delivery API: production setup with **Docker** and **Nginx**, **Prometheus** metrics and **OpenTelemetry/Jaeger** tracing, served over ASGI (Granian).'
-      - 'Food Delivery API: built real-time chats and notifications over **WebSockets (Django Channels)**, background jobs with **Celery** and **Redis**, and a geo-targeted ads module (**GeoIP**).'
-      - 'Food Delivery API: designed APIs for restaurants, customers and deliveries (menus, orders, working hours, wallets and financial transactions) with **SMS OTP** authentication and a payment-terminal service.'
-      - Worked with remote clients to analyze requirements, estimate scope and agree delivery plans.
     - company: TechCare
       position: Full-Stack Developer
       start_date: 2025-01
@@ -50,14 +48,16 @@ cv:
       - Restructured an existing **Django/Wagtail** health platform for maintainability.
       - 'Built an AI **meal analyzer API** (DRF, token auth): users upload a meal photo and an LLM (**Gemini**) returns ingredients, nutrition values and diabetes advice as structured JSON.'
       - Improved the frontend and applied fixes from an **SEO** report; optimized the blog and the heart-age calculator.
-    - company: Algommaryya School to Revive Science (Volunteer)
-      position: Backend & Platform Developer
-      start_date: 2026-07
-      end_date: present
-      summary: Sole developer of an Arabic/RTL school platform, taken from prototype to a live Docker/Nginx/Cloudflare/Coolify deployment.
+    - company: Freelance / Contract Work
+      position: Backend Engineer & System Architect
+      start_date: 2023-03
+      end_date: 2024-08
+      summary: 'Client projects: a food delivery platform and a leads marketplace.'
       highlights:
-      - Bound direct-upload tokens to the uploading user and shortened lifetimes to **10-minute** part URLs and a **1-hour** save token, limiting misuse of a shared or leaked token.
-      - Specified a private **Redis** cache with database fallback and chose homepage caching with write-triggered invalidation, cutting homepage queries from **11 to 0** and response time from **127 ms to 37 ms** (measured on generated data).
+      - 'Food Delivery API: production setup with **Docker** and **Nginx**, **Prometheus** metrics and **OpenTelemetry/Jaeger** tracing, served over ASGI (Granian).'
+      - 'Food Delivery API: built real-time chats and notifications over **WebSockets (Django Channels)**, background jobs with **Celery** and **Redis**, and a geo-targeted ads module (**GeoIP**).'
+      - 'Food Delivery API: designed APIs for restaurants, customers and deliveries (menus, orders, working hours, wallets and financial transactions) with **SMS OTP** authentication and a payment-terminal service.'
+      - Worked with remote clients to analyze requirements, estimate scope and agree delivery plans.
     - company: MAF Palestinian Consultative Center
       position: Backend Development Training
       start_date: 2022-07
