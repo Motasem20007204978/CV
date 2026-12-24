@@ -31,14 +31,14 @@ cv:
       - 'Designed pharmacy **ranking and inactivation algorithms**: health scoring, tiering, specialty and distance ordering, and timezone-aware daily response caps.'
       - Built an **HMAC**-secured sync bridge between Dawak and Chmala with **Celery** event sync, plus Google Maps working-hours sync.
     - company: Freelance / Contract Work
-      position: Lead Backend & Platform Engineer
+      position: Backend Engineer & System Architect
       start_date: 2023-03
-      end_date: 2026-06
+      end_date: 2026-01
+      summary: 'Client projects: a food delivery platform and a leads marketplace.'
       highlights:
-      - Integrated advanced **observability pipelines** (OpenTelemetry, Prometheus, Grafana, Loki) for distributed tracing and proactive production diagnostics.
-      - Applied production-hardened patterns including **Circuit Breakers (Redis-backed)** and idempotent state transitions.
-      - Architected high-availability **RESTful APIs** using **Python, Django, and DRF**, implementing advanced security layers (JWT, OAuth, RBAC, and PII encryption).
-      - Deployed production systems using **Docker, Gunicorn, and Nginx** with a focus on Infrastructure-as-Code and fault-tolerant deployments.
+      - 'Food Delivery API: production setup with **Docker** and **Nginx**, **Prometheus** metrics and **OpenTelemetry/Jaeger** tracing, served over ASGI (Granian).'
+      - 'Food Delivery API: built real-time chats and notifications over **WebSockets (Django Channels)**, background jobs with **Celery** and **Redis**, and a geo-targeted ads module (**GeoIP**).'
+      - 'Food Delivery API: designed APIs for restaurants, customers and deliveries (menus, orders, working hours, wallets and financial transactions) with **SMS OTP** authentication and a payment-terminal service.'
     - company: TechCare
       position: Full-Stack Developer
       start_date: 2025-01

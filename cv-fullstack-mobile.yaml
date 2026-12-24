@@ -32,16 +32,14 @@ cv:
       - Added **AI** medicine validation and specialty classification with a persistent cache.
       - "Set up the platform's infrastructure: **Docker Compose**, ASGI/**WebSockets**, **S3** storage, Flower, observability and CI hardening with offline tests, deployed on **Fly.io** and **Coolify**."
     - company: Freelance / Contract Work
-      position: Lead Backend & Platform Engineer
+      position: Backend Engineer & System Architect
       start_date: 2023-03
-      end_date: 2026-06
+      end_date: 2026-01
+      summary: 'Client projects: a food delivery platform and a leads marketplace.'
       highlights:
-      - Architected high-availability **RESTful APIs** using **Python, Django, and DRF**, implementing advanced security layers (JWT, OAuth, RBAC, and PII encryption).
-      - Designed **asynchronous and event-driven workflows** using **Celery, Redis, and message queues** to handle high-concurrency production workloads.
-      - Optimized **PostgreSQL** schemas and query execution plans to reduce database latency.
-      - Conducted deep **Domain-Driven Design (DDD)** and data flow modeling, ensuring strict API contracts and decoupled service evolution.
-      - Established automated development standards using **Makefiles and Pre-commit hooks**, for consistent code quality and environments.
-      - Deployed production systems using **Docker, Gunicorn, and Nginx** with a focus on Infrastructure-as-Code and fault-tolerant deployments.
+      - 'Food Delivery API: designed APIs for restaurants, customers and deliveries (menus, orders, working hours, wallets and financial transactions) with **SMS OTP** authentication and a payment-terminal service.'
+      - 'Leads Marketplace API: customers buy lead data filtered by field, country and price, with export files, **OTP** authentication, and customer and staff panels with role permissions.'
+      - 'Leads Marketplace API: real-time notifications with **Django Channels** and **Celery**, transaction receipts cached for fast retrieval, and **Swagger** API docs.'
       - Worked with remote clients to analyze requirements, estimate scope and agree delivery plans.
     - company: TechCare
       position: Full-Stack Developer
@@ -135,16 +133,6 @@ cv:
       - Developed an **API-integrated frontend** using **HTML, CSS, JavaScript, and PyScript** for real-time interactions.
       - Enabled **real-time notifications** via **WebSockets**.
       - Deployed and documented services using **Docker**, **Gunicorn**, **Nginx**, and **Swagger UI**.
-    - name: Food Delivery Management System (Client Project)
-      role: Backend Engineer & System Architect
-      start_date: 2023-03
-      end_date: 2026-01
-      tech_stack: Django, DRF, PostgreSQL, Redis, Celery, Django Channels, Docker, Nginx, Prometheus, OpenTelemetry, Jaeger
-      highlights:
-      - 'Designed APIs for restaurants, customers and deliveries: menus, orders, working hours, wallets and financial transactions.'
-      - Implemented **SMS OTP** authentication and a payment-terminal service connected to the order flow.
-      - Built **chats and notifications** over **WebSockets (Django Channels)**, and a geo-targeted ads module (**GeoIP**).
-      - Added **Docker** and **Nginx** production setup with **Prometheus** metrics and **OpenTelemetry/Jaeger** tracing; serves over ASGI (Granian).
     education:
     - institution: Al-Azhar University – Gaza
       area: Software Engineering
