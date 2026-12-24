@@ -41,6 +41,15 @@ cv:
       - Built an intent-based **ads engine** with geo targeting, async billing via **Celery** and a WhatsApp chatbot for advertisers.
       - Added **AI** medicine validation and specialty classification with a persistent cache.
       - "Set up the platform's infrastructure: **Docker Compose**, ASGI/**WebSockets**, **S3** storage, Flower, observability and CI hardening with offline tests, deployed on **Fly.io** and **Coolify**."
+    - company: TechCare
+      position: Full-Stack Developer
+      start_date: 2025-01
+      end_date: 2025-02
+      summary: 'Health platform: [techcare.health](https://techcare.health/)'
+      highlights:
+      - Restructured an existing **Django/Wagtail** health platform for maintainability.
+      - 'Built an AI **meal analyzer API** (DRF, token auth): users upload a meal photo and an LLM (**Gemini**) returns ingredients, nutrition values and diabetes advice as structured JSON.'
+      - Improved the frontend and applied fixes from an **SEO** report; optimized the blog and the heart-age calculator.
     - company: Freelance / Contract Work
       position: Backend Engineer & System Architect
       start_date: 2023-03
@@ -51,15 +60,6 @@ cv:
       - 'Leads Marketplace API: customers buy lead data filtered by field, country and price, with export files, **OTP** authentication, and customer and staff panels with role permissions.'
       - 'Leads Marketplace API: real-time notifications with **Django Channels** and **Celery**, transaction receipts cached for fast retrieval, and **Swagger** API docs.'
       - Worked with remote clients to analyze requirements, estimate scope and agree delivery plans.
-    - company: TechCare
-      position: Full-Stack Developer
-      start_date: 2025-01
-      end_date: 2025-02
-      summary: 'Health platform: [techcare.health](https://techcare.health/)'
-      highlights:
-      - Restructured an existing **Django/Wagtail** health platform for maintainability.
-      - 'Built an AI **meal analyzer API** (DRF, token auth): users upload a meal photo and an LLM (**Gemini**) returns ingredients, nutrition values and diabetes advice as structured JSON.'
-      - Improved the frontend and applied fixes from an **SEO** report; optimized the blog and the heart-age calculator.
     - company: MAF Palestinian Consultative Center
       position: Backend Development Training
       start_date: 2022-07

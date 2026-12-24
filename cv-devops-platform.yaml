@@ -39,6 +39,15 @@ cv:
       - Integrated **WhatsApp Cloud API** (Meta templates, Flows, OTP) with **HMAC**-verified webhooks.
       - 'Built medicine search and order distribution for a pharmacy discovery platform (**Django/DRF, Celery, Redis**): multi-medicine requests, sequential pharmacy dispatch and state-aware request propagation.'
       - 'Chmala: built **OTP/JWT** authentication flows and **PostgreSQL trigram search** with **GIN** indexes.'
+    - company: TechCare
+      position: Full-Stack Developer
+      start_date: 2025-01
+      end_date: 2025-02
+      summary: 'Health platform: [techcare.health](https://techcare.health/)'
+      highlights:
+      - Restructured an existing **Django/Wagtail** health platform for maintainability.
+      - 'Built an AI **meal analyzer API** (DRF, token auth): users upload a meal photo and an LLM (**Gemini**) returns ingredients, nutrition values and diabetes advice as structured JSON.'
+      - Improved the frontend and applied fixes from an **SEO** report; optimized the blog and the heart-age calculator.
     - company: Freelance / Contract Work
       position: Backend Engineer & System Architect
       start_date: 2023-03
@@ -49,15 +58,6 @@ cv:
       - 'Food Delivery API: built real-time chats and notifications over **WebSockets (Django Channels)**, background jobs with **Celery** and **Redis**, and a geo-targeted ads module (**GeoIP**).'
       - 'Food Delivery API: designed APIs for restaurants, customers and deliveries (menus, orders, working hours, wallets and financial transactions) with **SMS OTP** authentication and a payment-terminal service.'
       - Worked with remote clients to analyze requirements, estimate scope and agree delivery plans.
-    - company: TechCare
-      position: Full-Stack Developer
-      start_date: 2025-01
-      end_date: 2025-02
-      summary: 'Health platform: [techcare.health](https://techcare.health/)'
-      highlights:
-      - Restructured an existing **Django/Wagtail** health platform for maintainability.
-      - 'Built an AI **meal analyzer API** (DRF, token auth): users upload a meal photo and an LLM (**Gemini**) returns ingredients, nutrition values and diabetes advice as structured JSON.'
-      - Improved the frontend and applied fixes from an **SEO** report; optimized the blog and the heart-age calculator.
     - company: MAF Palestinian Consultative Center
       position: Backend Development Training
       start_date: 2022-07
