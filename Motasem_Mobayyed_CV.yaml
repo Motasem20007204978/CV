@@ -44,22 +44,17 @@ cv:
           - 'Chmala: built **OTP/JWT** authentication flows and **PostgreSQL trigram search** with **GIN** indexes.'
           - "Set up the platform's infrastructure: **Docker Compose**, ASGI/**WebSockets**, **S3** storage, Flower, observability and CI hardening with offline tests, deployed on **Fly.io** and **Coolify**."
       - company: "Freelance / Contract Work"
-        position: "Lead Backend & Platform Engineer"
+        position: "Backend Engineer & System Architect"
         start_date: "2023-03"
-        end_date: "2026-06"
+        end_date: "2026-01"
+        summary: 'Client projects: a food delivery platform and a leads marketplace.'
         highlights:
-          - "Led **end-to-end system design** for backend platforms, transforming complex business requirements into scalable, maintainable **Clean Architectures**."
-          - "Conducted deep **Domain-Driven Design (DDD)** and data flow modeling, ensuring strict API contracts and decoupled service evolution."
-          - "Established automated development standards using **Makefiles and Pre-commit hooks**, for consistent code quality and environments."
-          - "Architected high-availability **RESTful APIs** using **Python, Django, and DRF**, implementing advanced security layers (JWT, OAuth, RBAC, and PII encryption)."
-          - "Designed **asynchronous and event-driven workflows** using **Celery, Redis, and message queues** to handle high-concurrency production workloads."
-          - "Built **real-time systems** (order orchestration and notifications) using **WebSockets (Django Channels)** and integrated **WhatsApp Flows** via Meta Cloud API."
-          - "Optimized **PostgreSQL** schemas and query execution plans to reduce database latency."
-          - "Integrated advanced **observability pipelines** (OpenTelemetry, Prometheus, Grafana, Loki) for distributed tracing and proactive production diagnostics."
-          - "Applied production-hardened patterns including **Circuit Breakers (Redis-backed)** and idempotent state transitions, so failing dependencies are isolated and retried operations are safe."
-          - "Deployed production systems using **Docker, Gunicorn, and Nginx** with a focus on Infrastructure-as-Code and fault-tolerant deployments."
-          - "Worked with remote clients to analyze requirements, estimate scope and agree delivery plans."
-
+          - 'Food Delivery API: designed APIs for restaurants, customers and deliveries (menus, orders, working hours, wallets and financial transactions) with **SMS OTP** authentication and a payment-terminal service.'
+          - 'Food Delivery API: built real-time chats and notifications over **WebSockets (Django Channels)**, background jobs with **Celery** and **Redis**, and a geo-targeted ads module (**GeoIP**).'
+          - 'Food Delivery API: production setup with **Docker** and **Nginx**, **Prometheus** metrics and **OpenTelemetry/Jaeger** tracing, served over ASGI (Granian).'
+          - 'Leads Marketplace API: customers buy lead data filtered by field, country and price, with export files, **OTP** authentication, and customer and staff panels with role permissions.'
+          - 'Leads Marketplace API: real-time notifications with **Django Channels** and **Celery**, transaction receipts cached for fast retrieval, and **Swagger** API docs.'
+          - Worked with remote clients to analyze requirements, estimate scope and agree delivery plans.
       - company: TechCare
         position: Full-Stack Developer
         start_date: 2025-01
@@ -69,6 +64,7 @@ cv:
           - Restructured an existing **Django/Wagtail** health platform for maintainability.
           - 'Built an AI **meal analyzer API** (DRF, token auth): users upload a meal photo and an LLM (**Gemini**) returns ingredients, nutrition values and diabetes advice as structured JSON.'
           - Improved the frontend and applied fixes from an **SEO** report; optimized the blog and the heart-age calculator.
+          - Built a recipe scraper for Atyab Tabkha (**Selenium**, **BeautifulSoup**) with parallel extraction via **multiprocessing**, exporting recipes to structured **JSON**.
       - company: "Algommaryya School to Revive Science (Volunteer)"
         position: "Backend & Mobile App Developer — Science Education Revival Initiative"
         start_date: "2026-07"
@@ -186,35 +182,6 @@ cv:
           - Extracted and stored **100,000+ business records** in a normalized database.
           - Optimized database inserts and ensured fault-tolerant execution.
 
-      - name: "Atyab Tabkha Recipe Scraper"
-        role: "Python Developer"
-        tech_stack: "Python, Selenium, BeautifulSoup, Multiprocessing"
-        highlights:
-          - Built a scalable scraping pipeline for dynamically rendered recipe content.
-          - Implemented parallel extraction using **multiprocessing** to improve throughput.
-          - Extracted and normalized recipe data into structured **JSON datasets**.
-          - Designed reusable architecture for extension to additional culinary platforms.
-
-      - name: "Leads Management System (Client Project)"
-        role: "Backend Engineer & System Architect"
-        start_date: 2023-09
-        end_date: 2024-08
-        tech_stack: "Django, DRF, PostgreSQL, Redis, Celery, Django Channels, JavaScript"
-        highlights:
-          - Built a **leads marketplace API** where customers buy lead data filtered by field, sub-field, country and price, with lead export files.
-          - Implemented **OTP authentication** and separate customer and staff panels with role permissions.
-          - Built **real-time notifications** with **Django Channels** and **Celery**, and transactions with receipts embedded via caching.
-          - Connected frontend auth pages to the API with **JavaScript** and documented the API with **Swagger**.
-      - name: "Food Delivery Management System (Client Project)"
-        role: "Backend Engineer & System Architect"
-        start_date: 2023-03
-        end_date: 2026-01
-        tech_stack: "Django, DRF, PostgreSQL, Redis, Celery, Django Channels, Docker, Nginx, Prometheus, OpenTelemetry, Jaeger"
-        highlights:
-          - 'Designed APIs for restaurants, customers and deliveries: menus, orders, working hours, wallets and financial transactions.'
-          - Implemented **SMS OTP** authentication and a payment-terminal service connected to the order flow.
-          - Built **chats and notifications** over **WebSockets (Django Channels)**, and a geo-targeted ads module (**GeoIP**).
-          - Added **Docker** and **Nginx** production setup with **Prometheus** metrics and **OpenTelemetry/Jaeger** tracing; serves over ASGI (Granian).
     education:
       - institution: "Al-Azhar University – Gaza"
         area: "Software Engineering"

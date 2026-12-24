@@ -32,15 +32,14 @@ cv:
       - 'Built medicine search and order distribution for a pharmacy discovery platform (**Django/DRF, Celery, Redis**): multi-medicine requests, sequential pharmacy dispatch and state-aware request propagation.'
       - 'Chmala: built **OTP/JWT** authentication flows and **PostgreSQL trigram search** with **GIN** indexes.'
     - company: Freelance / Contract Work
-      position: Lead Backend & Platform Engineer
+      position: Backend Engineer & System Architect
       start_date: 2023-03
-      end_date: 2026-06
+      end_date: 2026-01
+      summary: 'Client projects: a food delivery platform and a leads marketplace.'
       highlights:
-      - Deployed production systems using **Docker, Gunicorn, and Nginx** with a focus on Infrastructure-as-Code and fault-tolerant deployments.
-      - Integrated advanced **observability pipelines** (OpenTelemetry, Prometheus, Grafana, Loki) for distributed tracing and proactive production diagnostics.
-      - Applied production-hardened patterns including **Circuit Breakers (Redis-backed)** and idempotent state transitions, so failing dependencies are isolated and retried operations are safe.
-      - Established automated development standards using **Makefiles and Pre-commit hooks**, for consistent code quality and environments.
-      - Designed **asynchronous and event-driven workflows** using **Celery, Redis, and message queues** to handle high-concurrency production workloads.
+      - 'Food Delivery API: production setup with **Docker** and **Nginx**, **Prometheus** metrics and **OpenTelemetry/Jaeger** tracing, served over ASGI (Granian).'
+      - 'Food Delivery API: built real-time chats and notifications over **WebSockets (Django Channels)**, background jobs with **Celery** and **Redis**, and a geo-targeted ads module (**GeoIP**).'
+      - 'Food Delivery API: designed APIs for restaurants, customers and deliveries (menus, orders, working hours, wallets and financial transactions) with **SMS OTP** authentication and a payment-terminal service.'
       - Worked with remote clients to analyze requirements, estimate scope and agree delivery plans.
     - company: TechCare
       position: Full-Stack Developer

@@ -28,7 +28,7 @@ flowchart LR
 | Project | Stack | Outcome |
 |---|---|---|
 | **Maroof business data scraping** | Python, SQLite, multiprocessing | **100,000+ business records** from public APIs into a normalized database; multiprocessing cut extraction time by **over 60%**; optimized inserts and fault-tolerant runs |
-| **Atyab Tabkha recipe scraper** | Python, Selenium, BeautifulSoup, multiprocessing | Parallel extraction of dynamically rendered recipes into structured **JSON datasets**, with a reusable design for other culinary sites |
+| **Atyab Tabkha recipe scraper** *(TechCare work, 2025)* | Python, Selenium, BeautifulSoup, multiprocessing | Parallel extraction of dynamically rendered recipes into structured **JSON** |
 | **Manga scraping automation** | Python, Selenium, PIL, regex | Automated extraction and conversion of large image sets into **PDF files**, with regex-sanitized naming, structured storage, error handling and logging |
 
 <!-- Add a terminal screenshot of a run and a sample of the output to images/ and link them here -->

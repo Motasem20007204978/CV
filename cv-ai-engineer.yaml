@@ -32,17 +32,15 @@ cv:
       - Integrated **WhatsApp Cloud API** (Meta templates, Flows, OTP) with **HMAC**-verified webhooks.
       - Built an **HMAC**-secured sync bridge between Dawak and Chmala with **Celery** event sync, plus Google Maps working-hours sync.
     - company: Freelance / Contract Work
-      position: Lead Backend & Platform Engineer
+      position: Backend Engineer & System Architect
       start_date: 2023-03
-      end_date: 2026-06
+      end_date: 2026-01
+      summary: 'Client projects: a food delivery platform and a leads marketplace.'
       highlights:
-      - Engineered **AI-Agentic workflows** using **PydanticAI** and **CrewAI**, integrating LLM-driven reasoning for automated decision-making.
-      - Designed **asynchronous and event-driven workflows** using **Celery, Redis, and message queues** to handle high-concurrency production workloads.
-      - Built **real-time systems** (order orchestration and notifications) using **WebSockets (Django Channels)** and integrated **WhatsApp Flows** via Meta Cloud API.
-      - Optimized **PostgreSQL** schemas and query execution plans to reduce database latency.
-      - Applied production-hardened patterns including **Circuit Breakers (Redis-backed)** and idempotent state transitions, so failing dependencies are isolated and retried operations are safe.
-      - Architected high-availability **RESTful APIs** using **Python, Django, and DRF**, implementing advanced security layers (JWT, OAuth, RBAC, and PII encryption).
-      - Deployed production systems using **Docker, Gunicorn, and Nginx** with a focus on Infrastructure-as-Code and fault-tolerant deployments.
+      - 'Food Delivery API: designed APIs for restaurants, customers and deliveries (menus, orders, working hours, wallets and financial transactions) with **SMS OTP** authentication and a payment-terminal service.'
+      - 'Leads Marketplace API: customers buy lead data filtered by field, country and price, with export files, **OTP** authentication, and customer and staff panels with role permissions.'
+      - 'Food Delivery API: built real-time chats and notifications over **WebSockets (Django Channels)**, background jobs with **Celery** and **Redis**, and a geo-targeted ads module (**GeoIP**).'
+      - Worked with remote clients to analyze requirements, estimate scope and agree delivery plans.
     - company: TechCare
       position: Full-Stack Developer
       start_date: 2025-01
@@ -93,16 +91,6 @@ cv:
       - Implemented **multiprocessing**, reducing extraction time by over **60%**.
       - Extracted and stored **100,000+ business records** in a normalized database.
       - Optimized database inserts and ensured fault-tolerant execution.
-    - name: Leads Management System (Client Project)
-      role: Backend Engineer & System Architect
-      start_date: 2023-09
-      end_date: 2024-08
-      tech_stack: Django, DRF, PostgreSQL, Redis, Celery, Django Channels, JavaScript
-      highlights:
-      - Built a **leads marketplace API** where customers buy lead data filtered by field, sub-field, country and price, with lead export files.
-      - Implemented **OTP authentication** and separate customer and staff panels with role permissions.
-      - Built **real-time notifications** with **Django Channels** and **Celery**, and transactions with receipts embedded via caching.
-      - Connected frontend auth pages to the API with **JavaScript** and documented the API with **Swagger**.
     education:
     - institution: Al-Azhar University – Gaza
       area: Software Engineering
