@@ -26,7 +26,7 @@ cv:
         caching, concurrency, search, and security. Chooses the architecture, defines the rules and data model, and directs
         **AI coding tools** to implement them, then reviews the results for logic errors, security gaps, and business-rule mistakes.
         Stack-flexible, with production work in **Python**, **Django**, **PostgreSQL**, **Redis**, **Flet**, **aiogram**, and **Flutter** (an offline-first Android app built with AI-directed development, in progress),
-        including a framework migration from Kivy to Flet, delivered with **Docker**, **Nginx**, and **CI/CD**.
+        delivered with **Docker**, **Nginx**, and **CI/CD**.
 
     experience:
       - company: MOHAMMED TARFA LIMITED
@@ -76,7 +76,7 @@ cv:
           - "Bound direct-upload tokens to the uploading user and shortened lifetimes to **10-minute** part URLs and a **1-hour** save token, limiting misuse of a shared or leaked token."
           - "Chose **optimistic concurrency** for the admin CMS so editors cannot silently overwrite each other: a stale save is refused by re-checking a **SHA-256** row fingerprint under a row lock, with no migration."
           - "Planned and manually tested a **Telegram bot** (aiogram; in development, not released) that lets moderators upload photo albums from their phones, linking accounts by emailed code or admin approval and saving every album as a draft until an administrator publishes it."
-          - "Built two **Flet** Android apps: a Quran-center app that works offline and syncs **SQLite to PostgreSQL**, and a devotional app moved off Kivy/KivyMD to fix Arabic RTL, with server-published content."
+          - "Built two **Flet** Android apps: a Quran-center app that works offline and syncs **SQLite to PostgreSQL**, and a devotional app with server-published content."
 
       - company: "MAF Palestinian Consultative Center"
         position: "Backend Development Training"
@@ -142,12 +142,12 @@ cv:
 
       - name: "Azkar Devotional App"
         role: "Mobile Developer"
-        tech_stack: "Python, Flet (Flutter-backed), Android, Hetzner Object Storage (S3), flet-geolocator, adhanpy, pytest, Kivy/KivyMD (legacy)"
+        tech_stack: "Python, Flet (Flutter-backed), Android, Hetzner Object Storage (S3), flet-geolocator, adhanpy, pytest"
         summary: |
           Islamic devotional-text mobile app delivering daily azkar, awrad, and hikam with tap-to-count
           dhikr tracking, offline location-based prayer times, and remotely-published content.
         highlights:
-          - "Rewrote a Kivy/KivyMD prototype in **Flet** to fix Arabic RTL and packaging problems, then made menus and sections **content-driven** from versioned JSON on **S3-compatible storage**, so new content needs no app release."
+          - "Built in **Flet**, with menus and sections **content-driven** from versioned JSON on **S3-compatible storage**, so new content needs no app release."
           - "Built offline **prayer times** from GPS or a searchable city list, with typo-tolerant Arabic/English search, Android location-permission handling, and a city list that updates without a new APK."
           - "Designed a two-stage update system (optional, then required with a blocking screen) and protected upgrades by migrating saved favorites, using atomic writes, and recovering from damaged data files."
           - "Hardened releases with a content publish script that validates versions before upload, APK checks that reject leaked files and debug signatures, **pytest** tests, and a written release checklist."

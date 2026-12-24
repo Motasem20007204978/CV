@@ -56,7 +56,7 @@ cv:
       end_date: present
       summary: Sole developer of an Arabic/RTL school platform, taken from prototype to a live Docker/Nginx/Cloudflare/Coolify deployment.
       highlights:
-      - 'Built two **Flet** Android apps: a Quran-center app that works offline and syncs **SQLite to PostgreSQL**, and a devotional app moved off Kivy/KivyMD to fix Arabic RTL, with server-published content.'
+      - 'Built two **Flet** Android apps: a Quran-center app that works offline and syncs **SQLite to PostgreSQL**, and a devotional app with server-published content.'
       - Chose a **propose-then-approve** queue over direct writes with logging for AI agents' content suggestions through the **MCP server**, so no suggestion goes live without an admin's approval.
       - Built a **Telegram bot** (aiogram) that lets moderators upload photo albums from their phones, linking accounts by emailed code or admin approval and saving every album as a draft until an administrator publishes it.
       - Bound direct-upload tokens to the uploading user and shortened lifetimes to **10-minute** part URLs and a **1-hour** save token, limiting misuse of a shared or leaked token.
@@ -99,14 +99,14 @@ cv:
       - 'Shipped a full Android distribution pipeline: bytecode precompilation, asset resizing, a remote-config credential flow, and an in-app auto-updater that stages APKs to Downloads and invokes the Android installer directly.'
     - name: Azkar Devotional App
       role: Mobile Developer
-      tech_stack: Python, Flet (Flutter-backed), Android, Hetzner Object Storage (S3), flet-geolocator, adhanpy, pytest, Kivy/KivyMD (legacy)
+      tech_stack: Python, Flet (Flutter-backed), Android, Hetzner Object Storage (S3), flet-geolocator, adhanpy, pytest
       summary: 'Islamic devotional-text mobile app delivering daily azkar, awrad, and hikam with tap-to-count
 
         dhikr tracking, offline location-based prayer times, and remotely-published content.
 
         '
       highlights:
-      - Rewrote a Kivy/KivyMD prototype in **Flet** to fix Arabic RTL and packaging problems, then made menus and sections **content-driven** from versioned JSON on **S3-compatible storage**, so new content needs no app release.
+      - Built in **Flet**, with menus and sections **content-driven** from versioned JSON on **S3-compatible storage**, so new content needs no app release.
       - Built offline **prayer times** from GPS or a searchable city list, with typo-tolerant Arabic/English search, Android location-permission handling, and a city list that updates without a new APK.
       - Designed a two-stage update system (optional, then required with a blocking screen) and protected upgrades by migrating saved favorites, using atomic writes, and recovering from damaged data files.
       - Hardened releases with a content publish script that validates versions before upload, APK checks that reject leaked files and debug signatures, **pytest** tests, and a written release checklist.
