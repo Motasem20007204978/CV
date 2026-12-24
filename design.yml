@@ -4,25 +4,25 @@ design:
 
   page:
     size: us-letter
-    top_margin: 0.7in
-    bottom_margin: 0.7in
-    left_margin: 0.7in
-    right_margin: 0.7in
+    top_margin: 0.55in
+    bottom_margin: 0.55in
+    left_margin: 0.6in
+    right_margin: 0.6in
     show_footer: true
     show_top_note: true
 
   colors:
-    body: rgb(33, 37, 41)
-    name: rgb(0, 51, 102)
-    headline: rgb(0, 51, 102)
-    connections: rgb(0, 51, 102)
-    section_titles: rgb(0, 51, 102)
-    links: rgb(0, 102, 204)
+    body: rgb(30, 36, 33)
+    name: rgb(11, 82, 58)
+    headline: rgb(60, 74, 67)
+    connections: rgb(60, 74, 67)
+    section_titles: rgb(11, 82, 58)
+    links: rgb(16, 122, 84)
     footer: rgb(102, 102, 102)
     top_note: rgb(102, 102, 102)
 
   typography:
-    line_spacing: 0.6em
+    line_spacing: 0.55em
     alignment: justified
     date_and_location_column_alignment: right
     font_family:
@@ -33,10 +33,10 @@ design:
       section_titles: Source Sans 3
     font_size:
       body: 10pt
-      name: 30pt
+      name: 28pt
       headline: 10pt
       connections: 10pt
-      section_titles: 1.4em
+      section_titles: 1.3em
     small_caps:
       name: false
       headline: false
@@ -58,30 +58,30 @@ design:
     photo_position: left
     photo_space_left: 0.4cm
     photo_space_right: 0.4cm
-    space_below_name: 0.7cm
-    space_below_headline: 0.7cm
-    space_below_connections: 0.7cm
+    space_below_name: 0.45cm
+    space_below_headline: 0.45cm
+    space_below_connections: 0.5cm
     connections:
       phone_number_format: national
       hyperlink: true
       show_icons: true
       display_urls_instead_of_usernames: false
-      separator: '|'
-      space_between_connections: 0.5cm
+      separator: '·'
+      space_between_connections: 0.4cm
 
   section_titles:
-    type: with_partial_line
+    type: with_full_line
     line_thickness: 0.5pt
-    space_above: 0.5cm
-    space_below: 0.3cm
+    space_above: 0.4cm
+    space_below: 0.25cm
 
   sections:
     # allow_page_break: false
-    space_between_regular_entries: 1.2em
+    space_between_regular_entries: 0.9em
     space_between_text_based_entries: 0.3em
 
   entries:
-    date_and_location_width: 4.5cm
+    date_and_location_width: 3.4cm
     side_space: 0.3cm
     space_between_columns: 0.2cm
     # allow_page_break: false
@@ -94,7 +94,7 @@ design:
       nested_bullet: "◦"
       space_left: 0.3cm
       space_above: 0.1cm
-      space_between_items: 0.1cm
+      space_between_items: 0.06cm
       space_between_bullet_and_text: 0.6em
 
 
