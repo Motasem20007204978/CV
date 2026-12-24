@@ -69,6 +69,7 @@ cv:
           - Restructured an existing **Django/Wagtail** health platform for maintainability.
           - 'Built an AI **meal analyzer API** (DRF, token auth): users upload a meal photo and an LLM (**Gemini**) returns ingredients, nutrition values and diabetes advice as structured JSON.'
           - Improved the frontend and applied fixes from an **SEO** report; optimized the blog and the heart-age calculator.
+          - Built a recipe scraper for Atyab Tabkha (**Selenium**, **BeautifulSoup**) with parallel extraction via **multiprocessing**, exporting recipes to structured **JSON**.
       - company: "Algommaryya School to Revive Science (Volunteer)"
         position: "Backend & Mobile App Developer — Science Education Revival Initiative"
         start_date: "2026-07"
@@ -185,15 +186,6 @@ cv:
           - Implemented **multiprocessing**, reducing extraction time by over **60%**.
           - Extracted and stored **100,000+ business records** in a normalized database.
           - Optimized database inserts and ensured fault-tolerant execution.
-
-      - name: "Atyab Tabkha Recipe Scraper"
-        role: "Python Developer"
-        tech_stack: "Python, Selenium, BeautifulSoup, Multiprocessing"
-        highlights:
-          - Built a scalable scraping pipeline for dynamically rendered recipe content.
-          - Implemented parallel extraction using **multiprocessing** to improve throughput.
-          - Extracted and normalized recipe data into structured **JSON datasets**.
-          - Designed reusable architecture for extension to additional culinary platforms.
 
       - name: "Leads Management System (Client Project)"
         role: "Backend Engineer & System Architect"
