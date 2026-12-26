@@ -72,14 +72,10 @@ cv:
         position: "Backend Engineer"
         start_date: "2023-03"
         end_date: "2024-08"
-        summary: 'Client projects: a food delivery platform and a leads marketplace.'
+        summary: 'Built two client backends from scratch: a leads marketplace and a food delivery platform (see Projects).'
         highlights:
-          - 'Food Delivery API: designed APIs for restaurants, customers and deliveries (menus, orders, working hours, wallets and financial transactions) with **SMS OTP** authentication and a payment-terminal service.'
-          - 'Food Delivery API: built real-time chats and notifications over **WebSockets (Django Channels)**, background jobs with **Celery** and **Redis**, and a geo-targeted ads module (**GeoIP**).'
-          - 'Food Delivery API: production setup with **Docker** and **Nginx**, **Prometheus** metrics and **OpenTelemetry/Jaeger** tracing, served over ASGI (Granian).'
-          - 'Leads Marketplace API: customers buy lead data filtered by field, country and price, with export files, **OTP** authentication, and customer and staff panels with role permissions.'
-          - 'Leads Marketplace API: real-time notifications with **Django Channels** and **Celery**, transaction receipts cached for fast retrieval, and **Swagger** API docs.'
           - Worked with remote clients to analyze requirements, estimate scope and agree delivery plans.
+          - Owned each backend end to end, from data model and API design to background jobs, real-time features and deployment.
       - company: "MAF Palestinian Consultative Center"
         position: "Backend Development Training"
         start_date: "2022-07"
@@ -91,6 +87,29 @@ cv:
           - Worked on real-world projects, applying best practices in **code organization**, **testing**, and **deployment**.
 
     projects:
+      - name: "Leads Marketplace API (Freelance Client, 2023–2024)"
+        role: "Backend Engineer"
+        tech_stack: "Django, DRF, PostgreSQL, Redis, Celery (priority queues), Django Channels, GeoIP2, phonenumbers, drf-spectacular"
+        summary: |
+          Marketplace where customers buy lead data filtered by field, country and price, built from scratch for a client.
+        highlights:
+          - "Built **automatic lead distribution** that rotates matching leads across auto-purchasing customers in **round-robin** order (least recently served first), respecting each customer's balance and **daily cap** and preventing double sales."
+          - "Built automated **lead quality checks** in **Celery**: 24-hour duplicate detection, email deliverability, phone validation, **VPN IP** detection, and matching the IP country to the phone's country; clean leads publish automatically, others get staff notes."
+          - "Implemented **per-customer pricing** (country/subfield price × customer rate) with balance deductions, **refunds on returned leads**, and transaction records."
+          - "Split background work into **high, medium and low priority Celery queues**, so validation and sales run ahead of backups and exports."
+          - "Added real-time notifications with **Django Channels**, OTP authentication, CSV exports, and customer and staff panels with role permissions."
+
+      - name: "Food Delivery API (Freelance Client, 2023–2024)"
+        role: "Backend Engineer"
+        tech_stack: "Django, DRF, PostgreSQL, Redis, Celery, Django Channels, Granian (ASGI), Docker, Nginx, Prometheus, Jaeger, Grafana, Loki"
+        summary: |
+          Backend for restaurants, customers and delivery drivers, built from scratch for a client.
+        highlights:
+          - "Designed APIs for menus, orders, working hours, **wallets** and financial transactions, with **SMS OTP** authentication and a payment-terminal service."
+          - "Modeled order pricing with app, delivery and government commissions and card-network fees (**Visa, Mastercard, mada**), plus invoices and missing-item reports."
+          - "Built real-time chats and notifications over **WebSockets (Django Channels)**, background jobs with **Celery** and **Redis**, and a geo-targeted ads module (**GeoIP**)."
+          - "Later (2026) added an observability stack: **Prometheus** metrics with **Alertmanager** rules (service down, error rate, payment failures, latency, Celery backlog, error budget), **OpenTelemetry/Jaeger** tracing, and **Loki** logs in **Grafana**."
+
       - name: "Social Media Platform API"
         role: "Lead Backend Developer"
         tech_stack: "Django, Django REST Framework, Redis, Celery, Docker, Gunicorn, Nginx, Prometheus"
