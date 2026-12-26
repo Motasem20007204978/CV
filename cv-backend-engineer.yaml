@@ -44,7 +44,8 @@ cv:
       - Added **AI** medicine validation and specialty classification with a persistent cache.
       - Built an **HMAC**-secured sync bridge between Dawak and Chmala with **Celery** event sync, plus Google Maps working-hours sync.
       - 'Chmala: built **OTP/JWT** authentication flows and **PostgreSQL trigram search** with **GIN** indexes.'
-      - "Set up the platform's infrastructure: **Docker Compose**, ASGI/**WebSockets**, **S3** storage, Flower, observability and CI hardening with offline tests, deployed on **Fly.io** and **Coolify**."
+      - "Set up the platform's infrastructure: **Docker Compose**, ASGI/**WebSockets**, **S3** storage, Flower and CI hardening with offline tests, deployed on **Fly.io** and **Coolify**."
+      - "Set up the platform's observability myself: **OpenTelemetry** tracing (**Jaeger**), **Prometheus** metrics, and **Grafana** dashboards and alert rules, then used traces and logs to find the root cause of failed requests and broken dispatch workflows."
     - company: TechCare
       position: Full-Stack Developer
       start_date: 2025-01
@@ -55,15 +56,17 @@ cv:
       - 'Built an AI **meal analyzer API** (DRF, token auth): users upload a meal photo and an LLM (**Gemini**) returns ingredients, nutrition values and diabetes advice as structured JSON.'
       - Improved the frontend and applied fixes from an **SEO** report; optimized the blog and the heart-age calculator.
     - company: Freelance / Contract Work
-      position: Backend Engineer & System Architect
+      position: Backend Engineer
       start_date: 2023-03
       end_date: 2024-08
       summary: 'Client projects: a food delivery platform and a leads marketplace.'
       highlights:
       - 'Food Delivery API: designed APIs for restaurants, customers and deliveries (menus, orders, working hours, wallets and financial transactions) with **SMS OTP** authentication and a payment-terminal service.'
       - 'Food Delivery API: built real-time chats and notifications over **WebSockets (Django Channels)**, background jobs with **Celery** and **Redis**, and a geo-targeted ads module (**GeoIP**).'
-      - 'Food Delivery API: production setup with **Docker** and **Nginx**, **Prometheus** metrics and **OpenTelemetry/Jaeger** tracing, served over ASGI (Granian).'
+      - 'Food Delivery API: production setup with **Docker** and **Nginx**, served over ASGI (Granian); later (2026), as my own improvement, added **Prometheus** metrics with **Alertmanager** rules, **OpenTelemetry/Jaeger** tracing and **Loki** logs, and tested the stack on a server.'
       - 'Leads Marketplace API: customers buy lead data filtered by field, country and price, with export files, **OTP** authentication, and customer and staff panels with role permissions.'
+      - 'Leads Marketplace API: built automatic **round-robin** lead distribution (least recently served customer first) that respects each customer''s balance and **daily cap** and prevents double sales.'
+      - 'Leads Marketplace API: automated **lead quality checks** in prioritized **Celery** queues: 24-hour duplicate detection, email and phone validation, **VPN IP** detection and IP-to-phone country matching, with per-customer pricing and refunds on returned leads.'
       - 'Leads Marketplace API: real-time notifications with **Django Channels** and **Celery**, transaction receipts cached for fast retrieval, and **Swagger** API docs.'
       - Worked with remote clients to analyze requirements, estimate scope and agree delivery plans.
     - company: MAF Palestinian Consultative Center
