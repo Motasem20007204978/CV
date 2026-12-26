@@ -36,7 +36,8 @@ cv:
       highlights:
       - 'Built medicine search and order distribution for a pharmacy discovery platform (**Django/DRF, Celery, Redis**): multi-medicine requests, sequential pharmacy dispatch and state-aware request propagation.'
       - 'Chmala: built **OTP/JWT** authentication flows and **PostgreSQL trigram search** with **GIN** indexes.'
-      - "Set up the platform's infrastructure: **Docker Compose**, ASGI/**WebSockets**, **S3** storage, Flower, observability and CI hardening with offline tests, deployed on **Fly.io** and **Coolify**."
+      - "Set up the platform's infrastructure: **Docker Compose**, ASGI/**WebSockets**, **S3** storage, Flower and CI hardening with offline tests, deployed on **Fly.io** and **Coolify**."
+      - "Set up the platform's observability myself: **OpenTelemetry** tracing (**Jaeger**), **Prometheus** metrics, and **Grafana** dashboards and alert rules, then used traces and logs to find the root cause of failed requests and broken dispatch workflows."
     - company: TechCare
       position: Full-Stack Developer
       start_date: 2025-01
@@ -47,7 +48,7 @@ cv:
       - 'Built an AI **meal analyzer API** (DRF, token auth): users upload a meal photo and an LLM (**Gemini**) returns ingredients, nutrition values and diabetes advice as structured JSON.'
       - Improved the frontend and applied fixes from an **SEO** report; optimized the blog and the heart-age calculator.
     - company: Freelance / Contract Work
-      position: Backend Engineer & System Architect
+      position: Backend Engineer
       start_date: 2023-03
       end_date: 2024-08
       summary: 'Client projects: a food delivery platform and a leads marketplace.'

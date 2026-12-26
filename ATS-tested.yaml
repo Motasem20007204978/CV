@@ -1,6 +1,6 @@
 cv:
   name: "Motasem Al-Mobayyed"
-  headline: "System Design Architect | Backend Engineer | Python, Django & AI-Assisted Delivery"
+  headline: "Software Engineer | Backend Systems & AI Integrations | Python, Django"
   photo: "assets/profile.png"
 
   location: "Gaza, Palestine"
@@ -18,7 +18,7 @@ cv:
   sections:
     summary:
       - |
-        **System Design Architect** who turns business requirements into scalable, secure systems. Chooses the architecture,
+        **Software engineer** who turns business requirements into scalable, secure systems. Chooses the architecture,
         defines the rules and data model, and directs **AI coding tools** to implement them, then reviews the results for logic errors,
         security gaps, and business-rule mistakes. Stack-flexible, with production work in **Python**, **Django**, **PostgreSQL**,
         **Redis**, **Flet**, and **aiogram**. Delivers **RESTful APIs**, **real-time systems**, and **AI agentic workflows**
@@ -49,7 +49,8 @@ cv:
           - Added **AI** medicine validation and specialty classification with a persistent cache.
           - Built an **HMAC**-secured sync bridge between Dawak and Chmala with **Celery** event sync, plus Google Maps working-hours sync.
           - 'Chmala: built **OTP/JWT** authentication flows and **PostgreSQL trigram search** with **GIN** indexes.'
-          - "Set up the platform's infrastructure: **Docker Compose**, ASGI/**WebSockets**, **S3** storage, Flower, observability and CI hardening with offline tests, deployed on **Fly.io** and **Coolify**."
+          - "Set up the platform's infrastructure: **Docker Compose**, ASGI/**WebSockets**, **S3** storage, Flower and CI hardening with offline tests, deployed on **Fly.io** and **Coolify**."
+          - "Set up the platform's observability myself: **OpenTelemetry** tracing (**Jaeger**), **Prometheus** metrics, and **Grafana** dashboards and alert rules, then used traces and logs to find the root cause of failed requests and broken dispatch workflows."
       - company: TechCare
         position: Full-Stack Developer
         start_date: 2025-01
@@ -60,7 +61,7 @@ cv:
           - 'Built an AI **meal analyzer API** (DRF, token auth): users upload a meal photo and an LLM (**Gemini**) returns ingredients, nutrition values and diabetes advice as structured JSON.'
           - Improved the frontend and applied fixes from an **SEO** report; optimized the blog and the heart-age calculator.
       - company: "Freelance / Contract Work"
-        position: "Backend Engineer & System Architect"
+        position: "Backend Engineer"
         start_date: "2023-03"
         end_date: "2024-08"
         summary: 'Client projects: a food delivery platform and a leads marketplace.'

@@ -50,7 +50,7 @@ cv:
       - 'Built an AI **meal analyzer API** (DRF, token auth): users upload a meal photo and an LLM (**Gemini**) returns ingredients, nutrition values and diabetes advice as structured JSON.'
       - Improved the frontend and applied fixes from an **SEO** report; optimized the blog and the heart-age calculator.
     - company: Freelance / Contract Work
-      position: Backend Engineer & System Architect
+      position: Backend Engineer
       start_date: 2023-03
       end_date: 2024-08
       summary: 'Client projects: a food delivery platform and a leads marketplace.'
