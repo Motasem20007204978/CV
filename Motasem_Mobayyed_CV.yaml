@@ -108,7 +108,7 @@ cv:
           - "Designed APIs for menus, orders, working hours, **wallets** and financial transactions, with **SMS OTP** authentication and a payment-terminal service."
           - "Modeled order pricing with app, delivery and government commissions and card-network fees (**Visa, Mastercard, mada**), plus invoices and missing-item reports."
           - "Built real-time chats and notifications over **WebSockets (Django Channels)**, background jobs with **Celery** and **Redis**, and a geo-targeted ads module (**GeoIP**)."
-          - "Later (2026) added an observability stack: **Prometheus** metrics with **Alertmanager** rules (service down, error rate, payment failures, latency, Celery backlog, error budget), **OpenTelemetry/Jaeger** tracing, and **Loki** logs in **Grafana**."
+          - "Later (2026), as my own improvement after the client work, added and tested on a server an observability stack: **Prometheus** metrics with **Alertmanager** rules (service down, error rate, payment failures, latency, Celery backlog, error budget), **OpenTelemetry/Jaeger** tracing, and **Loki** logs in **Grafana**."
 
       - name: "Social Media Platform API"
         role: "Lead Backend Developer"

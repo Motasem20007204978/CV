@@ -63,7 +63,7 @@ cv:
       highlights:
       - 'Food Delivery API: designed APIs for restaurants, customers and deliveries (menus, orders, working hours, wallets and financial transactions) with **SMS OTP** authentication and a payment-terminal service.'
       - 'Food Delivery API: built real-time chats and notifications over **WebSockets (Django Channels)**, background jobs with **Celery** and **Redis**, and a geo-targeted ads module (**GeoIP**).'
-      - 'Food Delivery API: production setup with **Docker** and **Nginx**, **Prometheus** metrics and **OpenTelemetry/Jaeger** tracing, served over ASGI (Granian).'
+      - 'Food Delivery API: production setup with **Docker** and **Nginx**, served over ASGI (Granian); later (2026), as my own improvement, added **Prometheus** metrics with **Alertmanager** rules, **OpenTelemetry/Jaeger** tracing and **Loki** logs, and tested the stack on a server.'
       - 'Leads Marketplace API: customers buy lead data filtered by field, country and price, with export files, **OTP** authentication, and customer and staff panels with role permissions.'
       - 'Leads Marketplace API: real-time notifications with **Django Channels** and **Celery**, transaction receipts cached for fast retrieval, and **Swagger** API docs.'
       - Worked with remote clients to analyze requirements, estimate scope and agree delivery plans.
