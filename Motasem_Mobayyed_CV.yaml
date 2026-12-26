@@ -27,7 +27,8 @@ cv:
         rules and data model, directs **AI coding tools** to implement them, and reviews the output for logic errors,
         security gaps and business-rule mistakes. **Python** and **Django** are the strongest tools; moves between stacks
         on engineering fundamentals, as when building an offline-first **Flutter** app (in progress). Ships with
-        **PostgreSQL**, **Redis**, **Docker**, **Nginx**, **CI/CD**, and **OpenTelemetry/Prometheus/Grafana** monitoring.
+        **PostgreSQL**, **Redis**, **Docker**, **Nginx**, **CI/CD**, and **OpenTelemetry/Prometheus/Grafana** monitoring. Currently learning
+        **AI engineering**: machine learning and model fundamentals, RAG, semantic search and LLM output evaluation.
 
     experience:
       - company: "Algommaryya School to Revive Science (Volunteer)"
