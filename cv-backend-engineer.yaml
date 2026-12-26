@@ -65,6 +65,8 @@ cv:
       - 'Food Delivery API: built real-time chats and notifications over **WebSockets (Django Channels)**, background jobs with **Celery** and **Redis**, and a geo-targeted ads module (**GeoIP**).'
       - 'Food Delivery API: production setup with **Docker** and **Nginx**, served over ASGI (Granian); later (2026), as my own improvement, added **Prometheus** metrics with **Alertmanager** rules, **OpenTelemetry/Jaeger** tracing and **Loki** logs, and tested the stack on a server.'
       - 'Leads Marketplace API: customers buy lead data filtered by field, country and price, with export files, **OTP** authentication, and customer and staff panels with role permissions.'
+      - 'Leads Marketplace API: built automatic **round-robin** lead distribution (least recently served customer first) that respects each customer''s balance and **daily cap** and prevents double sales.'
+      - 'Leads Marketplace API: automated **lead quality checks** in prioritized **Celery** queues: 24-hour duplicate detection, email and phone validation, **VPN IP** detection and IP-to-phone country matching, with per-customer pricing and refunds on returned leads.'
       - 'Leads Marketplace API: real-time notifications with **Django Channels** and **Celery**, transaction receipts cached for fast retrieval, and **Swagger** API docs.'
       - Worked with remote clients to analyze requirements, estimate scope and agree delivery plans.
     - company: MAF Palestinian Consultative Center

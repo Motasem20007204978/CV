@@ -57,6 +57,7 @@ cv:
       highlights:
       - 'Food Delivery API: designed APIs for restaurants, customers and deliveries (menus, orders, working hours, wallets and financial transactions) with **SMS OTP** authentication and a payment-terminal service.'
       - 'Leads Marketplace API: customers buy lead data filtered by field, country and price, with export files, **OTP** authentication, and customer and staff panels with role permissions.'
+      - 'Leads Marketplace API: built automatic **round-robin** lead distribution (least recently served customer first) that respects each customer''s balance and **daily cap** and prevents double sales.'
       - 'Food Delivery API: built real-time chats and notifications over **WebSockets (Django Channels)**, background jobs with **Celery** and **Redis**, and a geo-targeted ads module (**GeoIP**).'
       - Worked with remote clients to analyze requirements, estimate scope and agree delivery plans.
     - company: MAF Palestinian Consultative Center
