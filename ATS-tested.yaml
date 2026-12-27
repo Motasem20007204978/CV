@@ -33,7 +33,7 @@ cv:
         highlights:
           - "Sole developer of an Arabic (RTL) school platform using **Django, DRF, HTMX, and PostgreSQL**, deployed with **Docker, Nginx, Cloudflare, and Coolify**."
           - "Built a **JWT-secured REST API** and an **MCP server** for AI agents with a human approval queue; improved performance with a **Redis** cache and **resumable direct-to-S3 uploads**."
-          - "Built a **Telegram bot** (aiogram) for uploading photo albums, with account linking by emailed code or admin approval and draft albums reviewed by an administrator before publishing."
+          - "Built a **Telegram bot** with **Claude Code** (aiogram; pre-release) for uploading photo albums, with account linking by emailed code or admin approval and draft albums reviewed by an administrator before publishing."
           - "Built two **Flet** Android apps: an offline-first one with **SQLite-to-PostgreSQL** sync, **DDD** architecture, and APK auto-update, and a devotional one with server-published content, location-based prayer times, and optional or required updates."
 
       - company: MOHAMMED TARFA LIMITED

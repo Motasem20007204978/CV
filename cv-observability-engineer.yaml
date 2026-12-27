@@ -76,7 +76,7 @@ cv:
       - 'Measured before fixing: a read-only database audit ranked findings by impact, stated its method and caveats, and listed what needed no change; the homepage dropped from **11 queries to 0** and **127 ms to 37 ms** after caching (measured on generated data).'
       - Traced a download that lost its size and progress bar through two layers, **Nginx** slice caching and then the **Traefik** proxy's Gzip, instead of guessing, and fixed each at its source.
       - Added media-request logging in **Nginx** and per-visitor rate limits, and set a 5-second **PostgreSQL** statement timeout, so slow or abusive requests show up and cannot hold workers.
-      - Rolled out a **Content-Security-Policy** in report-only mode to collect violations before enforcing it.
+      - Rolled out a **Content-Security-Policy** in report-only mode to collect violations, then enforced it with a runtime switch back to report-only.
       - Kept an issue log with status, severity, verified cause and fixing commit for each problem, and wrote a runbook and troubleshooting guide for the production server.
     - name: Quran Center Attendance & Evaluation System
       role: Full-Stack Developer
