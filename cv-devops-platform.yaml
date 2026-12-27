@@ -74,7 +74,7 @@ cv:
       tech_stack: Python, Django, DRF, HTMX, Tailwind CSS, PostgreSQL, Redis, S3, Gunicorn, Docker, Nginx, Cloudflare, Coolify, MCP, Telegram Bot API (aiogram)
       summary: 'Arabic/RTL school website with a public site, admin CMS, JWT-secured REST API, an MCP interface
 
-        for AI agents, and a Telegram bot for photo-album uploads.
+        for AI agents, and a pre-release Telegram bot for photo-album uploads.
 
         '
       highlights:
@@ -85,6 +85,8 @@ cv:
       - 'Replaced GitHub-based deployment after the account was flagged: a push to a bare Git repository on the server triggers a Coolify deployment through its API.'
       - Wrote the production runbook, Coolify guide, and backup procedure, and a feasibility study with scaling triggers (CPU, memory, slowest 5% of pages) for a stepwise server budget.
       - Delivered resumable **direct-to-S3 multipart uploads** for files up to 2 GB and widened direct upload to every file field, so large media bypasses the application server.
+      - 'Added **GitHub Actions** checks with **Claude Code**: every pull request starts the production images with test services, and after a merge a check waits until the live site reports the merged commit, tests its health endpoint, and opens an issue on failure.'
+      - 'Load-tested a local 2-core copy of the stack on generated data with **Locust** and **Claude Code**: 100 simultaneous visitors at a **91 ms** p95 with no errors, and HTML rendering on the CPU, not the database, as the first bottleneck.'
       - Specified a fix for a slow YouTube import through **Gunicorn** settings and an HTTP timeout rather than ASGI or Celery, avoiding new infrastructure.
     - name: Social Media Platform API
       role: Lead Backend Developer
@@ -135,7 +137,7 @@ cv:
     - label: DevOps & Deployment
       details: Docker, Docker Compose, Gunicorn, Nginx, Cloudflare, Coolify, S3-compatible Object Storage (Multipart/Presigned Uploads), GitHub Actions CI/CD, Linux, Environment Configuration, Makefiles, Pre-commit Hooks
     - label: Monitoring & Observability
-      details: OpenTelemetry, Prometheus, Grafana, Loki, Jaeger, Swagger UI, DRF-Spectacular, Logging, Profiling, Diagnostics
+      details: OpenTelemetry, Prometheus, Grafana, Loki, Jaeger, Swagger UI, DRF-Spectacular, Logging, Profiling, Load Testing (Locust), Diagnostics
     - label: System Design
       details: Caching & Invalidation Strategy, Graceful Degradation, Concurrency Control (Row Locking, Optimistic Concurrency), Indexing Strategy, Search Design, Upload Security, Human-in-the-loop Approval Workflows, Trade-off Analysis
     - label: API Design & Security

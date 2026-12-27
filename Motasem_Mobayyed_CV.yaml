@@ -41,7 +41,7 @@ cv:
           - "Specified a private **Redis** cache with database fallback and chose homepage caching with write-triggered invalidation, cutting homepage queries from **11 to 0** and response time from **127 ms to 37 ms** (measured on generated data)."
           - "Bound direct-upload tokens to the uploading user and shortened lifetimes to **10-minute** part URLs and a **1-hour** save token, limiting misuse of a shared or leaked token."
           - "Chose **optimistic concurrency** for the admin CMS so editors cannot silently overwrite each other: a stale save is refused by re-checking a **SHA-256** row fingerprint under a row lock, with no migration."
-          - "Planned and manually tested a **Telegram bot** (aiogram; in development, not released) that lets moderators upload photo albums from their phones, linking accounts by emailed code or admin approval and saving every album as a draft until an administrator publishes it."
+          - "Planned a **Telegram bot** and built it with **Claude Code** (aiogram; pre-release); it lets moderators upload photo albums from their phones, linking accounts by emailed code or admin approval and saving every album as a draft until an administrator publishes it."
           - "Built two **Flet** Android apps: a Quran-center app that works offline and syncs **SQLite to PostgreSQL**, and a devotional app with server-published content."
 
       - company: MOHAMMED TARFA LIMITED
@@ -148,7 +148,8 @@ cv:
           - "Specified indexes only for real filter-then-sort queries, reviewed before migration, and pinned page and API **query counts** with tests."
           - "Chose resumable **direct-to-S3 multipart uploads** (files up to 2 GB, bypassing the 50 MB **nginx** limit), with upload tokens bound to the user and short lifetimes."
           - "Fixed slow YouTube imports that tied up workers with **Gunicorn** threads and an HTTP timeout rather than ASGI or Celery, avoiding new infrastructure; traced a missing download progress bar to **Traefik** Gzip compression."
-          - "Designed a **Telegram** album-upload bot (aiogram 3; in development, not released): photos are recorded first and stored when the moderator finishes, validated, stripped of **EXIF and GPS** metadata, and saved as a **draft** for admin review."
+          - "Designed a **Telegram** album-upload bot (aiogram 3; pre-release): photos are recorded first and stored when the moderator finishes, validated, stripped of **EXIF and GPS** metadata, and saved as a **draft** for admin review."
+          - "Designed photo review inside a **Telegram** admin group and built it with **Claude Code** (pre-release): every button press re-checks the reviewer's site permissions (**RBAC**), each submission is decided only once under **row locks**, and approval is refused if photos were added after the reviewer saw the request. Covered by automated tests on SQLite and **PostgreSQL**."
 
       - name: "Quran Center Attendance & Evaluation System"
         role: "Full-Stack Developer"

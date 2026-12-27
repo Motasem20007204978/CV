@@ -77,7 +77,7 @@ cv:
       - Generated **JSON-LD** structured data in Python for each content type (organization and website search, video, audio, article, book, news, event, image gallery) and escaped it so a title cannot break out of the script tag.
       - Built a sitemap index split by section with `lastmod`, and a cache-warming command that rebuilds sitemaps before they expire; returned **410** for removed sections and fixed logo alt text, image sizes and title format.
       - Kept `robots.txt` from blocking query URLs, so crawlers can still read each page's canonical and noindex tags, while blocking heavy media files and bandwidth-heavy bots.
-      - 'Improved page quality for **Lighthouse**: self-hosted fonts and htmx, text contrast, and a **Content-Security-Policy** rolled out in report-only mode.'
+      - 'Improved page quality for **Lighthouse**: self-hosted fonts and htmx, text contrast, and a **Content-Security-Policy** rolled out in report-only mode and then enforced.'
       - Wrote a SEO guide covering page tags, parameter rules, structured data, sitemaps and the steps after launch, including a warning about fake indexing-service emails.
     education:
     - institution: Al-Azhar University – Gaza
