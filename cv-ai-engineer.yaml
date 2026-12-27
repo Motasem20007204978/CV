@@ -18,7 +18,7 @@ cv:
     username: '+972597204978'
   sections:
     summary:
-    - '**AI Integration Engineer** who connects **LLMs** (**OpenAI**, **Anthropic**) and **AI agents** to real business systems with **Python** and **Django**. Builds an **MCP server** with a **human-in-the-loop** approval queue, an AI medicine-recognition pipeline feeding a ranked dispatch orchestrator, **WhatsApp Flows** automation, and a pre-release **Telegram** bot. Designs the guardrails first: permissions, approval, idempotency, and fallbacks. Directs **AI coding tools** to implement designs and reviews the output for logic and security errors.'
+    - '**AI Integration Engineer** who connects **LLMs** (**OpenAI**, **Anthropic**) and **AI agents** to real business systems with **Python** and **Django**. Builds an **MCP server** with a **human-in-the-loop** approval queue, an AI medicine-recognition pipeline feeding a ranked dispatch orchestrator, **WhatsApp Flows** automation, and a **Telegram** bot. Designs the guardrails first: permissions, approval, idempotency, and fallbacks. Directs **AI coding tools** to implement designs and reviews the output for logic and security errors.'
     experience:
     - company: Algommaryya School to Revive Science (Volunteer)
       position: Backend & AI Integration Developer
@@ -27,7 +27,7 @@ cv:
       summary: Sole developer of an Arabic/RTL school platform, taken from prototype to a live Docker/Nginx/Cloudflare/Coolify deployment.
       highlights:
       - Chose a **propose-then-approve** queue over direct writes with logging for AI agents' content suggestions through the **MCP server**, so no suggestion goes live without an admin's approval.
-      - Built a **Telegram bot** with **Claude Code** (aiogram; pre-release) that lets moderators upload photo albums from their phones, linking accounts by emailed code or admin approval and saving every album as a draft until an administrator publishes it.
+      - Built a **Telegram bot** with **Claude Code** (aiogram) that lets moderators upload photo albums from their phones, linking accounts by emailed code or admin approval and saving every album as a draft until an administrator publishes it.
       - Specified a private **Redis** cache with database fallback and chose homepage caching with write-triggered invalidation, cutting homepage queries from **11 to 0** and response time from **127 ms to 37 ms** (measured on generated data).
     - company: MOHAMMED TARFA LIMITED
       position: Backend Engineer
@@ -75,15 +75,15 @@ cv:
       tech_stack: Python, Django, DRF, HTMX, Tailwind CSS, PostgreSQL, Redis, S3, Gunicorn, Docker, Nginx, Cloudflare, Coolify, MCP, Telegram Bot API (aiogram)
       summary: 'Arabic/RTL school website with a public site, admin CMS, JWT-secured REST API, an MCP interface
 
-        for AI agents, and a pre-release Telegram bot for photo-album uploads.
+        for AI agents, and a Telegram bot for photo-album uploads.
 
         '
       highlights:
       - Built an **MCP server** and staff API that let AI agents find content gaps and propose values; a suggestion changes nothing until an admin approves it, approval never overwrites a filled field, and it requires change permission on the target.
       - Added MCP tools that read a book's PDF text and a video's captions inside the MCP process, keeping heavy dependencies out of the website, with errors returned as data so one bad file does not hide the others.
       - Delivered resumable **direct-to-S3 multipart uploads** for files up to 2 GB and widened direct upload to every file field, so large media bypasses the application server.
-      - Built a **Telegram** album-upload bot (**aiogram 3**, long polling; pre-release) with account linking by emailed code or admin-group approval, a fresh permission check on every message, and limits on linking attempts and uploads.
-      - 'Designed photo review inside a **Telegram** admin group and built it with **Claude Code** (pre-release): every button press re-checks the reviewer''s site permissions (**RBAC**), each submission is decided only once under **row locks**, and approval is refused if photos were added after the reviewer saw the request. Covered by automated tests on SQLite and **PostgreSQL**.'
+      - Built a **Telegram** album-upload bot (**aiogram 3**, long polling) with account linking by emailed code or admin-group approval, a fresh permission check on every message, and limits on linking attempts and uploads.
+      - 'Designed photo review inside a **Telegram** admin group and built it with **Claude Code**: every button press re-checks the reviewer''s site permissions (**RBAC**), each submission is decided only once under **row locks**, and approval is refused if photos were added after the reviewer saw the request. Covered by automated tests on SQLite and **PostgreSQL**.'
       - 'Designed bot uploads to record photos first and store them only when the moderator finishes: images are validated, **EXIF and GPS metadata is stripped**, and the album is saved as a **draft** for admin review.'
     - name: Maroof Business Data Scraping & Automation
       role: Python Scraping Developer

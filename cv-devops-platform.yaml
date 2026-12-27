@@ -74,7 +74,7 @@ cv:
       tech_stack: Python, Django, DRF, HTMX, Tailwind CSS, PostgreSQL, Redis, S3, Gunicorn, Docker, Nginx, Cloudflare, Coolify, MCP, Telegram Bot API (aiogram)
       summary: 'Arabic/RTL school website with a public site, admin CMS, JWT-secured REST API, an MCP interface
 
-        for AI agents, and a pre-release Telegram bot for photo-album uploads.
+        for AI agents, and a Telegram bot for photo-album uploads.
 
         '
       highlights:
