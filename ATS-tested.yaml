@@ -127,7 +127,7 @@ cv:
         details: "Docker, Docker Compose, Gunicorn, Nginx, Cloudflare, Coolify, Linux, AWS S3, S3-compatible Object Storage, GitHub Actions, CI/CD Pipelines, Makefiles, Pre-commit Hooks, Environment Configuration"
 
       - label: "Observability & Diagnostics"
-        details: "OpenTelemetry, Prometheus, Grafana, Loki, Jaeger (Distributed Tracing), Structured Logging, Swagger UI, DRF-Spectacular, Health Monitoring"
+        details: "OpenTelemetry, Prometheus, Grafana, Loki, Jaeger (Distributed Tracing), Structured Logging, Load Testing (Locust), Swagger UI, DRF-Spectacular, Health Monitoring"
 
       - label: "Automation & Integration"
         details: "Meta Cloud API (WhatsApp Flows), Selenium, BeautifulSoup, Multiprocessing, Regex, PDF Generation, n8n Automation, Twilio"

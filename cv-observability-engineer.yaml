@@ -113,7 +113,7 @@ cv:
       - Developed collaboration and communication skills through **team-based and Agile projects**.
     skills:
     - label: Monitoring & Observability
-      details: OpenTelemetry, Prometheus, Grafana, Loki, Jaeger, Swagger UI, DRF-Spectacular, Logging, Profiling, Diagnostics
+      details: OpenTelemetry, Prometheus, Grafana, Loki, Jaeger, Swagger UI, DRF-Spectacular, Logging, Profiling, Load Testing (Locust), Diagnostics
     - label: Databases & Data Management
       details: PostgreSQL, SQLite, Database Modeling, Query Optimization, Indexing (GIN/Trigram), N+1 Elimination, select_for_update, Redis Caching, Offline-first Data Sync, Atomic Counters, PII Encryption, Timezone-aware Logic
     - label: DevOps & Deployment

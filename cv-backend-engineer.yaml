@@ -186,7 +186,7 @@ cv:
     - label: DevOps & Deployment
       details: Docker, Docker Compose, Gunicorn, Nginx, Cloudflare, Coolify, S3-compatible Object Storage (Multipart/Presigned Uploads), GitHub Actions CI/CD, Linux, Environment Configuration, Makefiles, Pre-commit Hooks
     - label: Monitoring & Observability
-      details: OpenTelemetry, Prometheus, Grafana, Loki, Jaeger, Swagger UI, DRF-Spectacular, Logging, Profiling, Diagnostics
+      details: OpenTelemetry, Prometheus, Grafana, Loki, Jaeger, Swagger UI, DRF-Spectacular, Logging, Profiling, Load Testing (Locust), Diagnostics
     - label: Development Practices
       details: Clean Architecture, SOLID Principles, Domain-Driven Design (DDD), Git, Unit & Integration Testing (pytest, Django tests, query-count regression tests), ruff, mypy, Agile Collaboration
     languages:
