@@ -264,7 +264,7 @@ cv:
         details: "Docker, Docker Compose, Gunicorn, Nginx, Cloudflare, Coolify, S3-compatible Object Storage (Multipart/Presigned Uploads), GitHub Actions CI/CD, Linux, Environment Configuration, Makefiles, Pre-commit Hooks"
 
       - label: "Monitoring & Observability"
-        details: "OpenTelemetry, Prometheus, Grafana, Loki, Jaeger, Swagger UI, DRF-Spectacular, Logging, Profiling, Diagnostics"
+        details: "OpenTelemetry, Prometheus, Grafana, Loki, Jaeger, Swagger UI, DRF-Spectacular, Logging, Profiling, Load Testing (Locust), Diagnostics"
 
       - label: "Mobile Development"
         details: "Flet (Flutter-backed Python), Flutter (Dart, sqflite; a 2022 university notes app plus an AI-assisted offline-first app), Android APK/AAB Builds, Offline-first Architecture, In-app Auto-update Pipelines, Geolocation & Permissions, Arabic/RTL UI"
