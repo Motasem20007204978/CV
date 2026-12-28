@@ -64,9 +64,9 @@ Graduation project: Drug Store Management System, Al-Azhar University – Gaza (
 |---|---|
 | [Projects](portfolio/projects/README.md) | Case studies with architecture diagrams and engineering decisions |
 | [Websites](portfolio/websites/README.md) | Live sites: Alghommaria, Dawakapp, TechCare |
-| [Certifications](portfolio/certifications/README.md) | Coursera certifications, education and training |
+| [Certifications](portfolio/certifications/README.md) | Certificates, education and training |
 | [Skills](portfolio/skills/README.md) | Technology map and system-design focus |
-| [CVs](cvs/README.md) | Seven CVs (one general, six role-focused) with downloadable PDFs and the YAML sources |
+| [CVs](cvs/README.md) | Eight CVs (one general, one ATS-friendly, six role-focused) with downloadable PDFs and the YAML sources |
 
 ## Featured: Alghommaria School Platform
 
@@ -83,7 +83,7 @@ A live Arabic (RTL) school platform that I designed, built and deployed alone.
 
 ## CVs
 
-Role-focused versions, each with a PDF: [General](cvs/main/README.md) · [Backend](cvs/backend-engineer/README.md) · [AI integration](cvs/ai-engineer/README.md) · [Full-stack and mobile](cvs/fullstack-mobile/README.md) · [Platform and DevOps](cvs/devops-platform/README.md) · [Observability](cvs/observability-engineer/README.md) · [Technical SEO](cvs/seo-engineer/README.md)
+Role-focused versions, each with a PDF: [General](cvs/main/README.md) · [Backend](cvs/backend-engineer/README.md) · [AI integration](cvs/ai-engineer/README.md) · [Full-stack and mobile](cvs/fullstack-mobile/README.md) · [Platform and DevOps](cvs/devops-platform/README.md) · [Observability](cvs/observability-engineer/README.md) · [Technical SEO](cvs/seo-engineer/README.md) · [ATS-friendly](cvs/ats/README.md)
 
 ## All projects
 
@@ -103,7 +103,7 @@ Role-focused versions, each with a PDF: [General](cvs/main/README.md) · [Backen
 - Email: motasemalmobayyed@gmail.com
 - LinkedIn: [motasem-mbyd](https://linkedin.com/in/motasem-mbyd)
 - GitHub: [Motasem20007204978](https://github.com/Motasem20007204978)
-- Freelance: [Khamsat](https://khamsat.com/user/motasem_anwar) · [Mostaql](https://mostaql.com/u/Motasem2000) · [Forlanso](https://www.forlanso.com/ar/motasem-al-mobayyed) · [Fiverr](https://www.fiverr.com/s/YLeq3vl)
+- Freelance: [Khamsat](https://khamsat.com/user/motasem_anwar) · [Mostaql](https://mostaql.com/u/Motasem2000) · [Forlanso](https://www.forlanso.com/ar/motasem-al-mobayyed) · [Fiverr](https://www.fiverr.com/s/YLeq3vl) · [Bright Gaza](https://brightgaza.com/talents/5515) · [Baaeed](https://baaeed.com/u/motasem_anwar)
 
 > Client projects are shown at architecture level only. No client data or credentials appear here.
 

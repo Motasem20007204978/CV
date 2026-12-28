@@ -31,7 +31,8 @@ flowchart LR
 | **Atyab Tabkha recipe scraper** *(TechCare work, 2025)* | Python, Selenium, BeautifulSoup, multiprocessing | Parallel extraction of dynamically rendered recipes into structured **JSON** |
 | **Manga scraping automation** | Python, Selenium, PIL, regex | Automated extraction and conversion of large image sets into **PDF files**, with regex-sanitized naming, structured storage, error handling and logging |
 
-<!-- Add a terminal screenshot of a run and a sample of the output to images/ and link them here -->
+![Scraped magazine records exported as a table](images/excel-output.jpg)
+<sub>Sample output: 1,380 magazine records ([source](https://github.com/Motasem20007204978/Web_Scraping_Projects)).</sub>
 
 <details>
 <summary><b>ملخص بالعربية</b></summary>

@@ -56,6 +56,7 @@ flowchart LR
 | Leaked or shared upload tokens | Tokens bound to the uploading user; 10-minute part URLs, 1-hour save token | Limits the damage of a leaked token |
 | AI agents suggesting content changes | MCP server with a propose-then-approve queue instead of direct writes | No suggestion goes live without admin approval |
 | Arabic search quality | Text normalization plus PostgreSQL trigram indexes | Typo-tolerant Arabic search |
+| Unknown behaviour under load | Load test with Locust and Claude Code on a local 2-core copy with generated data | 100 simultaneous visitors at **91 ms** p95, no errors |
 | Query regressions | Tests that pin query counts for every page and API list | Regressions fail the build |
 
 ## Also delivered

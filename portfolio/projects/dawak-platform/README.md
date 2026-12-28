@@ -8,9 +8,9 @@
 
 | | |
 |---|---|
-| **Role** | Lead backend engineer (multi-tenant design through production deployment) |
+| **Role** | Backend Engineer at MOHAMMED TARFA LIMITED (Sep 2025 to Oct 2026), on an existing product |
 | **Live site** | <https://dawakapp.com/> |
-| **Type** | Client work, shown here at architecture level only (no client data) |
+| **Type** | Work experience, shown here at architecture level only (no client data) |
 | **Stack** | Django 6.0, PostgreSQL, Celery, Redis, WebSockets, Twilio, Docker, AWS S3, n8n, OpenAI and Anthropic SDKs, OpenTelemetry (Jaeger), Prometheus |
 
 ## Architecture
@@ -47,14 +47,16 @@ flowchart LR
 
 Pharmacy search is time-sensitive and many parties act at once. The design focuses on correctness under concurrency (claims and transitions that are safe to retry) and on being able to see what the system is doing in production.
 
-<!-- Screenshots / traces (no real data): add files to images/ and link them here, e.g. ![Jaeger trace](images/jaeger-trace.png) -->
+![Dawak medicine search](images/medicine-search.jpg)
+
+![My role on Dawak](images/my-role.jpg)
 
 <details>
 <summary><b>ملخص بالعربية</b></summary>
 
 <div dir="rtl">
 
-منصة SaaS لاكتشاف الصيدليات في الوقت الفعلي، صمّمتها ونفّذتها كمهندس Backend رئيسي بمعمارية متعددة المستأجرين.
+منصة SaaS لاكتشاف الصيدليات في الوقت الفعلي، عملت عليها كمهندس Backend في MOHAMMED TARFA LIMITED.
 
 - التعرّف الآلي على الأدوية باستخدام OpenAI و Anthropic وتوجيه الطلبات بترتيب ذكي.
 - إرسال متعدد القنوات عبر WhatsApp Flows (Meta Cloud API) مع حجز ذري وعمليات متماثلة باستخدام Redis.

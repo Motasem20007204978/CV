@@ -148,27 +148,17 @@ cv:
       - Hands-on experience with **databases**, **DevOps fundamentals**, and **security best practices**.
       - Developed collaboration and communication skills through **team-based and Agile projects**.
     courses:
-    - name: Python for Everybody
+    - name: "[Python for Everybody](https://www.coursera.org/share/935b5deae4c491c22ab977ea14873f04)"
       location: Coursera
       highlights:
       - Built strong foundations in **Python programming**, data handling, and file processing.
       - Applied Python to **web scraping**, **API consumption**, and **SQLite-based data workflows**.
-    - name: Google IT Automation with Python
-      location: Coursera
+    - name: "Claude and AI courses"
+      location: "Anthropic"
       highlights:
-      - Developed **Python automation scripts** for system tasks and workflow optimization.
-      - Gained practical experience with **Git**, **regular expressions**, and **API-based automation**.
-    - name: Meta Back-End Developer
-      location: Coursera
-      highlights:
-      - Designed and built **RESTful APIs** using **Django** and **Django REST Framework**.
-      - Implemented **authentication**, **database modeling**, and **background processing**.
-      - Deployed production-ready services using **Docker**, **Gunicorn**, and **Nginx**.
-    - name: Data Structures & Algorithms
-      location: Coursera
-      highlights:
-      - Solid understanding of core **data structures** and **algorithms**.
-      - Strengthened problem-solving skills through complexity analysis and algorithmic thinking.
+        - "[Building with the Claude API](https://verify.skilljar.com/c/7pjm9bkr5vpc) · [AI Fluency: Framework & Foundations](https://verify.skilljar.com/c/rbtxsfh355ko) · [Claude 101](https://verify.skilljar.com/c/kvacz8adzvgq) · [Claude Code 101](https://verify.skilljar.com/c/573mvfkd2jov)"
+    - name: "[AI Coding (Beginner)](https://taqat.academy/verify/TQ-2026-01162)"
+      location: "Taqat Academy"
     skills:
     - label: Frontend
       details: HTML, CSS, JavaScript, HTMX, Tailwind CSS, Bootstrap, Django Templates, Django Unfold, Responsive & RTL Design, Accessibility (WCAG AA contrast), Content-Security-Policy, SEO (Sitemaps, JSON-LD)

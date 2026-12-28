@@ -12,7 +12,7 @@ Caching and invalidation strategy, graceful degradation, concurrency control (ro
 | **Databases** | PostgreSQL, SQLite, query optimization, GIN and trigram indexes, N+1 elimination, `select_for_update`, offline-first sync, atomic counters, PII encryption |
 | **API design and security** | REST, JWT, OAuth, OTP, RBAC, OpenAPI, CORS and CSRF, rate limiting, idempotency, circuit breakers |
 | **DevOps** | Docker, Docker Compose, Gunicorn, Nginx, Cloudflare, Coolify, S3-compatible storage (multipart and presigned uploads), GitHub Actions, Linux, Makefiles, pre-commit hooks |
-| **Observability** | OpenTelemetry, Prometheus, Grafana, Loki, Jaeger, Swagger UI, DRF-Spectacular |
+| **Observability** | OpenTelemetry, Prometheus, Grafana, Loki, Jaeger, Locust (load testing), Swagger UI, DRF-Spectacular |
 | **Mobile** | Flet, Flutter (AI-directed), Android APK and AAB builds, offline-first design, in-app updates, Arabic and RTL UI |
 | **Automation** | Selenium, BeautifulSoup, multiprocessing, regex, PDF generation, Meta Cloud API (WhatsApp Flows) |
 | **Practices** | Clean Architecture, DDD, SOLID, pytest and Django tests, query-count regression tests, ruff, mypy |
