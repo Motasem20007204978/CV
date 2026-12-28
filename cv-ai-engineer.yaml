@@ -106,7 +106,13 @@ cv:
       - Hands-on experience with **databases**, **DevOps fundamentals**, and **security best practices**.
       - Developed collaboration and communication skills through **team-based and Agile projects**.
     courses:
-    - name: Python for Everybody
+    - name: "Claude and AI courses"
+      location: "Anthropic"
+      highlights:
+        - "[Building with the Claude API](https://verify.skilljar.com/c/7pjm9bkr5vpc) · [AI Fluency: Framework & Foundations](https://verify.skilljar.com/c/rbtxsfh355ko) · [Claude 101](https://verify.skilljar.com/c/kvacz8adzvgq) · [Claude Code 101](https://verify.skilljar.com/c/573mvfkd2jov)"
+    - name: "[AI Coding (Beginner)](https://taqat.academy/verify/TQ-2026-01162)"
+      location: "Taqat Academy"
+    - name: "[Python for Everybody](https://www.coursera.org/share/935b5deae4c491c22ab977ea14873f04)"
       location: Coursera
       highlights:
       - Built strong foundations in **Python programming**, data handling, and file processing.

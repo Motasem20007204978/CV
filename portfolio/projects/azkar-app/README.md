@@ -37,7 +37,7 @@ flowchart LR
 - **Two-stage update system:** an optional update first, then a required one with a blocking screen. Upgrades are protected by migrating saved favorites, writing files atomically and recovering from damaged data files.
 - **Release hardening:** a publish script that validates versions before upload, APK checks that reject leaked files and debug signatures, `pytest` tests and a written release checklist.
 
-<!-- Screenshots: add files to images/ and link them here, e.g. ![Prayer times](images/prayer-times.png) -->
+<img src="images/azkar-home.png" width="250" alt="Azkar app: home" /> <img src="images/azkar-tasbih.png" width="250" alt="Azkar app: tasbih counter" /> <img src="images/azkar-city-picker.png" width="250" alt="Azkar app: city picker" />
 
 <details>
 <summary><b>ملخص بالعربية</b></summary>

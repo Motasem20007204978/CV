@@ -1,7 +1,6 @@
 cv:
   name: "Motasem Al-Mobayyed"
   headline: "Software Engineer | Backend Systems & AI Integrations | Python, Django"
-  photo: "assets/profile.png"
 
   location: "Gaza, Palestine"
   email: "motasemalmobayyed@gmail.com"
@@ -112,6 +111,22 @@ cv:
         end_date: "2023-05"
         highlights:
           - "Bachelor's Degree in Software Engineering (GPA 85%+), focused on **Algorithms**, **Data Structures**, and **System Design**."
+
+    courses:
+      - name: "Claude and AI courses"
+        location: "Anthropic"
+        highlights:
+          - "[Building with the Claude API](https://verify.skilljar.com/c/7pjm9bkr5vpc) · [AI Fluency: Framework & Foundations](https://verify.skilljar.com/c/rbtxsfh355ko) · [Claude 101](https://verify.skilljar.com/c/kvacz8adzvgq) · [Claude Code 101](https://verify.skilljar.com/c/573mvfkd2jov)"
+      - name: "[AI Coding (Beginner)](https://taqat.academy/verify/TQ-2026-01162)"
+        location: "Taqat Academy"
+      - name: "[Python for Everybody](https://www.coursera.org/share/935b5deae4c491c22ab977ea14873f04)"
+        location: "Coursera"
+      - name: "Meta Back-End Developer"
+        location: "Coursera"
+      - name: "Google IT Automation with Python"
+        location: "Coursera"
+      - name: "Data Structures & Algorithms"
+        location: "Coursera"
 
     skills:
       - label: "Core Backend & AI Engineering"

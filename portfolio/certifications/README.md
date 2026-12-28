@@ -2,20 +2,17 @@
 
 ## Certifications
 
-All issued through Coursera.
-
 | Certification | Issuer | What it covered |
 |---|---|---|
 | **Meta Back-End Developer** | Coursera (Meta) | RESTful APIs with Django and DRF, authentication, database modeling, background processing, deployment with Docker, Gunicorn and Nginx |
 | **Google IT Automation with Python** | Coursera (Google) | Python automation scripts for system tasks, Git, regular expressions, API-based automation |
-| **Python for Everybody** | Coursera | Python fundamentals, data handling, file processing, web scraping, API consumption, SQLite workflows |
+| [**Python for Everybody**](https://www.coursera.org/share/935b5deae4c491c22ab977ea14873f04) | Coursera | Python fundamentals, data handling, file processing, web scraping, API consumption, SQLite workflows |
 | **Data Structures & Algorithms** | Coursera | Core data structures and algorithms, complexity analysis, problem solving |
-
-<!--
-When the credential URLs are available, add a "Verify" column, e.g.:
-| **Meta Back-End Developer** | Coursera (Meta) | ... | [Verify](https://www.coursera.org/account/accomplishments/...) |
-and drop certificate images into this folder (certificate-meta-backend.png, ...).
--->
+| [**Building with the Claude API**](https://verify.skilljar.com/c/7pjm9bkr5vpc) | Anthropic | Verified on the issuer's page |
+| [**AI Fluency: Framework & Foundations**](https://verify.skilljar.com/c/rbtxsfh355ko) | Anthropic | Verified on the issuer's page |
+| [**Claude 101**](https://verify.skilljar.com/c/kvacz8adzvgq) | Anthropic | Verified on the issuer's page |
+| [**Claude Code 101**](https://verify.skilljar.com/c/573mvfkd2jov) | Anthropic | Verified on the issuer's page |
+| [**AI Coding (Beginner)**](https://taqat.academy/verify/TQ-2026-01162) | Taqat Academy | Verified on the issuer's page |
 
 ## Education
 

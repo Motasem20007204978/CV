@@ -5,14 +5,13 @@ One CV per target role, written in YAML and rendered to PDF with [RenderCV](http
 | CV | Focus | PDF | Source |
 |---|---|---|---|
 | [General-purpose CV](main/README.md) | Full picture: system-design decisions, backend, mobile, DevOps and scraping work. | [PDF](main/Motasem_Al-Mobayyed_CV_main.pdf) | [`Motasem_Mobayyed_CV.yaml`](../Motasem_Mobayyed_CV.yaml) |
+| [ATS-friendly](ats/README.md) | Plain layout without a photo, for application tracking systems. | [PDF](ats/Motasem_Al-Mobayyed_CV_ats.pdf) | [`ATS-tested.yaml`](../ATS-tested.yaml) |
 | [Backend engineering](backend-engineer/README.md) | Production REST APIs, PostgreSQL, caching, async workers, security and deployment. | [PDF](backend-engineer/Motasem_Al-Mobayyed_CV_backend-engineer.pdf) | [`cv-backend-engineer.yaml`](../cv-backend-engineer.yaml) |
 | [AI integration](ai-engineer/README.md) | LLM integration (OpenAI, Anthropic), an MCP server with a human-in-the-loop approval queue, AI medicine recognition, WhatsApp Flows automation. | [PDF](ai-engineer/Motasem_Al-Mobayyed_CV_ai-engineer.pdf) | [`cv-ai-engineer.yaml`](../cv-ai-engineer.yaml) |
 | [Full-stack and mobile](fullstack-mobile/README.md) | Arabic/RTL web interfaces with Django, HTMX and Tailwind, plus offline-first Android apps with Flet and Flutter. | [PDF](fullstack-mobile/Motasem_Al-Mobayyed_CV_fullstack-mobile.pdf) | [`cv-fullstack-mobile.yaml`](../cv-fullstack-mobile.yaml) |
 | [Platform and DevOps](devops-platform/README.md) | Docker, Nginx, Cloudflare and Coolify deployments, S3-compatible storage, observability, runbooks and backup procedures. | [PDF](devops-platform/Motasem_Al-Mobayyed_CV_devops-platform.pdf) | [`cv-devops-platform.yaml`](../cv-devops-platform.yaml) |
 | [Observability and performance](observability-engineer/README.md) | OpenTelemetry, Prometheus, Grafana and Loki, query-count tests, caching and circuit breakers. | [PDF](observability-engineer/Motasem_Al-Mobayyed_CV_observability-engineer.pdf) | [`cv-observability-engineer.yaml`](../cv-observability-engineer.yaml) |
 | [Technical SEO](seo-engineer/README.md) | Sitemaps, JSON-LD structured data, metadata, site performance and caching on Django sites. | [PDF](seo-engineer/Motasem_Al-Mobayyed_CV_seo-engineer.pdf) | [`cv-seo-engineer.yaml`](../cv-seo-engineer.yaml) |
-
-> `ATS-tested.yaml` (an ATS-oriented variant) has no PDF here: it references a photo, `assets/profile.png`, that is not in the repository right now.
 
 ## Build a CV
 
