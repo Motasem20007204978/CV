@@ -1,5 +1,5 @@
 <h1 align="center">Motasem Al-Mobayyed</h1>
-<h3 align="center">System Design Architect · Backend (Python &amp; Django) · Offline-first Android apps</h3>
+<h3 align="center">Software Engineer · Backend Systems &amp; AI Integrations · Python &amp; Django · Offline-first Android apps</h3>
 
 <p align="center">
   I design and ship reliable backends: simplest safe design first, then build, deploy and monitor.<br />
@@ -40,7 +40,7 @@
 | Backend & Mobile Developer (volunteer) | Algommaryya School | Jul 2026 – present |
 | Backend Engineer | MOHAMMED TARFA LIMITED: [Dawak](https://dawakapp.com) and [Chmala](https://chmala.com) | Sep 2025 – Oct 2026 |
 | Full-Stack Developer | [TechCare](https://techcare.health/) | Jan 2025 – Feb 2025 |
-| Backend Engineer & System Architect | Freelance: client projects (food delivery, leads marketplace) | Mar 2023 – Aug 2024 |
+| Backend Engineer | Freelance: client projects (food delivery, leads marketplace) | Mar 2023 – Aug 2024 |
 
 Graduation project: Drug Store Management System, Al-Azhar University – Gaza (2023).
 

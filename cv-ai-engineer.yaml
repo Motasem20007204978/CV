@@ -84,6 +84,7 @@ cv:
       - Delivered resumable **direct-to-S3 multipart uploads** for files up to 2 GB and widened direct upload to every file field, so large media bypasses the application server.
       - Built a **Telegram** album-upload bot (**aiogram 3**, long polling) with account linking by emailed code or admin-group approval, a fresh permission check on every message, and limits on linking attempts and uploads.
       - 'Designed photo review inside a **Telegram** admin group and built it with **Claude Code**: every button press re-checks the reviewer''s site permissions (**RBAC**), each submission is decided only once under **row locks**, and approval is refused if photos were added after the reviewer saw the request. Covered by automated tests on SQLite and **PostgreSQL**.'
+      - "Set up a weekly scheduled **Claude** agent that reviews the codebase, fixes and tests issues and opens one pull request; merging stays with me."
       - 'Designed bot uploads to record photos first and store them only when the moderator finishes: images are validated, **EXIF and GPS metadata is stripped**, and the album is saved as a **draft** for admin review.'
     - name: Maroof Business Data Scraping & Automation
       role: Python Scraping Developer

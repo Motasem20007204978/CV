@@ -150,6 +150,7 @@ cv:
           - "Fixed slow YouTube imports that tied up workers with **Gunicorn** threads and an HTTP timeout rather than ASGI or Celery, avoiding new infrastructure; traced a missing download progress bar to **Traefik** Gzip compression."
           - "Designed a **Telegram** album-upload bot (aiogram 3): photos are recorded first and stored when the moderator finishes, validated, stripped of **EXIF and GPS** metadata, and saved as a **draft** for admin review."
           - "Designed photo review inside a **Telegram** admin group and built it with **Claude Code**: every button press re-checks the reviewer's site permissions (**RBAC**), each submission is decided only once under **row locks**, and approval is refused if photos were added after the reviewer saw the request. Covered by automated tests on SQLite and **PostgreSQL**."
+          - "Load-tested a local 2-core copy of the stack on generated data with **Locust** and **Claude Code**: 100 simultaneous visitors at a **91 ms** p95 with no errors."
 
       - name: "Quran Center Attendance & Evaluation System"
         role: "Full-Stack Developer"

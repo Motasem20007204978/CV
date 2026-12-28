@@ -96,6 +96,8 @@ cv:
       - Built a **Telegram** album-upload bot (**aiogram 3**, long polling) with account linking by emailed code or admin-group approval, a fresh permission check on every message, and limits on linking attempts and uploads.
       - 'Designed photo review inside a **Telegram** admin group and built it with **Claude Code**: every button press re-checks the reviewer''s site permissions (**RBAC**), each submission is decided only once under **row locks**, and approval is refused if photos were added after the reviewer saw the request. Covered by automated tests on SQLite and **PostgreSQL**.'
       - 'Designed bot uploads to record photos first and store them only when the moderator finishes: images are validated, **EXIF and GPS metadata is stripped**, and the album is saved as a **draft** for admin review.'
+      - "Load-tested a local 2-core copy of the stack on generated data with **Locust** and **Claude Code**: 100 simultaneous visitors at a **91 ms** p95 with no errors."
+      - "Built **Idempotency-Key** handling with a database unique constraint (tested with 10 concurrent threads) so retried creates don't add duplicates, and made the contact-form **rate limit** reserve its slot before saving, with **Claude Code**."
     - name: Social Media Platform API
       role: Lead Backend Developer
       tech_stack: Django, Django REST Framework, Redis, Celery, Docker, Gunicorn, Nginx, Prometheus
