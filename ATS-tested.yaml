@@ -121,12 +121,6 @@ cv:
         location: "Taqat Academy"
       - name: "[Python for Everybody](https://www.coursera.org/share/935b5deae4c491c22ab977ea14873f04)"
         location: "Coursera"
-      - name: "Meta Back-End Developer"
-        location: "Coursera"
-      - name: "Google IT Automation with Python"
-        location: "Coursera"
-      - name: "Data Structures & Algorithms"
-        location: "Coursera"
 
     skills:
       - label: "Core Backend & AI Engineering"

@@ -6,7 +6,7 @@ Navigation for the portfolio sections. The main page is the [repository README](
 |---|---|
 | [Projects](projects/README.md) | Seven case studies with architecture diagrams and engineering decisions |
 | [Websites](websites/README.md) | Live sites: Alghommaria, Dawakapp, TechCare |
-| [Certifications](certifications/README.md) | Coursera certifications, education and training |
+| [Certifications](certifications/README.md) | Certificates, education and training |
 | [Skills](skills/README.md) | Technology map and system-design focus |
 | [CVs](../cvs/README.md) | Role-focused CVs with PDFs |
 

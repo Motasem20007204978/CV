@@ -64,7 +64,7 @@ Graduation project: Drug Store Management System, Al-Azhar University – Gaza (
 |---|---|
 | [Projects](portfolio/projects/README.md) | Case studies with architecture diagrams and engineering decisions |
 | [Websites](portfolio/websites/README.md) | Live sites: Alghommaria, Dawakapp, TechCare |
-| [Certifications](portfolio/certifications/README.md) | Coursera certifications, education and training |
+| [Certifications](portfolio/certifications/README.md) | Certificates, education and training |
 | [Skills](portfolio/skills/README.md) | Technology map and system-design focus |
 | [CVs](cvs/README.md) | Eight CVs (one general, one ATS-friendly, six role-focused) with downloadable PDFs and the YAML sources |
 
