@@ -69,7 +69,7 @@ cv:
         tech_stack: Python, Flet, SQLAlchemy, SQLite, PostgreSQL, Android
         highlights:
           - Designed conflict-safe offline sync (on-device UUIDs, soft deletes, schema-version checks) with a **Domain-Driven Design** split.
-          - Removed an **N+1** pattern (~7 queries per student) and shipped an Android APK pipeline with in-app auto-update.
+          - Removed an **N+1** pattern (~7 queries per student) and shipped an Android APK pipeline with an in-app update check.
       - name: Rawdat Al-Mutoon (In Development)
         role: System Designer & Mobile Developer (AI-directed)
         tech_stack: Flutter, Dart, Android, Django REST API, Ed25519, GitHub Actions

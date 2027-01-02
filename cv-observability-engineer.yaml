@@ -83,7 +83,7 @@ cv:
       tech_stack: Python, Flet (Flutter-backed), SQLAlchemy, SQLite, PostgreSQL, Domain-Driven Design, Android
       summary: 'Offline-first Quran memorization center app for teachers, admins, and parents, with bidirectional
 
-        SQLite-to-PostgreSQL sync and a distributed Android APK build/auto-update pipeline.
+        SQLite-to-PostgreSQL sync and a distributed Android APK build pipeline with update checks.
 
         '
       highlights:

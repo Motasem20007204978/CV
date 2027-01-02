@@ -72,7 +72,7 @@ cv:
         tech_stack: Python, Flet, SQLAlchemy, SQLite, PostgreSQL, Android
         highlights:
           - Designed conflict-safe offline sync (on-device UUIDs, soft deletes, schema-version checks) with a **Domain-Driven Design** split.
-          - Removed an **N+1** pattern (~7 queries per student) and shipped an Android APK pipeline with in-app auto-update.
+          - Removed an **N+1** pattern (~7 queries per student) and shipped an Android APK pipeline with an in-app update check.
       - name: Maroof Business Data Scraping
         role: Python Scraping Developer
         tech_stack: Python, SQLite, Multiprocessing
