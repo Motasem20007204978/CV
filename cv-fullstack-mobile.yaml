@@ -92,14 +92,14 @@ cv:
       tech_stack: Python, Flet (Flutter-backed), SQLAlchemy, SQLite, PostgreSQL, Domain-Driven Design, Android
       summary: 'Offline-first Quran memorization center app for teachers, admins, and parents, with bidirectional
 
-        SQLite-to-PostgreSQL sync and a distributed Android APK build/auto-update pipeline.
+        SQLite-to-PostgreSQL sync and a distributed Android APK build pipeline with update checks.
 
         '
       highlights:
       - Architected the backend with a clean **Domain-Driven Design** split (domain / infrastructure / application) from day one, a boundary that held through the whole project without ever being re-flattened.
       - Designed conflict-safe offline sync (on-device UUID keys, propagating soft deletes, remote schema-version checks) and fixed Android concurrency defects — blocking SQLite calls on the event loop, UI updates from background threads, connection-pool contention — using `StaticPool`/`NullPool`/`QueuePool` strategies.
       - Eliminated an N+1 query pattern (~7 queries per student per render) found through profiling, and added a **version-stamped cache** so both UI writes and the background sync thread keep reads fresh.
-      - 'Shipped a full Android distribution pipeline: bytecode precompilation, asset resizing, a remote-config credential flow, and an in-app auto-updater that stages APKs to Downloads and invokes the Android installer directly.'
+      - 'Shipped a full Android distribution pipeline: bytecode precompilation, asset resizing, a remote-config credential flow, and an in-app update check that opens the new APK for the user to install.'
     - name: Azkar Devotional App
       role: Mobile Developer
       tech_stack: Python, Flet (Flutter-backed), Android, Hetzner Object Storage (S3), flet-geolocator, adhanpy, pytest
@@ -163,7 +163,7 @@ cv:
     - label: Frontend
       details: HTML, CSS, JavaScript, HTMX, Tailwind CSS, Bootstrap, Django Templates, Django Unfold, Responsive & RTL Design, Accessibility (WCAG AA contrast), Content-Security-Policy, SEO (Sitemaps, JSON-LD)
     - label: Mobile Development
-      details: Flet (Flutter-backed Python), Flutter (Dart, sqflite; a 2022 university notes app plus an AI-assisted offline-first app), Android APK/AAB Builds, Offline-first Architecture, In-app Auto-update Pipelines, Geolocation & Permissions, Arabic/RTL UI
+      details: Flet (Flutter-backed Python), Flutter (Dart, sqflite; a 2022 university notes app plus an AI-assisted offline-first app), Android APK/AAB Builds, Offline-first Architecture, In-app Update Checks, Geolocation & Permissions, Arabic/RTL UI
     - label: Backend & AI Architecture
       details: Python, Django 6.0, Django REST Framework (DRF), HTMX, SQLAlchemy, AI Agents (PydanticAI, CrewAI), LLM Integration (OpenAI/Anthropic), Model Context Protocol (MCP) servers, Celery, Redis, WebSockets
     - label: API Design & Security

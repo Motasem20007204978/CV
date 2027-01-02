@@ -76,7 +76,7 @@ Source: [Khalil96N/quran-center-management](https://github.com/Khalil96N/quran-c
 - معمارية Domain-Driven Design واضحة (domain / infrastructure / application).
 - مزامنة آمنة من تعارض البيانات: مفاتيح UUID على الجهاز، حذف ناعم، وفحص إصدار المخطط.
 - إصلاح مشاكل التزامن في أندرويد والقضاء على نمط N+1 (حوالي 7 استعلامات لكل طالب في كل عرض).
-- خط إنتاج كامل لحزم APK مع تحديث تلقائي داخل التطبيق.
+- خط إنتاج كامل لحزم APK مع تنبيه داخل التطبيق بالإصدارات الجديدة.
 
 </div>
 </details>

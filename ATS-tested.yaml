@@ -33,7 +33,7 @@ cv:
           - "Sole developer of an Arabic (RTL) school platform using **Django, DRF, HTMX, and PostgreSQL**, deployed with **Docker, Nginx, Cloudflare, and Coolify**."
           - "Built a **JWT-secured REST API** and an **MCP server** for AI agents with a human approval queue; improved performance with a **Redis** cache and **resumable direct-to-S3 uploads**."
           - "Built a **Telegram bot** with **Claude Code** (aiogram) for uploading photo albums, with account linking by emailed code or admin approval and draft albums reviewed by an administrator before publishing."
-          - "Built two **Flet** Android apps: an offline-first one with **SQLite-to-PostgreSQL** sync, **DDD** architecture, and APK auto-update, and a devotional one with server-published content, location-based prayer times, and optional or required updates."
+          - "Built two **Flet** Android apps: an offline-first one with **SQLite-to-PostgreSQL** sync, **DDD** architecture, and an in-app update notice, and a devotional one with server-published content, location-based prayer times, and optional or required updates."
 
       - company: MOHAMMED TARFA LIMITED
         position: Backend Engineer
@@ -95,7 +95,7 @@ cv:
         tech_stack: "Python, Flet, SQLAlchemy, SQLite, PostgreSQL, DDD, Android"
         highlights:
           - "Architected a **DDD** backend with conflict-safe **SQLite-to-PostgreSQL** offline sync and fixed Android concurrency issues using connection-pool strategies."
-          - "Removed an **N+1 query** pattern found by profiling and shipped an Android APK build with an in-app **auto-updater**."
+          - "Removed an **N+1 query** pattern found by profiling and shipped an Android APK build with an in-app **update check**."
 
       - name: "Azkar Devotional App"
         role: "Mobile Developer"
@@ -145,7 +145,7 @@ cv:
         details: "Unit & Integration Testing (pytest), Query-count Regression Tests, factory-boy, ruff, mypy, TDD, Git, Agile Collaboration, System Analysis, Documentation"
 
       - label: "Mobile Development"
-        details: "Flet (Flutter-backed Python), Android APK/AAB Builds, Offline-first Architecture, In-app Auto-update Pipelines, Geolocation & Permissions, Arabic/RTL UI"
+        details: "Flet (Flutter-backed Python), Android APK/AAB Builds, Offline-first Architecture, In-app Update Checks, Geolocation & Permissions, Arabic/RTL UI"
 
       - label: "Frontend & Web Fundamentals"
         details: "HTML, CSS, JavaScript, HTMX, Bootstrap, Tailwind CSS, Django Unfold, Wagtail CMS, PyScript, SEO Optimization, MkDocs"
