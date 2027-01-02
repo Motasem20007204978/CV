@@ -69,7 +69,18 @@ The school needed an Arabic site that non-technical staff can run, with lessons 
 | 300 | 64.0 | 346 ms | 0% |
 | 400 | 76.0 | 1.9 s | 0% |
 
+![Load test: p95 response time and pages per second by visitors](images/load-test.png)
+
 The first bottleneck was CPU spent rendering HTML in Python. PostgreSQL, Nginx, Redis and memory still had room. Redis and the database cache performed about the same at this size.
+
+**Slow query** found with `EXPLAIN (ANALYZE, BUFFERS)` on a local PostgreSQL 16 with 1,000 albums and 60,000 generated photos (production runs 17 with far less data, so this is headroom, not a change visitors would notice today).
+
+| Album query | Before | After |
+|---|---:|---:|
+| "Other albums" (3) | 130 ms, 6,051 buffers | 0.24 ms, 25 buffers |
+| Gallery page (12) | 130 ms, 6,056 buffers | 0.86 ms, 90 buffers |
+
+![Album query time before and after](images/album-query.png)
 
 ## 5. Bugs and issues solved
 
@@ -82,13 +93,18 @@ The first bottleneck was CPU spent rendering HTML in Python. PostgreSQL, Nginx, 
 | A burst of messages passed the contact form limit | The counter was read before saving and raised after | Reserve the slot atomically with Redis `incr` |
 | A finished upload was lost when the form had another error | The upload token was not rendered back | Keep the validated token on the redisplayed form |
 | A slow YouTube import blocked a whole worker | One request per Gunicorn worker | 4 threads per worker and a longer timeout |
+| Album cards slowed down as photos grew | Every album's photos were counted before `LIMIT` | Correlated count, `EXISTS` and a partial index |
 
 ## 6. Screenshots and links
 
+![Homepage of a local copy](images/homepage.png)
+<sub>Homepage, from a local copy. Hero photo of Al-Aqsa: Godot13, Wikimedia Commons, CC BY-SA 4.0.</sub>
+
 ![Admin dashboard (user details blurred)](images/admin-dashboard.png)
+<sub>Admin CMS dashboard: content counts, items needing review and a site-readiness gauge. The account area is blurred.</sub>
 
 ![Swagger page of the platform REST API](images/api-swagger.png)
-<sub>Admin CMS dashboard: content counts, items needing review and a site-readiness gauge. The account area is blurred.</sub>
+<sub>Swagger page of the REST API.</sub>
 
 [Live site](https://alghommaria.org/) · The source code is private.
 
