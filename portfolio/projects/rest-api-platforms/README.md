@@ -33,6 +33,11 @@ flowchart LR
 | **Leads Management System (B2B)** | Backend developer | Authentication, payments and the full lead lifecycle with real-time allocation | OTP authentication, RBAC, Redis caching, background processing |
 | **Drug Store Management System** ([source](https://github.com/Motasem20007204978/Drug_Store_MS_Project)) | Lead backend developer | Drug inventory, orders, users and notifications | Token authentication, RBAC for Admin and Pharmacy roles, WebSocket notifications, Swagger UI, PyScript frontend |
 
+## Screenshot
+
+![Swagger UI of the Social Media API](images/social-api-swagger.png)
+<sub>Swagger UI of the Social Media Platform API.</sub>
+
 ## Common practices
 
 - Secure authentication (JWT, OAuth, OTP) with role-based access control.
@@ -41,8 +46,6 @@ flowchart LR
 - Deployment with Docker, Gunicorn and Nginx, documented with Swagger or OpenAPI.
 
 > The Social Media API and Drug Store projects have public source code (linked above). The food delivery and leads systems are client work, so their code is private; architecture and approach are available to discuss.
-
-<!-- Screenshots (sample data only): add Swagger UI captures to images/ and link them here -->
 
 <details>
 <summary><b>ملخص بالعربية</b></summary>

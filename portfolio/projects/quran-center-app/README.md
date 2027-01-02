@@ -12,6 +12,10 @@
 | **Users** | Teachers, administrators and parents |
 | **Stack** | Python, Flet (Flutter-backed), SQLAlchemy, SQLite, PostgreSQL, Domain-Driven Design, Android |
 
+## Problem
+
+Teachers need to record attendance and evaluations on their phones even with no connection, without losing or overwriting data when it syncs.
+
 ## Architecture
 
 ```mermaid
@@ -29,9 +33,9 @@ flowchart TB
     RC[Remote config<br/>credentials] --> SY
 
     subgraph REL[Release pipeline]
-        BLD[Build APK<br/>bytecode precompile, asset resize] --> DIST[Distribution]
+        BLD[Build APK<br/>bytecode precompile, asset resize] --> DIST[Google Drive]
     end
-    DIST -->|in-app auto-updater<br/>stages APK, calls installer| DEV
+    DIST -->|in-app update check<br/>manual install| DEV
 ```
 
 ## Highlights
@@ -40,7 +44,17 @@ flowchart TB
 - **Conflict-safe offline sync:** on-device UUID keys, soft deletes that propagate, and remote schema-version checks.
 - **Android concurrency fixes:** blocking SQLite calls on the event loop, UI updates from background threads and connection-pool contention, solved with `StaticPool`, `NullPool` and `QueuePool` strategies.
 - **N+1 elimination:** about 7 queries per student per render found through profiling, then removed with a **version-stamped cache** so both UI writes and the background sync thread keep reads fresh.
-- **Android distribution pipeline:** bytecode precompilation, asset resizing, a remote-config credential flow and an in-app auto-updater that stages APKs to Downloads and invokes the Android installer.
+- **Android distribution pipeline:** bytecode precompilation, asset resizing, a remote-config credential flow and an in-app update check that opens the new APK for the user to install.
+
+## Bugs and issues solved
+
+| Symptom | Cause | Fix |
+|---|---|---|
+| A failed sync showed as successful and those rows were never fetched again | The last-sync time advanced even when a pull failed | Advance it only when both pulls succeed, using a time taken before they start |
+| Admin tabs got slower as the roster grew | Extra queries for every row, and every card rendered at once | Batched queries, 30-card pages and tests that hold the query count constant |
+| White screen at startup on Android | Swapping the content of a mounted container did not repaint | Returned to rebuilding the page |
+| The update dialog could vanish right after opening | The dashboard finished rendering later and replaced it | The dialog waits for the first view to render |
+| The update link did not open | A deprecated wrapper returned a coroutine that was never awaited | Called the async API and awaited it |
 
 ## Screenshots
 

@@ -12,6 +12,10 @@
 | **Source** | [azkar-ghommaryya on GitHub](https://github.com/Motasem20007204978/azkar-ghommaryya) (public, MIT) |
 | **Stack** | Python, Flet (Flutter-backed), Android, Hetzner Object Storage (S3), flet-geolocator, adhanpy, pytest |
 
+## Problem
+
+Daily azkar and prayer times have to work offline, and the texts need fixing and extending without shipping a new app each time.
+
 ## Content pipeline
 
 ```mermaid
@@ -36,6 +40,18 @@ flowchart LR
 - **Offline prayer times** from GPS or a searchable city list, with typo-tolerant Arabic and English search, Android location-permission handling and a city list that updates without a new APK.
 - **Two-stage update system:** an optional update first, then a required one with a blocking screen. Upgrades are protected by migrating saved favorites, writing files atomically and recovering from damaged data files.
 - **Release hardening:** a publish script that validates versions before upload, APK checks that reject leaked files and debug signatures, `pytest` tests and a written release checklist.
+
+## Bugs and issues solved
+
+| Symptom | Cause | Fix |
+|---|---|---|
+| A damaged data file could stop the app from starting | Files could be left partly written | Atomic saves, and damaged files no longer block startup |
+| The splash screen could not paint until loading finished, then waited a fixed 3 seconds | App state was built on the UI thread | Load it in a background thread and leave when ready (1.2 s minimum) |
+| Previous and next arrows were swapped in the reader | Right-to-left layout | Swapped them back |
+| The strict release build failed on Windows | The script expanded the APK name too early and called `make` again | Name the APK first and run the checks directly |
+| Dependencies with known vulnerabilities | Old versions of certifi, msgpack and oauthlib | Upgraded them |
+
+## Screenshots
 
 <img src="images/azkar-home.png" width="250" alt="Azkar app: home" /> <img src="images/azkar-tasbih.png" width="250" alt="Azkar app: tasbih counter" /> <img src="images/azkar-city-picker.png" width="250" alt="Azkar app: city picker" />
 
