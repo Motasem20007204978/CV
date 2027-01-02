@@ -43,6 +43,20 @@ flowchart LR
 - **Resilience and observability:** distributed tracing with OpenTelemetry and Jaeger, Prometheus metrics, and Redis-backed circuit breakers around external providers.
 - **Multi-tenant design** and production deployment on Docker.
 
+## Problems solved
+
+| Problem | Fix |
+|---|---|
+| A reply about one medicine hid the pharmacy from searches for all other medicines. | State is tracked per medicine and pharmacy. |
+| A partial WhatsApp reply could erase earlier answers. | Replies are merged. |
+| Pharmacies were asked about medicines already found elsewhere. | Requests go out one at a time, and confirmed medicines are dropped from unsent ones. |
+| Webhook signature verification failed. | The raw body is verified before it is parsed. |
+| Linking pharmacies between the two systems. | Admin actions to sync them, switch their backend and fetch working hours from Google Maps. |
+
+![Medicine search flow](images/search-flow.png)
+
+![Admin sync actions flow](images/admin-sync-flow.png)
+
 ## Why it matters
 
 Pharmacy search is time-sensitive and many parties act at once. The design focuses on correctness under concurrency (claims and transitions that are safe to retry) and on being able to see what the system is doing in production.
