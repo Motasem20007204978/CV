@@ -13,16 +13,11 @@
 | **Live site** | <https://alghommaria.org/> |
 | **Stack** | Python, Django, DRF, HTMX, Tailwind CSS, PostgreSQL, Redis, S3-compatible storage, Gunicorn, Docker, Nginx, Cloudflare, Coolify, MCP |
 
-![Admin dashboard (user details blurred)](images/admin-dashboard.png)
-
-![Swagger page of the platform REST API](images/api-swagger.png)
-<sub>Admin CMS dashboard: content counts, items needing review and a site-readiness gauge. The account area is blurred.</sub>
-
-## What it is
+## 1. Context
 
 A complete website for a school that revives the Islamic sciences: video, audio and written lessons grouped into series, a book library, news and activities, photo albums, a scholars directory and Arabic search, all editable from a content-management dashboard. It runs in production on its own server.
 
-## Architecture
+I am the only developer: system design, backend, deployment and operations, as a volunteer.
 
 ```mermaid
 flowchart LR
@@ -46,25 +41,60 @@ flowchart LR
     Q -->|admin approves| ADM
 ```
 
-## Key engineering decisions
+## 2. Problem
 
-| Problem | Decision | Result |
+The school needed an Arabic site that non-technical staff can run, with lessons and books up to 2 GB, on one small server. That meant keeping pages fast, and keeping editors, retries and AI agents from damaging each other's content.
+
+## 3. Decisions and trade-offs
+
+| Need | Decision | Instead of |
 |---|---|---|
-| Slow homepage under repeated reads | Redis cache-aside with time-versioned, signal-driven invalidation and a database fallback | Homepage queries **11 to 0**, response time **127 ms to 37 ms** (measured on generated data) |
-| Two editors overwriting each other in the CMS | Hybrid locking: a SHA-256 row fingerprint checked on save, under a short `select_for_update` lock | A stale save is refused; no migration needed |
-| Large media files blocked by the 50 MB nginx limit | Resumable multipart uploads straight from the browser to S3-compatible storage | Files up to 2 GB bypass the app server |
-| Leaked or shared upload tokens | Tokens bound to the uploading user; 10-minute part URLs, 1-hour save token | Limits the damage of a leaked token |
-| AI agents suggesting content changes | MCP server with a propose-then-approve queue instead of direct writes | No suggestion goes live without admin approval |
-| Arabic search quality | Text normalization plus PostgreSQL trigram indexes | Typo-tolerant Arabic search |
-| Unknown behaviour under load | Load test with Locust and Claude Code on a local 2-core copy with generated data | 100 simultaneous visitors at **91 ms** p95, no errors |
-| Query regressions | Tests that pin query counts for every page and API list | Regressions fail the build |
+| Faster homepage | Redis cache-aside for plain data, signal-driven invalidation, database fallback | Caching rendered HTML |
+| Two editors on one item | SHA-256 row fingerprint checked under `select_for_update` | A version column and a migration |
+| Large media files | Resumable multipart upload from the browser to S3-compatible storage | Sending files through the app server (50 MB limit) |
+| Leaked upload tokens | Tokens bound to the user, 10-minute part URLs, 1-hour save token | Long-lived, shareable upload links |
+| AI agents editing content | MCP server with a propose-then-approve queue | Direct writes |
+| Arabic search | Text normalization and PostgreSQL trigram indexes | Plain `icontains` |
+| Query regressions | Tests that pin query counts for pages and API lists | Manual checking |
 
-## Also delivered
+## 4. Measurements
 
-- DRF REST API with JWT authentication and OpenAPI documentation.
-- Technical SEO (sitemaps, JSON-LD), MkDocs documentation and a manual test plan.
-- Deployment on Docker, Nginx, Cloudflare and Coolify with a written runbook.
-- Diagnosed a missing download progress bar to Traefik Gzip compression, and fixed slow YouTube imports by adding Gunicorn threads.
+**Caching** (generated data): homepage queries **11 to 0**, response time **127 ms to 37 ms**.
+
+**Load test** with Locust and Claude Code, on a local 2-core copy of the stack with about ten times the live content. The live site was not touched, and these are not the production server's figures.
+
+| Simultaneous visitors | Pages/s | p95 | Errors |
+|---:|---:|---:|---:|
+| 100 | 21.6 | 91 ms | 0% |
+| 300 | 64.0 | 346 ms | 0% |
+| 400 | 76.0 | 1.9 s | 0% |
+
+The first bottleneck was CPU spent rendering HTML in Python. PostgreSQL, Nginx, Redis and memory still had room. Redis and the database cache performed about the same at this size.
+
+## 5. Bugs and issues solved
+
+| Symptom | Cause | Fix |
+|---|---|---|
+| Downloads showed no size or progress bar | Proxy Gzip removed `Content-Length` (Nginx slicing also sent chunked responses) | Turned proxy Gzip off and served non-Range media requests unsliced |
+| A resent form or retried request created a duplicate row | Create paths had no request key | Added an idempotency layer |
+| An API update could overwrite a newer edit | The client's read version was never sent back | `ETag` on read, `If-Match` under a row lock, 412 when stale |
+| A download during an edit lost the counter or refused the save | `save()` wrote every column, including the counter | Counter excluded from the edit and its version check |
+| A burst of messages passed the contact form limit | The counter was read before saving and raised after | Reserve the slot atomically with Redis `incr` |
+| A finished upload was lost when the form had another error | The upload token was not rendered back | Keep the validated token on the redisplayed form |
+| A slow YouTube import blocked a whole worker | One request per Gunicorn worker | 4 threads per worker and a longer timeout |
+
+## 6. Screenshots and links
+
+![Admin dashboard (user details blurred)](images/admin-dashboard.png)
+
+![Swagger page of the platform REST API](images/api-swagger.png)
+<sub>Admin CMS dashboard: content counts, items needing review and a site-readiness gauge. The account area is blurred.</sub>
+
+[Live site](https://alghommaria.org/) · The source code is private.
+
+## Stack and delivery
+
+Python, Django, DRF (JWT, OpenAPI), HTMX, Tailwind CSS, PostgreSQL, Redis, S3-compatible storage, Gunicorn, Docker, Nginx, Cloudflare, Coolify, MCP. Also delivered: technical SEO (sitemaps, JSON-LD), MkDocs documentation, a manual test plan and a deployment runbook.
 
 <details>
 <summary><b>ملخص بالعربية</b></summary>
